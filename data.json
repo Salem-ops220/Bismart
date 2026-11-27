@@ -1,0 +1,2452 @@
+{
+  "categories": [
+    {
+      "id": "surface",
+      "name": "Surface chauffante",
+      "sourceUrl": "https://www.bismart.tn/surface-chauffante/"
+    },
+    {
+      "id": "chaufferie",
+      "name": "Local chaufferie",
+      "sourceUrl": "https://www.bismart.tn/local-chaufferie/"
+    },
+    {
+      "id": "regulation",
+      "name": "Régulation et équilibrage",
+      "sourceUrl": "https://www.bismart.tn/regulation-et-equilibrage/"
+    }
+  ],
+  "products": [
+    {
+      "id": "copert-et-copex-tubes-plastiques",
+      "name": "Tube plastique \"Copert\"",
+      "category": "surface",
+      "sourceUrl": "https://www.bismart.tn/copert-et-copex-tubes-plastiques/",
+      "description": "Les tubes plastiques Copert (PE-RT) conviennent aux installations de surfaces chauffantes et rafraîchissantes.",
+      "specs": [
+        "Les tubes Copert sont conformes aux normes DIN 16833 / DIN 16834. Les deux tubes sont étanches à l’oxygène selon la norme DIN 4726.",
+        "Les dimensions suivantes sont proposées : 12 x 2,0 mm, 14 x 2,0 mm, 16 x 2,0 mm, 17 x 2,0 mm, 20 x 2,0 mm"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/01/db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1402152_2_frei-1024x973.jpg",
+      "variants": [
+        {
+          "reference": "1401952",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 200 m, 12 x 2 mm"
+        },
+        {
+          "reference": "1402052",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 240 m, 14 x 2 mm"
+        },
+        {
+          "reference": "1402054",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 600 m, 14 x 2 mm"
+        },
+        {
+          "reference": "1402152",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 240 m, 16 x 2 mm"
+        },
+        {
+          "reference": "1402154",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 600 m, 16 x 2 mm"
+        },
+        {
+          "reference": "1402252",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 240 m, 17 x 2 mm"
+        },
+        {
+          "reference": "1402254",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 600 m, 17 x 2 mm"
+        },
+        {
+          "reference": "1402352",
+          "description": "Tube plastique «Copert» PE-RT, longueur de la couronne 240 m, 20 x 2 mm"
+        }
+      ],
+      "imagePath": "bismart-assets/1402152_2_frei-1024x973.jpg",
+      "summary": "Les tubes plastiques Copert (PE-RT) conviennent aux installations de surfaces chauffantes et rafraîchissantes.",
+      "imageFile": "1402152_2_frei-1024x973.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/01/db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "id": "raccord-a-serrage-cofit-s",
+      "name": "Raccord à serrage «Cofit S»",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/raccord-a-serrage-cofit-s/",
+      "description": "Raccord à serrage «Cofit S» 14 x 2,0 mm x G ¾ écrou, nickelé, par 2",
+      "specs": [
+        "Raccord à serrage «Cofit S» 14 x 2,0 mm x G ¾ écrou, nickelé, par 2"
+      ],
+      "brand": "",
+      "datasheet": "/wp-content/uploads/2022/03/cofitraccord.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1507934.jpg",
+      "variants": [
+        {
+          "reference": "1507934",
+          "description": "Raccord à serrage «Cofit S» 14 x 2,0 mm x G ¾ écrou, nickelé, par 2"
+        },
+        {
+          "reference": "1507935",
+          "description": "Raccord à serrage «Cofit S» 16 x 2,0 mm x G ¾ écrou, nickelé, par 2"
+        },
+        {
+          "reference": "1507937",
+          "description": "Raccord à serrage «Cofit S» 17 x 2,0 mm x G ¾ écrou, nickelé, par 2"
+        },
+        {
+          "reference": "1507938",
+          "description": "Raccord à serrage «Cofit S» 18 x 2,0 mm x G ¾ écrou, nickelé, par 2"
+        },
+        {
+          "reference": "1507939",
+          "description": "Raccord à serrage «Cofit S» 20 x 2,0 mm x G ¾ écrou, nickelé, par 2"
+        },
+        {
+          "reference": "1507940",
+          "description": "Raccord à serrage «Cofit S» 20 x 2,5 mm x G ¾ écrou, nickelé, par 2"
+        }
+      ],
+      "imagePath": "bismart-assets/1507934.jpg",
+      "summary": "Raccord à serrage «Cofit S» 14 x 2,0 mm x G ¾ écrou, nickelé, par 2",
+      "imageFile": "1507934.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/cofitraccord.pdf"
+    },
+    {
+      "id": "robinet-a-tournant-spherique-a-joint-plat",
+      "name": "Robinet à tournant sphérique à joint plat",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/robinet-a-tournant-spherique-a-joint-plat/",
+      "description": "Robinet à tournant sphérique à joint plat avec manette rouge et thermomètre, DN 20",
+      "specs": [
+        "Robinet à tournant sphérique à joint plat avec manette rouge et thermomètre, DN 20"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/robinetthermo.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/kugelhahn_paar-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1406483",
+          "description": "Robinet à tournant sphérique à joint plat avec manette rouge et thermomètre, DN 20"
+        },
+        {
+          "reference": "1406484",
+          "description": "Robinet à tournant sphérique à joint plat avec manette rouge et thermomètre, DN 25"
+        },
+        {
+          "reference": "1406583",
+          "description": "Robinet à tournant sphérique à joint plat avec manette bleue et thermomètre, DN 20"
+        },
+        {
+          "reference": "1406584",
+          "description": "Robinet à tournant sphérique à joint plat avec manette bleue et thermomètre, DN 25"
+        }
+      ],
+      "imagePath": "bismart-assets/kugelhahn_paar-1024x1024.jpg",
+      "summary": "Robinet à tournant sphérique à joint plat avec manette rouge et thermomètre, DN 20",
+      "imageFile": "kugelhahn_paar-1024x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/robinetthermo.pdf"
+    },
+    {
+      "id": "copex-tubes-plastiques",
+      "name": "Tube plastique PER «Copex»",
+      "category": "surface",
+      "sourceUrl": "https://www.bismart.tn/copex-tubes-plastiques/",
+      "description": "Les tubes plastiques Copex (PER) conviennent aux installations de surfaces chauffantes et rafraîchissantes. Les tubes Copex sont conformes aux normes DIN 16892 / DIN 16893 / DIN EN ISO 15 875 / EN1264-4.",
+      "specs": [
+        "Les tubes sont étanches à l’oxygène selon la norme DIN 4726.",
+        "Les dimensions suivantes sont proposées : 12 x 2,0 mm, 14 x 2,0 mm, 16 x 2,0 mm, 17 x 2,0 mm, 20 x 2,0 mm, 26 x 3,0 mm et 32 x 3,0 mm."
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/tube-copex.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1400152_frei-1024x853.jpg",
+      "variants": [
+        {
+          "reference": "1400051",
+          "description": "Tube plastique «Copex» PER, 14 x 2 mm, longueur de la couronne 120 m"
+        },
+        {
+          "reference": "1400052",
+          "description": "Tube plastique «Copex» PER, 14 x 2 mm, longueur de la couronne 240 m"
+        },
+        {
+          "reference": "1400054",
+          "description": "Tube plastique «Copex» PER, 14 x 2 mm, longueur de la couronne 600 m"
+        },
+        {
+          "reference": "1400151",
+          "description": "Tube plastique «Copex» PER, 16 x 2 mm, longueur de la couronne 120 m"
+        },
+        {
+          "reference": "1400152",
+          "description": "Tube plastique «Copex» PER, 16 x 2 mm, longueur de la couronne 240 m"
+        },
+        {
+          "reference": "1400154",
+          "description": "Tube plastique «Copex» PER, 16 x 2 mm, longueur de la couronne 600 m"
+        },
+        {
+          "reference": "1400251",
+          "description": "Tube plastique «Copex» PER, 17 x 2 mm, longueur de la couronne 120 m"
+        },
+        {
+          "reference": "1400252",
+          "description": "Tube plastique «Copex» PER, 17 x 2 mm, longueur de la couronne 240 m"
+        },
+        {
+          "reference": "1400254",
+          "description": "Tube plastique «Copex» PER, 17 x 2 mm, longueur de la couronne 600 m"
+        },
+        {
+          "reference": "1400352",
+          "description": "Tube plastique «Copex» PER, 20 x 2 mm, longueur de la couronne 240 m"
+        },
+        {
+          "reference": "1400354",
+          "description": "Tube plastique «Copex» PER, 20 x 2 mm, longueur de la couronne 600 m"
+        },
+        {
+          "reference": "1400560",
+          "description": "Tube plastique «Copex» PER, 26 x 3 mm, longueur de la couronne 50 m"
+        },
+        {
+          "reference": "1400562",
+          "description": "Tube plastique «Copex» PER, 26 x 3 mm, longueur de la couronne 200 m"
+        },
+        {
+          "reference": "1400563",
+          "description": "Tube plastique «Copex» PER, 26 x 3 mm, longueur de la couronne 300 m"
+        },
+        {
+          "reference": "1400660",
+          "description": "Tube plastique «Copex» PER, 32 x 3 mm, longueur de la couronne 50 m"
+        }
+      ],
+      "imagePath": "bismart-assets/1400152_frei-1024x853.jpg",
+      "summary": "Les tubes plastiques Copex (PER) conviennent aux installations de surfaces chauffantes et rafraîchissantes.",
+      "imageFile": "1400152_frei-1024x853.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/tube-copex.pdf"
+    },
+    {
+      "id": "rail-a-serrage-pour-systeme-de-rail-a-serrage-cofloor",
+      "name": "Rail à serrage pour système de rail à serrage «Cofloor»",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/rail-a-serrage-pour-systeme-de-rail-a-serrage-cofloor/",
+      "description": "Autocollant, en polypropylène, écartement de serrage 5 cm, pour tube 14-16 mm, longueur 1 m",
+      "specs": [
+        "Rail à serrage pour système de rail à serrage «Cofloor» autocollant, en polypropylène, écartement de serrage 5 cm, pour tube 14 mm, longueur 1 m"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/Cofloor.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1402580_frei-1024x325.jpg",
+      "variants": [
+        {
+          "reference": "1402580",
+          "description": "Rail à serrage pour système de rail à serrage «Cofloor» autocollant, en polypropylène, écartement de serrage 5 cm, pour tube 14 mm, longueur 1 m"
+        },
+        {
+          "reference": "1402581",
+          "description": "Rail à serrage pour système de rail à serrage «Cofloor» autoétanche, en polypropylène, écartement de serrage 5 cm, pour tube 16 mm, longueur 1 m"
+        }
+      ],
+      "imagePath": "bismart-assets/1402580_frei-1024x325.jpg",
+      "summary": "Autocollant, en polypropylène, écartement de serrage 5 cm, pour tube 14-16 mm, longueur 1 m",
+      "imageFile": "1402580_frei-1024x325.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/Cofloor.pdf"
+    },
+    {
+      "id": "agrafe",
+      "name": "Agrafe",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/agrafe/",
+      "description": "Agrafe thermosoudée, en plastique, pour tubes 14, 16, 17 et 20 mm, 10 barrettes = 300 pièces",
+      "specs": [
+        "Agrafe thermosoudée, en plastique, pour tubes 14, 16, 17 et 20 mm, 10 barrettes = 300 pièces"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/Cofloor.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1402594_frei-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1402594",
+          "description": "Agrafe thermosoudée, en plastique, pour tubes 14, 16, 17 et 20 mm, 10 barrettes = 300 pièces"
+        }
+      ],
+      "imagePath": "bismart-assets/1402594_frei-1024x1024.jpg",
+      "summary": "Agrafe thermosoudée, en plastique, pour tubes 14, 16, 17 et 20 mm, 10 barrettes = 300 pièces",
+      "imageFile": "1402594_frei-1024x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/Cofloor.pdf"
+    },
+    {
+      "id": "rouleau-isolant-pour-systeme-a-agrafage-cofloor",
+      "name": "Rouleau isolant pour système à agrafage «Cofloor»",
+      "category": "surface",
+      "sourceUrl": "https://www.bismart.tn/rouleau-isolant-pour-systeme-a-agrafage-cofloor/",
+      "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 35-3 mm",
+      "specs": [
+        "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 35-3 mm"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/Base-mat-roll-fiche.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1402500_frei-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1402500",
+          "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 35-3 mm"
+        },
+        {
+          "reference": "1402505",
+          "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 30-3 mm"
+        },
+        {
+          "reference": "1402507",
+          "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 040, épaisseur 30-2 mm"
+        },
+        {
+          "reference": "1402510",
+          "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 25-2 mm"
+        },
+        {
+          "reference": "1402515",
+          "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 040, épaisseur 20-2 mm"
+        },
+        {
+          "reference": "1402520",
+          "description": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 20-2 mm"
+        }
+      ],
+      "imagePath": "bismart-assets/1402500_frei-1024x1024.jpg",
+      "summary": "Rouleau isolant pour système à agrafage «Cofloor» 10,0 x 1,0 m, en polystyrène expansé, groupe de conductivité thermique 045, épaisseur 35-3 mm",
+      "imageFile": "1402500_frei-1024x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/Base-mat-roll-fiche.pdf"
+    },
+    {
+      "id": "cofloor-systeme-de-dalle-a-plots",
+      "name": "Cofloor Système de dalle à plots",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/cofloor-systeme-de-dalle-a-plots/",
+      "description": "Le système de dalle à plots Cofloor se compose de dalles à plots et de tubes. Ce système peut être utilisé pour les nouvelles constructions et les rénovations. Les dalles à plots sont dotées d’une isolation thermique appropriée en PS (polystyrène) ou en PSE (polystyrène expansé) de différentes épaisseurs qui sert également d’isolation aux bruits de chocs. La géométrie spéciale des plots (taille de la grille 6 cm) permet de poser facilement les tubes",
+      "specs": [
+        "Dalle à plots NP-11 pour système de dalle à plots 1,44 x 0,84 m, avec isolation thermique en polystyrène expansé, groupe de conductivité thermique 035"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/NP.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1402210_frei-1-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1402330",
+          "description": "Dalle à plots NP-11 pour système de dalle à plots 1,44 x 0,84 m, avec isolation thermique en polystyrène expansé, groupe de conductivité thermique 035"
+        },
+        {
+          "reference": "1402430",
+          "description": "Dalle à plots NP-30 pour système de dalle à plots «Cofloor» 1,44 x 0,84 mm, ave isolation thermique et phonique en polystyrène expansé, groupe de conductivité thermique 040"
+        }
+      ],
+      "imagePath": "bismart-assets/1402210_frei-1-1024x1024.jpg",
+      "summary": "Le système de dalle à plots Cofloor se compose de dalles à plots et de tubes.",
+      "imageFile": "1402210_frei-1-1024x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/NP.pdf"
+    },
+    {
+      "id": "additif-pour-le-ciment",
+      "name": "Additif pour le ciment",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/additif-pour-le-ciment/",
+      "description": "C’est un additif liquide pour la réalisation de chapes pour sol chauffant. Améliore l’adhérence du mortier, est compatible avec les ciments usuels et la chaux, conserve ses qualités en milieu humide.",
+      "specs": [
+        "Obligatoire selon DTU. Améliore la fluidité du béton, favorise un bon enrobage du tube et ne modifie pas les caractéristiques du béton."
+      ],
+      "brand": "Oventrop",
+      "datasheet": null,
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1409095_frei-1-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1409095",
+          "description": "Additif pour le ciment"
+        }
+      ],
+      "imagePath": "bismart-assets/1409095_frei-1-1024x1024.jpg",
+      "summary": "C’est un additif liquide pour la réalisation de chapes pour sol chauffant.",
+      "imageFile": "1409095_frei-1-1024x1024.jpg"
+    },
+    {
+      "id": "regufloor-stations-de-regulation-pour-surfaces-chauffantes",
+      "name": "Regufloor Stations de régulation pour surfaces chauffantes",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/regufloor-stations-de-regulation-pour-surfaces-chauffantes/",
+      "description": "Ensemble DN 25 pour le réglage indépendant de la température de départ des surfaces chauffantes en combinaison avec les distributeurs/collecteurs.Ensemble de réglage se composant de :– pièces de raccordement– robinet inverseur à trois voies– régulateur de température avec sonde en applique– clapet ATS, Aquastat électrique comme protection contre la surchauffe– circulateur à haut rendement à réglage électronique",
+      "specs": [
+        "Ensemble de réglage «Regufloor HN» Chauffage pour raccordement au distributeur/collecteur, avec circulateur Wilo-Yonos PARA, DN 25"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/regufloor-HN.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/03/ov_115_16_00_freisteller-992x1024.jpg",
+      "variants": [
+        {
+          "reference": "1151600",
+          "description": "Ensemble de réglage «Regufloor HN» Chauffage pour raccordement au distributeur/collecteur, avec circulateur Wilo-Yonos PARA, DN 25"
+        }
+      ],
+      "imagePath": "bismart-assets/ov_115_16_00_freisteller-992x1024.jpg",
+      "summary": "Ensemble DN 25 pour le réglage indépendant de la température de départ des surfaces chauffantes en combinaison avec les distributeurs/collecteurs.Ensemble de réglage se composant de :– pièces de raccordement– robinet inverseur à trois…",
+      "imageFile": "ov_115_16_00_freisteller-992x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/regufloor-HN.pdf"
+    },
+    {
+      "id": "plaques-a-bornes",
+      "name": "Plaques à bornes",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/plaques-a-bornes/",
+      "description": "La plaque à bornes sert à câbler les réglages individuels des pièces et est utilisée pour la régulation de surfaces chauffantes et rafraîchissantes. Grâce à la plaque à bornes, une affectation simple des différentes pièces ou des circuits de chauffage peut être effectuée de manière centralisée. Selon la variante, il est possible de raccorder à la plaque à bornes jusqu’à 10 zones pour des systèmes de chauffage et de rafraîchissement avec jusqu’à 18 moteurs et 10 thermostats d’ambiance. En outre, d’autres composants tels qu’un circulateur, un transmetteur de signaux change over, un limiteur de température ou un capteur de point de rosée peuvent être câblés.",
+      "specs": [
+        "Plaque à bornes (6 zones de réglage) pour thermostats d’ambiance et moteurs, 24 V/230 V, chauffage"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/plaques-a-bornes-1.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1400981_frei-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1400980",
+          "description": "Plaque à bornes (6 zones de réglage) pour thermostats d’ambiance et moteurs, 24 V/230 V, chauffage"
+        },
+        {
+          "reference": "1400981",
+          "description": "Plaque à bornes (10 zones de réglage) pour thermostats d’ambiance et moteurs, 230 V, chauffage/rafraîchissement, commande du circulateur"
+        }
+      ],
+      "imagePath": "bismart-assets/1400981_frei-1024x1024.jpg",
+      "summary": "La plaque à bornes sert à câbler les réglages individuels des pièces et est utilisée pour la régulation de surfaces chauffantes et rafraîchissantes.",
+      "imageFile": "1400981_frei-1024x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/plaques-a-bornes-1.pdf"
+    },
+    {
+      "id": "moteur-electrothermique-aktor-t-2p",
+      "name": "Moteur électrothermique «Aktor T 2P»",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/moteur-electrothermique-aktor-t-2p/",
+      "description": "Les moteurs électrothermiques Oventrop sont montés dans des installations de chauffage, de ventilation et de climatisation et sont utilisés pour la régulation de la température ambiante, par ex. avec des radiateurs classiques, des radiateurs à robinetterie intégrée, des distributeurs/collecteurs pour installations de surfaces chauffantes, des plafonds chauffants, des plafonds rafraîchissants et des convecteurs en combinaison avec des thermostats d’ambiance tout ou rien.",
+      "specs": [
+        "Moteur électrothermique «Aktor T 2P» H NC, 230 V, fermé hors courant, tout ou rien, M 30 x 1,5"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/ti_aktor_t2p.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ov_101_24_15_freisteller-1-1024x1024.jpg",
+      "variants": [
+        {
+          "reference": "1012415",
+          "description": "Moteur électrothermique «Aktor T 2P» H NC, 230 V, fermé hors courant, tout ou rien, M 30 x 1,5"
+        }
+      ],
+      "imagePath": "bismart-assets/ov_101_24_15_freisteller-1-1024x1024.jpg",
+      "summary": "Les moteurs électrothermiques Oventrop sont montés dans des installations de chauffage, de ventilation et de climatisation et sont utilisés pour la régulation de la température ambiante, par ex.",
+      "imageFile": "ov_101_24_15_freisteller-1-1024x1024.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/ti_aktor_t2p.pdf"
+    },
+    {
+      "id": "unibox-e-rtl-regulation-de-la-temperature-de-retour",
+      "name": "Unibox E-RTL Régulation de la température de retour",
+      "category": "surface",
+      "sourceUrl": "https://bismart.tn/unibox-e-rtl-regulation-de-la-temperature-de-retour/",
+      "description": "La régulation de la température de retour Unibox sert à la régulation de la température de surfaces dans des pièces d’une taille allant jusqu’à 20 m², comme la salle de bains. Les Unibox sont particulièrement adaptés à l’installation ultérieure d’une régulation de la température de surfaces dans des systèmes de chauffage en utilisation combinée avec des radiateurs. L’Unibox se compose d’un boîtier encastrable avec robinet thermostatique, d’un limiteur de la température de retour intégré, d’un robinet de purge et de rinçage et d’un capot avec poignée manuelle intégrée. Le capot de l’Unibox E RTL est fermé. La plage de réglage est réglable entre 20 °C et 40 °C pour l’Unibox E-RTL.",
+      "specs": [
+        "Régulation de la température de retour «Unibox E RTL» blanc, fermé"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/03/E-RTl.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1022761_frei-1024x702.jpg",
+      "variants": [
+        {
+          "reference": "1022731",
+          "description": "Régulation de la température de retour «Unibox E RTL» blanc, fermé"
+        },
+        {
+          "reference": "1022760",
+          "description": "Régulation de la température de retour «Unibox E RTL» fermé, verre véritable blanc"
+        },
+        {
+          "reference": "1022761",
+          "description": "Régulation de la température de retour «Unibox E RTL» fermé, verre véritable noir"
+        }
+      ],
+      "imagePath": "bismart-assets/1022761_frei-1024x702.jpg",
+      "summary": "La régulation de la température de retour Unibox sert à la régulation de la température de surfaces dans des pièces d’une taille allant jusqu’à 20 m², comme la salle de bains.",
+      "imageFile": "1022761_frei-1024x702.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/03/E-RTl.pdf"
+    },
+    {
+      "id": "regumat-s-130-stations-pour-circuits-de-chauffage-direct",
+      "name": "Regumat S-130 Stations pour circuits de chauffage direct",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-s-130-stations-pour-circuits-de-chauffage-direct/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de :dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, fixation murale, entretoise à brides avec clapet ATS sur le retour pour empêcher toute circulation par gravité et isolation universelle modulable.Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat S-130» DN 20 avec Grundfos ALPHA 2.1 15-60et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/regumat-S-M-130-1.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-2.jpg",
+      "variants": [
+        {
+          "reference": "1355057",
+          "description": "Système de raccordement pour chaudières «Regumat S-130» DN 20 avec Grundfos ALPHA 2.1 15-60et isolation universelle"
+        },
+        {
+          "reference": "1355059",
+          "description": "Système de raccordement pour chaudières «Regumat S-130» DN 20 avec Wilo-Stratos PICO 15/1-6 etisolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-2.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-2.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/regumat-S-M-130-1.pdf"
+    },
+    {
+      "id": "regumat-m-130-stations-pour-circuits-de-chauffage-melange",
+      "name": "Regumat M-130 Stations pour circuits de chauffage Mélangé",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-m-130-stations-pour-circuits-de-chauffage-melange/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, fixation murale, vanne mélangeuse à trois voies avec clapet ATS et servo-moteur monté et isolation universelle modulable Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat M3-130» DN 20 avec Grundfos ALPHA 2.1 15-60 et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/regumat-S-M-130-1.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-3.jpg",
+      "variants": [
+        {
+          "reference": "1355257",
+          "description": "Système de raccordement pour chaudières «Regumat M3-130» DN 20 avec Grundfos ALPHA 2.1 15-60 et isolation universelle"
+        },
+        {
+          "reference": "1355259",
+          "description": "Système de raccordement pour chaudières «Regumat M3-130» DN 20 avec Wilo-Stratos PICO 15/1-6et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-3.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-3.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/regumat-S-M-130-1.pdf"
+    },
+    {
+      "id": "regumat-s-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct",
+      "name": "Regumat S-180 DN 25 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-s-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, entretoise à brides avec clapet ATS sur le retour pour empêcher toute circulation par gravité et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat S-180» DN 25 avec Wilo-Yonos PARA RS 25/6RKA, robinet d’isolement à tournant sphérique et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M-180-DN25.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-4.jpg",
+      "variants": [
+        {
+          "reference": "1357072",
+          "description": "Système de raccordement pour chaudières «Regumat S-180» DN 25 avec Wilo-Yonos PARA RS 25/6RKA, robinet d’isolement à tournant sphérique et isolation universelle"
+        },
+        {
+          "reference": "1357073",
+          "description": "Système de raccordement pour chaudières «Regumat S-180» DN 25 avec Grundfos ALPHA 2.1 25-60,robinet d’isolement à tournant sphérique et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-4.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-4.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-180-DN25.pdf"
+    },
+    {
+      "id": "regumat-m-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange",
+      "name": "Regumat M-180 DN 25 avec robinet d’isolement à tournant sphérique- circuit de chauffage mélangé",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-m-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, vanne mélangeuse à trois voies avec clapet ATS et servo-moteur monté et isolation universelle modulable. Le moteur peut être monté sans outil (« plug & play »). Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat M3-180» DN 25 avec Wilo-Yonos PARA RS25/6 RKA, robinet d’isolement à tournant sphérique et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M-180-DN25.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-5.jpg",
+      "variants": [
+        {
+          "reference": "1357272",
+          "description": "Système de raccordement pour chaudières «Regumat M3-180» DN 25 avec Wilo-Yonos PARA RS25/6 RKA, robinet d’isolement à tournant sphérique et isolation universelle"
+        },
+        {
+          "reference": "1357273",
+          "description": "Système de raccordement pour chaudières «Regumat M3-180» DN 25 avec Grundfos ALPHA 2.1 25-60, robinet d’isolement à tournant sphérique et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-5.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-5.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-180-DN25.pdf"
+    },
+    {
+      "id": "regumat-s-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct",
+      "name": "Regumat S-180 DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-s-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, entretoise à brides avec clapet ATS sur le retour pour empêcher toute circulation par gravité et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat S-180» DN 32 avec Grundfos ALPHA 2.1 32-60,robinet d’isolement à tournant sphérique et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M-180-DN32.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-6.jpg",
+      "variants": [
+        {
+          "reference": "1355076",
+          "description": "Système de raccordement pour chaudières «Regumat S-180» DN 32 avec Grundfos ALPHA 2.1 32-60,robinet d’isolement à tournant sphérique et isolation universelle"
+        },
+        {
+          "reference": "1355079",
+          "description": "Système de raccordement pour chaudières «Regumat S-180» DN 32 avec Wilo-Stratos PICO plus30/1-6, robinet d’isolement à tournant sphérique et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-6.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-6.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-180-DN32.pdf"
+    },
+    {
+      "id": "regumat-m3-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange",
+      "name": "Regumat M3-180 DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-m3-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, vanne mélangeuse à trois voies avec clapet ATS et servo-moteur monté et isolation universelle modulable. Le moteur peut être monté sans outil (« plug & play »). Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat M3-180» DN 32 avec Grundfos ALPHA 2.1 32-60, robinet d’isolement à tournant sphérique et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M-180-DN32.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-7.jpg",
+      "variants": [
+        {
+          "reference": "1355276",
+          "description": "Système de raccordement pour chaudières «Regumat M3-180» DN 32 avec Grundfos ALPHA 2.1 32-60, robinet d’isolement à tournant sphérique et isolation universelle"
+        },
+        {
+          "reference": "1355279",
+          "description": "Système de raccordement pour chaudières «Regumat M3-180» DN 32 avec Wilo-Stratos PICO plus30/1-6, robinet d’isolement à tournant sphérique et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-7.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-7.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-180-DN32.pdf"
+    },
+    {
+      "id": "regumat-s-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct",
+      "name": "Regumat S-180 plus DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-s-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, entretoise à brides avec clapet ATS sur le retour pour empêcher toute circulation par gravité et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat S-180 plus» DN 32 avec Grundfos MAGNA3 32-100, robinet d’isolement à tournant sphérique et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/RegumatS-M-180-plus-DN32.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-8.jpg",
+      "variants": [
+        {
+          "reference": "1355080",
+          "description": "Système de raccordement pour chaudières «Regumat S-180 plus» DN 32 avec Grundfos MAGNA3 32-100, robinet d’isolement à tournant sphérique et isolation universelle"
+        },
+        {
+          "reference": "1355081",
+          "description": "Système de raccordement pour chaudières «Regumat S-180 plus» DN 32 avec Wilo Stratos 30 1-10,robinet d’isolement à tournant sphérique et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-8.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-8.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/RegumatS-M-180-plus-DN32.pdf"
+    },
+    {
+      "id": "regumat-m3-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange",
+      "name": "Regumat M3-180 plus DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-m3-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour,robinet d’isolement à tournant sphérique en amont du circulateur, vanne mélangeuse à trois voies avec clapet ATS et servo-moteur monté et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat M3-180 plus» DN 32 Avec vanne mélangeuseà trois voies, moteur, isolation thermique et circulateur à haut rendement Grundfos"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/RegumatS-M-180-plus-DN32.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-9.jpg",
+      "variants": [
+        {
+          "reference": "1355280",
+          "description": "Système de raccordement pour chaudières «Regumat M3-180 plus» DN 32 Avec vanne mélangeuseà trois voies, moteur, isolation thermique et circulateur à haut rendement Grundfos"
+        },
+        {
+          "reference": "1355281",
+          "description": "Système de raccordement pour chaudières «Regumat M3-180 plus» DN 32 Avec vanne mélangeuse àtrois voies, moteur, isolation thermique et circulateur à haut rendement Wilo"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-9.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-9.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/RegumatS-M-180-plus-DN32.pdf"
+    },
+    {
+      "id": "regumat-s-220-plus-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct",
+      "name": "Regumat S-220 plus DN 40 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-s-220-plus-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, entretoise à brides avec clapet ATS sur le retour pour empêcher toute circulation par gravité et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat S-220» DN 40 avec Wilo Stratos 40/1-8 etisolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M-220-DN-40.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-10.jpg",
+      "variants": [
+        {
+          "reference": "1358251",
+          "description": "Système de raccordement pour chaudières «Regumat S-220» DN 40 avec Wilo Stratos 40/1-8 etisolation universelle"
+        },
+        {
+          "reference": "1358252",
+          "description": "Système de raccordement pour chaudières «Regumat S-220» DN 40 avec Grundfos MAGNA 3 40-100F et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-10.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-10.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-220-DN-40.pdf"
+    },
+    {
+      "id": "regumat-m3-220-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange",
+      "name": "Regumat M3-220 DN 40 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-m3-220-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, vanne mélangeuse à trois voies avec clapet ATS et servo-moteur monté et isolation universelle modulable.Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat M3-220» DN 40 avec Wilo Stratos 40/1-8 etisolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M-220-DN-40.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-11.jpg",
+      "variants": [
+        {
+          "reference": "1358351",
+          "description": "Système de raccordement pour chaudières «Regumat M3-220» DN 40 avec Wilo Stratos 40/1-8 etisolation universelle"
+        },
+        {
+          "reference": "1358352",
+          "description": "Système de raccordement pour chaudières «Regumat M3-220» DN 40 avec Grundfos MAGNA 3 40-100F et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-11.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-11.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-220-DN-40.pdf"
+    },
+    {
+      "id": "regumat-s-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct",
+      "name": "Regumat S-280 DN 50 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-s-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, entretoise à brides avec clapet ATS sur le retour pour empêcher toute circulation par gravité et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat S-280» DN 50 avec Wilo Stratos 50/1-12 etisolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M280-DN50.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-12.jpg",
+      "variants": [
+        {
+          "reference": "1358551",
+          "description": "Système de raccordement pour chaudières «Regumat S-280» DN 50 avec Wilo Stratos 50/1-12 etisolation universelle"
+        },
+        {
+          "reference": "1358552",
+          "description": "Système de raccordement pour chaudières «Regumat S-280» DN 50 avec Grundfos MAGNA 3 50-120F et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-12.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-12.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M280-DN50.pdf"
+    },
+    {
+      "id": "regumat-m3-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange",
+      "name": "Regumat M3-280 DN 50 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-m3-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "description": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie. Se composant de : dispositif d’arrêt avec 2 robinets à tournant sphérique pour l’isolement du circuit de chauffage, 2 thermomètres intégrés aux manettes pour l’affichage de la température de départ et de retour, robinet d’isolement à tournant sphérique en amont du circulateur, vanne mélangeuse à trois voies avec clapet ATS et servo-moteur monté et isolation universelle modulable. Les stations Regumat se caractérisent par un raccordement rapide et peu encombrant des chaudières à la tuyauterie. Un haut niveau de fiabilité fonctionnelle est assuré par des composants ne nécessitant aucun entretien et des matériaux de haute qualité.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat M3-280» DN 50 avec Wilo Stratos 50/1-12 etisolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-S-M280-DN50.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-13.jpg",
+      "variants": [
+        {
+          "reference": "1358651",
+          "description": "Système de raccordement pour chaudières «Regumat M3-280» DN 50 avec Wilo Stratos 50/1-12 etisolation universelle"
+        },
+        {
+          "reference": "1358652",
+          "description": "Système de raccordement pour chaudières «Regumat M3-280» DN 50 avec Grundfos MAGNA 3 50-120F et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-13.jpg",
+      "summary": "Groupe de robinetterie pour le raccordement de la chaudière à la tuyauterie.",
+      "imageFile": "ArticleImageHandler-13.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M280-DN50.pdf"
+    },
+    {
+      "id": "regumat-f-stations-pour-le-reglage-dune-valeur-fixe",
+      "name": "Regumat F Stations pour le réglage d'une valeur fixe",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-f-stations-pour-le-reglage-dune-valeur-fixe/",
+      "description": "Pour le raccordement d’un circuit de chauffage à régulation thermique. Les stations servent à la régulation et la limitation de la température de départ dans des systèmes combinés de chauffage par radiateurs et par surfaces chauffantes. Elles comprennent tous les composants nécessaires au raccordement de générateurs de chaleur, de circulateur et de la tuyauterie. La température de départ est régulée dans une plage de 20 °C à 50 °C à l’aide d’une vanne mélangeuse à trois voies combinée à un régulateur de température avec sonde d’immersion.",
+      "specs": [
+        "Système de raccordement pour chaudières «Regumat F-180» DN 25 avec robinet d’isolement àtournant sphérique avec Grundfos ALPHA2.1 25-60 et isolation universelle"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Regumat-F-FR-DN25.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-14.jpg",
+      "variants": [
+        {
+          "reference": "1354274",
+          "description": "Système de raccordement pour chaudières «Regumat F-180» DN 25 avec robinet d’isolement àtournant sphérique avec Grundfos ALPHA2.1 25-60 et isolation universelle"
+        },
+        {
+          "reference": "1354276",
+          "description": "Système de raccordement pour chaudières «Regumat F-180» DN 25 avec robinet d’isolement àtournant sphérique avec Wilo-Stratos Pico 25/1-6 et isolation universelle"
+        },
+        {
+          "reference": "1354087",
+          "description": "Système de raccordement pour chaudières «Regumat FR-180» DN 25 avec Grundfos ALPHA2.1 25-60N et isolation universelle"
+        },
+        {
+          "reference": "1354097",
+          "description": "Système de raccordement pour chaudières «Regumat FR-180» DN 25 avec Wilo-Stratos PICO plus25/1-6 N et isolation universelle"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-14.jpg",
+      "summary": "Pour le raccordement d’un circuit de chauffage à régulation thermique.",
+      "imageFile": "ArticleImageHandler-14.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-F-FR-DN25.pdf"
+    },
+    {
+      "id": "regumat-blocs-de-repartition",
+      "name": "Regumat Blocs de répartition",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regumat-blocs-de-repartition/",
+      "description": "Bloc de répartition pour «Regumat» DN 20 avec isolation, pour 2 circuits de chauffage, acier",
+      "specs": [
+        "Bloc de répartition pour «Regumat» DN 20 avec isolation, pour 2 circuits de chauffage, acier"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Bloc-de-repartition.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-15.jpg",
+      "variants": [
+        {
+          "reference": "1351482",
+          "description": "Bloc de répartition pour «Regumat» DN 20 avec isolation, pour 2 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351483",
+          "description": "Bloc de répartition pour «Regumat» DN 20 avec isolation, pour 3 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351582",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation, pour 2 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351583",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation, pour 3 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351584",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation, pour 4 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351585",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation pour 5 circuit se chauffage, acier"
+        },
+        {
+          "reference": "1351586",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation, pour 6 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351587",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation, pour 7 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351588",
+          "description": "Bloc de répartition pour «Regumat» DN 25 avec isolation, pour 8 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351672",
+          "description": "Bloc de répartition pour «Regumat» DN 32 avec robinet d’isolement à tournant sphérique avecisolation, pour 2 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351673",
+          "description": "Bloc de répartition pour «Regumat» DN 32 avec robinet d’isolement à tournant sphérique avecisolation, pour 3 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351674",
+          "description": "Bloc de répartition pour «Regumat» DN 32 avec robinet d’isolement à tournant sphérique avecisolation, pour 4 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351675",
+          "description": "Bloc de répartition pour «Regumat» DN 32 avec robinet d’isolement à tournant sphérique avecisolation, pour 5 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351692",
+          "description": "Bloc de répartition pour «Regumat» DN 40 / 50 avec isolation, pour 2 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351693",
+          "description": "Bloc de répartition pour «Regumat» DN 40 / 50 avec isolation, pour 3 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351694",
+          "description": "Bloc de répartition pour «Regumat» DN 40 / 50 avec isolation, pour 4 circuits de chauffage, acier"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-15.jpg",
+      "summary": "Bloc de répartition pour «Regumat» DN 20 avec isolation, pour 2 circuits de chauffage, acier",
+      "imageFile": "ArticleImageHandler-15.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Bloc-de-repartition.pdf"
+    },
+    {
+      "id": "hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition",
+      "name": "HydroFixx Combinaisons échangeur hydraulique/bloc de répartition",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition/",
+      "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 20, pour 2circuits de chauffage",
+      "specs": [
+        "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 20, pour 2circuits de chauffage"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Hydrofixx.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/06/1351758_frei-300x300.jpg",
+      "variants": [
+        {
+          "reference": "1351568",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 20, pour 2circuits de chauffage"
+        },
+        {
+          "reference": "1351569",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 20, pour 3circuits de chauffage"
+        },
+        {
+          "reference": "1351698",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 25, pour 2circuits de chauffage"
+        },
+        {
+          "reference": "1351699",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 25, pour 3circuits de chauffage"
+        },
+        {
+          "reference": "1351678",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat plus» DN 32avec robinet d’isolement à tournant sphérique avec isolation, pour 2 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351679",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat plus» DN 32avec robinet d’isolement à tournant sphérique avec isolation, pour 3 circuits de chauffage, acier"
+        },
+        {
+          "reference": "1351778",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 40/ DN50, pour 2 circuits de chauffage"
+        },
+        {
+          "reference": "1351779",
+          "description": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 40/ DN50, pour 3 circuits de chauffage"
+        }
+      ],
+      "imagePath": "bismart-assets/1351758_frei-300x300.jpg",
+      "summary": "Combinaison échangeur hydraulique/bloc de répartition «HydroFixx» pour «Regumat» DN 20, pour 2circuits de chauffage",
+      "imageFile": "1351758_frei-300x300.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Hydrofixx.pdf"
+    },
+    {
+      "id": "regtronic-regulateurs-electroniques",
+      "name": "Régulateur de chauffage \"Regtronic RH\"",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/regtronic-regulateurs-electroniques/",
+      "description": "Les régulateurs électroniques d’Oventrop assurent une utilisation efficace de l’énergie pour le chauffage et le rafraîchissement. Ils permettent le contrôle, la combinaison et la surveillance de différentes fonctions des domaines de la production, de la distribution et du transfert vers un système intelligent. Les régulateurs peuvent prendre en charge la coordination de différents générateurs de chaleur (y compris les chaudières à gaz, les chaudières à combustibles solides ou les systèmes solaires thermiques) afin de garantir un fonctionnement économique.",
+      "specs": [
+        "Régulateur de chauffage «Regtronic RH» avec 1 capteur extérieur (pour application bus), 2 capteuradditionnels (PT 1000) et commande à distance incluant capteur de température ambiante (PT 1000)"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/01/db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-17.jpg",
+      "variants": [
+        {
+          "reference": "1152080",
+          "description": "Régulateur de chauffage «Regtronic RH» avec 1 capteur extérieur (pour application bus), 2 capteuradditionnels (PT 1000) et commande à distance incluant capteur de température ambiante (PT 1000)"
+        },
+        {
+          "reference": "1152083",
+          "description": "Régulateur de chauffage «Regtronic RH» avec 1 capteur extérieur (pour application bus) et 3capteurs additionnels (PT1000)"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-17.jpg",
+      "summary": "Les régulateurs électroniques d’Oventrop assurent une utilisation efficace de l’énergie pour le chauffage et le rafraîchissement.",
+      "imageFile": "ArticleImageHandler-17.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/01/db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "id": "station-de-remplissage-pour-installations-de-chauffage",
+      "name": "Station de remplissage pour installations de chauffage",
+      "category": "chaufferie",
+      "sourceUrl": "https://bismart.tn/station-de-remplissage-pour-installations-de-chauffage/",
+      "description": "Station de remplissage pour installations de chauffage avec filtre, réducteur de pression,séparateur du système et raccordement d’évacuation, DN 15",
+      "specs": [
+        "Station de remplissage pour installations de chauffage avec filtre, réducteur de pression,séparateur du système et raccordement d’évacuation, DN 15"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Station-de-remplissage-auto.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-18.jpg",
+      "variants": [
+        {
+          "reference": "1055004",
+          "description": "Station de remplissage pour installations de chauffage avec filtre, réducteur de pression,séparateur du système et raccordement d’évacuation, DN 15"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler-18.jpg",
+      "summary": "Station de remplissage pour installations de chauffage avec filtre, réducteur de pression,séparateur du système et raccordement d’évacuation, DN 15",
+      "imageFile": "ArticleImageHandler-18.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Station-de-remplissage-auto.pdf"
+    },
+    {
+      "id": "robinet-dequilibrage-hydrocontrol-vtr",
+      "name": "Robinet d'équilibrage «Hydrocontrol VTR»",
+      "category": "regulation",
+      "sourceUrl": "https://bismart.tn/robinet-dequilibrage-hydrocontrol-vtr/",
+      "description": "Les robinets d’équilibrage Oventrop « Hydrocontrol VTR »se montent sur les colonnes d’installations de chauffage central à eau chaude et de rafraîchissement et permettent un équilibrage hydraulique des colonnes entre elles. L’équilibrage s’effectue par un préréglage qui peut être reproduit à volonté.",
+      "specs": [
+        "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 10, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze."
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Hydrocontrol-VTR-DN10-50.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1060216tif.jpg",
+      "variants": [
+        {
+          "reference": "1060303",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 10, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze."
+        },
+        {
+          "reference": "1060304",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 15, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060306",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 20, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060306",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 20, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060308",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 25, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060310",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 32, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060312",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 40, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060316",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 50, filetage femelle des deux côtés, avec 1 prisede pression et 1 robinet à tournant sphérique, bronze"
+        },
+        {
+          "reference": "1060203",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 10, filetage femelle des deux côtés, avec 2prises de pression, bronze"
+        },
+        {
+          "reference": "1060204",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 15, 2 prises de pression, technique à aiguille,bronze"
+        },
+        {
+          "reference": "1060206",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 20, filetage femelle des deux côtés, avec 2prises de pression, bronze"
+        },
+        {
+          "reference": "1060208",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 25, filetage femelle des deux côtés, avec 2prises de pression, bronze"
+        },
+        {
+          "reference": "1060210",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 32, filetage femelle des deux côtés, avec 2prises de pression, bronze"
+        },
+        {
+          "reference": "1060212",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 40, filetage femelle des deux côtés, avec 2prises de pression, bronze"
+        },
+        {
+          "reference": "1060216",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 50, filetage femelle des deux côtés, avec 2prises de pression, bronze"
+        },
+        {
+          "reference": "1060103",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 10, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060104",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 15, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060106",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 20, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060108",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 25, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060110",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 32, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060112",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 40, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060116",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 25 DN 50, filetage femelle des deux côtés, avecbouchons, bronze"
+        },
+        {
+          "reference": "1060503",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 10, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        },
+        {
+          "reference": "1060504",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 15, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        },
+        {
+          "reference": "1060506",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 20, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        },
+        {
+          "reference": "1060508",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 25, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        },
+        {
+          "reference": "1060510",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 32, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        },
+        {
+          "reference": "1060512",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 40, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        },
+        {
+          "reference": "1060516",
+          "description": "Robinet d’équilibrage «Hydrocontrol VTR» PN 16 DN 50, filetage mâle des deux côtés avec écrousd’accouplement, avec bouchons, bronze"
+        }
+      ],
+      "imagePath": "bismart-assets/1060216tif.jpg",
+      "summary": "Les robinets d’équilibrage Oventrop « Hydrocontrol VTR »se montent sur les colonnes d’installations de chauffage central à eau chaude et de rafraîchissement et permettent un équilibrage hydraulique des colonnes entre elles.",
+      "imageFile": "1060216tif.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Hydrocontrol-VTR-DN10-50.pdf"
+    },
+    {
+      "id": "hydromat-dtr",
+      "name": "Hydromat DTR",
+      "category": "regulation",
+      "sourceUrl": "https://bismart.tn/hydromat-dtr/",
+      "description": "Les régulateurs de pression différentielle Oventrop sont des régulateurs proportionnels fonctionnant sans énergie auxiliaire. Ils sont utilisés dans des installations de chauffage ou de rafraîchissement et maintiennent la pression différentielle constante selon une bande proportionnelle nécessaire à l’équilibrage hydraulique des colonnes.",
+      "specs": [
+        "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 15, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Hydromat-DTR-15-50.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1064504_frei.jpg",
+      "variants": [
+        {
+          "reference": "1064504",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 15, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064506",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 20, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064508",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 25, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064510",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 32, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064512",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 40, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064516",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 50, filetage femelle des deux côtés,valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064704",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 15, filetage femelle des deux côtés,valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064708",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 25, filetage femelle des deux côtés,valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064710",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 32, filetage femelle des deux côtés,valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064712",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 40, filetage femelle des deux côtés,valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064716",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 50, filetage femelle des deux côtés,valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064604",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 15, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064606",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 20, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064608",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 25, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064610",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 32, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064612",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 40, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064616",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 50, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 50-300 mbar, bronze"
+        },
+        {
+          "reference": "1064804",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 15, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064806",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 20, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064808",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 25, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064810",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 32, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064812",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 40, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 250-700 mbar, bronze"
+        },
+        {
+          "reference": "1064816",
+          "description": "Régulateur de pression différentielle «Hydromat DTR» PN 16 DN 50, filetage mâle des deux côtésavec écrous d’accouplement, valeur de consigne 250-700 mbar, bronze"
+        }
+      ],
+      "imagePath": "bismart-assets/1064504_frei.jpg",
+      "summary": "Les régulateurs de pression différentielle Oventrop sont des régulateurs proportionnels fonctionnant sans énergie auxiliaire.",
+      "imageFile": "1064504_frei.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Hydromat-DTR-15-50.pdf"
+    },
+    {
+      "id": "cocon-qtz",
+      "name": "Cocon QTZ",
+      "category": "regulation",
+      "sourceUrl": "https://bismart.tn/cocon-qtz/",
+      "description": "Vanne de régulation indépendante de la pression pour l’équilibrage hydronique dynamique des échangeurs de chaleur, par exemple les ventilo-convecteurs ou les plafonds rafraîchissants et les conduites de distribution dans les systèmes de chauffage et de refroidissement à circuit fermé. La combinaison de vannes se compose d’un régulateur de débit à fonctionnement automatique et d’une vanne de régulation et peut être équipée d’un actionneur ou d’une tête de régulation manuelle.",
+      "specs": [
+        "Robinet de réglage «Cocon QTZ» sans prises de pression DN 20, entrée : raccord, sortie : filetagefemelle, 250-1800 l/h"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/OV-Cocon-QTZ.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler.jpg",
+      "variants": [
+        {
+          "reference": "1143606",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 20, entrée : raccord, sortie : filetagefemelle, 250-1800 l/h"
+        },
+        {
+          "reference": "1143608",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 25, PN 25, 400-2500 l/h, filetagemâle/filetage femelle"
+        },
+        {
+          "reference": "1143610",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 32, entrée : raccord, sortie : filetagefemelle, 600-4800 l/h"
+        },
+        {
+          "reference": "1143704",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 15, entrée : raccord, sortie : filetagefemelle, 200-1300 l/h"
+        },
+        {
+          "reference": "1145504",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 sans prises de pression DN 15, entrée : raccord, sortie :filetage femelle, 30-210 l/h"
+        },
+        {
+          "reference": "1145506",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 20, entrée : raccord, sortie :filetage femelle, 150-1050 l/h"
+        },
+        {
+          "reference": "1145704",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 15, entrée : raccord, sortie :filetage femelle, 150-1050 l/h"
+        },
+        {
+          "reference": "1143206",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 20, filetage mâle des deux côtes,250-1800 l/h, avec orifice de mesure monté"
+        },
+        {
+          "reference": "1143208",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 25, filetage femelle des deuxcôtés, 400-2500 l/h"
+        },
+        {
+          "reference": "1143210",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 32, entrée : raccord, sortie :filetage femelle, 600-4800 l/h"
+        },
+        {
+          "reference": "1143304",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 15, entrée : raccord, sortie :filetage femelle, 200-1300 l/h"
+        },
+        {
+          "reference": "1060208",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 15, entrée : raccord, sortie :filetage femelle, 200-1300 l/h"
+        },
+        {
+          "reference": "1146004",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, entrée : raccord, sortie :filetage femelle, 30-210 l/h"
+        },
+        {
+          "reference": "1146006",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 20, entrée : raccord, sortie :filetage femelle, 150-1050 l/h"
+        },
+        {
+          "reference": "1146204",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, entrée : raccord, sortie :filetage femelle, 150-1050 l/h"
+        },
+        {
+          "reference": "1143663",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 10, filetage mâle des deux côtés, 150-700 l/h"
+        },
+        {
+          "reference": "1143666",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 20, PN 25, 250-1800 l/h, filetage mâledes deux côtés"
+        },
+        {
+          "reference": "1143668",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 25, PN 25, 400-2500 l/h, filetage mâledes deux côtés"
+        },
+        {
+          "reference": "1143670",
+          "description": "Vanne de contrôle Cocon QTZ sans prises de pression DN 32, filetage mâle des deux côtés, 600-4800l/h"
+        },
+        {
+          "reference": "1143764",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 15, filetage mâle des deux côtés, 200-1300 l/h"
+        },
+        {
+          "reference": "1145563",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 10, filetage mâle des deux côtés,30-210 l/h"
+        },
+        {
+          "reference": "1145564",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 15, filetage mâle des deux côtés,30-210 l/h"
+        },
+        {
+          "reference": "1145566",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 20, filetage mâle des deux côtés,150-1050 l/h"
+        },
+        {
+          "reference": "1145663",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 10, filetage mâle des deux côtés,90-450 l/h"
+        },
+        {
+          "reference": "1145764",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 15, filetage mâle des deux côtés,150-1050 l/h"
+        },
+        {
+          "reference": "1143263",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 10, filetage mâle des deux côtés,150-700 l/h"
+        },
+        {
+          "reference": "1143266",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 20, PN 25, 250-1800 l/h, filetagemâle des deux côtés"
+        },
+        {
+          "reference": "1143268",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 25, filetage mâle des deux côtés,400-2500 l/h"
+        },
+        {
+          "reference": "1143270",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 32, filetage femelle des deuxcôtés, 600-4800 l/h"
+        },
+        {
+          "reference": "1143364",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 15, filetage mâle des deux côtés,200-1300 l/h"
+        },
+        {
+          "reference": "1146063",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 10, filetage mâle des deux côtés,30-210 l/h"
+        },
+        {
+          "reference": "1146064",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, filetage mâle des deux côtés,30-210 l/h"
+        },
+        {
+          "reference": "1146066",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 20, filetage mâle des deux côtés,150-1050 l/h"
+        },
+        {
+          "reference": "1146163",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 10, filetage mâle des deux côtés,90-450 l/h"
+        },
+        {
+          "reference": "1146264",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, filetage mâle des deux côtés,150-1050 l/h"
+        },
+        {
+          "reference": "1147306",
+          "description": "Vanne de contrôle Cocon QTZ sans prises de pression DN 20, PN 25, 250-1800 l/h, filetage femelledes deux côtés"
+        },
+        {
+          "reference": "1147308",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 sans prises de pression DN 25, filetage femelle des deuxcôtés, 400-2500 l/h"
+        },
+        {
+          "reference": "1147310",
+          "description": "Vanne de contrôle Cocon QTZ sans prises de pression DN 32, PN 25, 600-4800 l/h, filetage femelledes deux côtés"
+        },
+        {
+          "reference": "1147404",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 sans prises de pression DN 15, filetage femelle des deuxcôtés, 200-1300 l/h"
+        },
+        {
+          "reference": "1147504",
+          "description": "Robinet de réglage «Cocon QTZ» sans prises de pression DN 15, filetage femelle des deux côtés, 30-210 l/h"
+        },
+        {
+          "reference": "1147506",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 20, filetage femelle des deuxcôtés, 150-1050 l/h"
+        },
+        {
+          "reference": "1147704",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 sans prises de pression DN 15, filetage femelle des deuxcôtés, 150-1050 l/h"
+        },
+        {
+          "reference": "1148504",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, filetage femelle des deuxcôtés, 30-210 l/h"
+        },
+        {
+          "reference": "1148506",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 20, filetage femelle des deuxcôtés, 150-1050 l/h"
+        },
+        {
+          "reference": "1148704",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, filetage femelle des deuxcôtés, 150-1050 l/h"
+        },
+        {
+          "reference": "1149306",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 20, PN 25, 250-1800 l/h, filetagefemelle des deux côtés"
+        },
+        {
+          "reference": "1149308",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 25, filetage femelle des deuxcôtés, 400-2500 l/h"
+        },
+        {
+          "reference": "1149310",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 32, filetage femelle des deuxcôtés, 600-4800 l/h"
+        },
+        {
+          "reference": "1149404",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 15, filetage femelle des deuxcôtés, 200-1300 l/h"
+        },
+        {
+          "reference": "1144564",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 15, filetage mâle des deux côtés,30 – 210 l/h, avec orifice de mesure monté"
+        },
+        {
+          "reference": "1144566",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 20, filetage mâle des deux côtés,150-1050 l/h, avec orifice de mesure monté"
+        },
+        {
+          "reference": "1144764",
+          "description": "Robinet de réglage «Cocon QTZ» PN 16 avec prises de pression DN 15, filetage mâle des deux côtés,150-1050 l/h, avec orifice de mesure monté"
+        },
+        {
+          "reference": "1144966",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 20, filetage mâle des deux côtes,250-1800 l/h, avec orifice de mesure monté"
+        },
+        {
+          "reference": "1145064",
+          "description": "Robinet de réglage «Cocon QTZ» PN 25 avec prises de pression DN 15, filetage mâle des deux côtes,200-1300 l/h, avec orifice de mesure monté"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandler.jpg",
+      "summary": "Vanne de régulation indépendante de la pression pour l’équilibrage hydronique dynamique des échangeurs de chaleur, par exemple les ventilo-convecteurs ou les plafonds rafraîchissants et les conduites de distribution dans les systèmes de…",
+      "imageFile": "ArticleImageHandler.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/OV-Cocon-QTZ.pdf"
+    },
+    {
+      "id": "multiblock-t-raccords-avec-robinet-thermostatique",
+      "name": "Multiblock T Raccords avec robinet thermostatique",
+      "category": "regulation",
+      "sourceUrl": "https://www.bismart.tn/multiblock-t-raccords-avec-robinet-thermostatique/",
+      "description": "Le raccord Multiblock T est une combinaison de robinet thermostatique et de raccord sur le radiateur. Grâce au mécanisme spécial AV9U, le raccord est non seulement à réglage progressif, mais la position de l’aller et du retour peuvent être choisis librement, car le sens du débit du fluide ne doit pas être pris en compte. Selon la version, le raccordement au radiateur se fait soit avec écrou G 3/4 et pièce à encastrer pour les radiateurs avec filetage mâle G 3/4 (eurocône), soit avec écrou G 3/4 et mamelon pour les radiateurs avec filetage femelle G 1/2. Les fonctions suivantes sont disponibles : préréglage pour l’équilibrage hydraulique, fermeture, vidange et remplissage. Le raccord Multiblock T est disponible en version droit et équerre ainsi qu’en version orientable et est fabriqué en laiton nickelé, l’entraxe est de 50 mm.",
+      "specs": [
+        "Raccord «Multiblock T» bitube, G ¾ écrou x G ¾ M, modèle droit, laiton, nickelé"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Multiblock-T.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/1184083_frei.jpg",
+      "variants": [
+        {
+          "reference": "1184013",
+          "description": "Raccord «Multiblock T» bitube, G ¾ écrou x G ¾ M, modèle droit, laiton, nickelé"
+        },
+        {
+          "reference": "1184083",
+          "description": "Raccord «Multiblock T» bitube, G ½ M x G ¾ M, modèle droit, laiton"
+        },
+        {
+          "reference": "1184023",
+          "description": "Raccord «Multiblock T» mono-/bitube, G ¾ écrou x G ¾ M, modèle droit, laiton, nickelé"
+        },
+        {
+          "reference": "1184033",
+          "description": "Raccord «Multiblock T» mono-/bitube, G ½ M x G ¾ M, modèle droit, laiton, nickelé"
+        },
+        {
+          "reference": "1184014",
+          "description": "Raccord «Multiblock T» bitube, G ¾ écrou x G ¾ M, modèle équerre, laiton, nickelé"
+        },
+        {
+          "reference": "1184084",
+          "description": "Raccord «Multiblock T» bitube, G ½ M x G ¾ M, modèle équerre, laiton"
+        },
+        {
+          "reference": "1184024",
+          "description": "Raccord «Multiblock T» mono-/bitube, G ¾ écrou x G ¾ M, modèle équerre, laiton, nickelé"
+        },
+        {
+          "reference": "1184034",
+          "description": "Raccord «Multiblock T» mono-/bitube, G ½ M x G ¾ M, modèle équerre, laiton, nickelé"
+        },
+        {
+          "reference": "1184025",
+          "description": "Raccord «Multiblock TF» mono-/bitube, G ¾ écrou x G ¾ M, orientable, laiton, nickelé"
+        },
+        {
+          "reference": "1184035",
+          "description": "Raccord «Multiblock TF» mono-/bitube, G ½ M x G ¾ M, orientable, laiton, nickelé"
+        },
+        {
+          "reference": "1184184",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/Uni SH», modèle droit, blanc"
+        },
+        {
+          "reference": "1184384",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/Uni SH», modèle équerre,design acier inoxydable"
+        },
+        {
+          "reference": "1184183",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/Uni SH», modèle droit, blanc"
+        },
+        {
+          "reference": "1184283",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/Uni SH», modèle droit, chromé"
+        },
+        {
+          "reference": "1184383",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/Uni SH», modèle droit, designacier inoxydable"
+        },
+        {
+          "reference": "1184185",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/pinox H», modèle droit, blanc"
+        },
+        {
+          "reference": "1184186",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/pinox H», modèle équerre,blanc"
+        },
+        {
+          "reference": "1184285",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/pinox H», modèle droit, chromé"
+        },
+        {
+          "reference": "1184286",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T/pinox H», modèle équerre,chromé"
+        },
+        {
+          "reference": "1184135",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock TF/Uni SH», orientable, blanc"
+        },
+        {
+          "reference": "1184235",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock TF/Uni SH», orientable, chromé"
+        }
+      ],
+      "imagePath": "bismart-assets/1184083_frei.jpg",
+      "summary": "Le raccord Multiblock T est une combinaison de robinet thermostatique et de raccord sur le radiateur.",
+      "imageFile": "1184083_frei.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Multiblock-T.pdf"
+    },
+    {
+      "id": "multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour",
+      "name": "Multiblock T-RTL Raccords avec robinet thermostatique et limiteur de la température de retour",
+      "category": "regulation",
+      "sourceUrl": "https://www.bismart.tn/multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour/",
+      "description": "Le raccord Multiblock T-RTL est conçu pour l’utilisation combinée de radiateurs et d’une régulation de la température de surfaces dans des systèmes bitubes. Le raccord est équipé d’un mécanisme AV9 à préréglage progressif pour l’équilibrage hydraulique et d’un régulateur pour la limitation de la température de retour. La température ambiante et la température de retour sont réglées séparément. Le raccordement vers le radiateur est à étanchéité souple.Les fonctions suivantes sont disponibles : préréglage pour l’équilibrage hydraulique, fermeture et limitation de la température de retour pour la régulation de la température de surfaces. Le raccord Multiblock T-RTL est disponible en version équerre et est fabriqué en laiton nickelé, l’entraxe est de 50 mm. Un gabarit de montage est inclus dans la livraison.",
+      "specs": [
+        "Raccord «Multiblock T-RTL» bitube, avec robinet RTL additionnel, G ¾ M, modèle équerre, laiton,nickelé"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Multiblock-T-RTL.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandle.jpg",
+      "variants": [
+        {
+          "reference": "1184016",
+          "description": "Raccord «Multiblock T-RTL» bitube, avec robinet RTL additionnel, G ¾ M, modèle équerre, laiton,nickelé"
+        },
+        {
+          "reference": "1184086",
+          "description": "Raccord «Multiblock T-RTL» bitube, avec robinet RTL additionnel, Rp ½ F, modèle équerre, laiton"
+        },
+        {
+          "reference": "1184188",
+          "description": "Jeu de raccordement pour radiateurs sèche-serviettes «Multiblock T-RTL/Uni SH», modèle équerre,blanc"
+        }
+      ],
+      "imagePath": "bismart-assets/ArticleImageHandle.jpg",
+      "summary": "Le raccord Multiblock T-RTL est conçu pour l’utilisation combinée de radiateurs et d’une régulation de la température de surfaces dans des systèmes bitubes.",
+      "imageFile": "ArticleImageHandle.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Multiblock-T-RTL.pdf"
+    },
+    {
+      "id": "aktor-t-moteurs-electrothermiques",
+      "name": "Aktor T Moteurs électrothermiques",
+      "category": "regulation",
+      "sourceUrl": "https://bismart.tn/aktor-t-moteurs-electrothermiques/",
+      "description": "Moteurs électrothermiques Oventrop tout ou rien, avec fonction First-open (sauf moteurs ouverts hors courant) et affichage de la levée. Disponible comme modèle fermé hors courant ou ouvert hors courant. Position de montage indifférente. Montage facile à l’aide de l’adaptateur à emboîtement pour robinets. Ils peuvent être utilisés, par exemple, avec des radiateurs conventionnels, des radiateurs à robinetterie intégrée, des distributeurs/collecteurs pour circuits de chauffage, des plafonds chauffants, des plafonds rafraîchissants et des appareils à induction en combinaison avec des thermostats d’ambiance tout ou rien",
+      "specs": [
+        "Moteur électrothermique «Aktor T 2P» H NC, 230 V, fermé hors courant, tout ou rien, M 30 x 1,5"
+      ],
+      "brand": "Oventrop",
+      "datasheet": "/wp-content/uploads/2022/06/Aktor-T2p.pdf",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ov_101_24_15_freisteller.jpg",
+      "variants": [
+        {
+          "reference": "1012415",
+          "description": "Moteur électrothermique «Aktor T 2P» H NC, 230 V, fermé hors courant, tout ou rien, M 30 x 1,5"
+        },
+        {
+          "reference": "1012426",
+          "description": "Moteur électrothermique «Aktor T 2P» «H NO», 230 V, ouvert hors courant, tout ou rien, M 30 x 1,5"
+        },
+        {
+          "reference": "1012435",
+          "description": "Moteur électrothermique «Aktor T 2P» «H NC», 230 V, fermé hors courant, tout ou rien, avecinterrupteur auxiliaire, M 30 x 1,5"
+        },
+        {
+          "reference": "1012442",
+          "description": "Moteur électrothermique «Aktor T 2P» L NC, 24 V, fermé hors courant, longueur du câble 2 m"
+        },
+        {
+          "reference": "1012452",
+          "description": "Moteur électrothermique «Aktor T 2P» «H NC», 230 V, fermé hors courant, tout ou rien, longueur ducâble 2 m, M 30 x 1,5"
+        },
+        {
+          "reference": "1012455",
+          "description": "Moteur électrothermique «Aktor T 2P» «H NC», 230 V, fermé hors courant, tout ou rien, longueur ducâble 5 m, M 30 x 1,5"
+        },
+        {
+          "reference": "1012459",
+          "description": "Moteur électrothermique «Aktor T 2P» H NC, 230 V, fermé hors courant, longueur du câble 10 m"
+        }
+      ],
+      "imagePath": "bismart-assets/ov_101_24_15_freisteller.jpg",
+      "summary": "Moteurs électrothermiques Oventrop tout ou rien, avec fonction First-open (sauf moteurs ouverts hors courant) et affichage de la levée.",
+      "imageFile": "ov_101_24_15_freisteller.jpg",
+      "datasheetOriginal": "https://www.bismart.tn/wp-content/uploads/2022/06/Aktor-T2p.pdf"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/11/logo-bismart.png",
+      "alt": "Bismart",
+      "localPath": "bismart-assets/logo-bismart.png",
+      "bytes": 4858
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/logo-bismart-1-1.png",
+      "alt": "",
+      "localPath": "bismart-assets/logo-bismart-1-1.png",
+      "bytes": 9682
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-150x150.png",
+      "alt": "",
+      "localPath": "bismart-assets/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-150x150.png",
+      "bytes": 54793
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/72187401_2218921051569339_4985502199296557056_n-150x150.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/72187401_2218921051569339_4985502199296557056_n-150x150.jpg",
+      "bytes": 10679
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/heating-463904_1920-150x150.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/heating-463904_1920-150x150.jpg",
+      "bytes": 6359
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/radiant-underfloor-heating-800x445-1-150x150.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/radiant-underfloor-heating-800x445-1-150x150.jpg",
+      "bytes": 10859
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/IMG-20170925-WA0001-150x150.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/IMG-20170925-WA0001-150x150.jpg",
+      "bytes": 6098
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/slide2-150x150.png",
+      "alt": "",
+      "localPath": "bismart-assets/slide2-150x150.png",
+      "bytes": 40932
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/plugins/revslider/public/assets/assets/transparent.png",
+      "alt": "Slide 1",
+      "localPath": "bismart-assets/transparent.png",
+      "bytes": 122
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/slide1-1.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/slide1-1.jpg",
+      "bytes": 84745
+    },
+    {
+      "url": "https://localhost/bismart/wp-content/uploads/2023/05/slide1-1.jpg",
+      "alt": "",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/smart-home.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/smart-home.jpg",
+      "bytes": 75524
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1.jpg",
+      "bytes": 55865
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/06/Surface-chauffante1.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/Surface-chauffante1.jpg",
+      "bytes": 42381
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/06/Local-chaufferie2.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/Local-chaufferie2.jpg",
+      "bytes": 65495
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/06/Regulation-et-Equilibrage1.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/Regulation-et-Equilibrage1.jpg",
+      "bytes": 36605
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/solaire.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/solaire.jpg",
+      "bytes": 29043
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2020/05/iconbox1.2.png",
+      "alt": "",
+      "localPath": "bismart-assets/iconbox1.2.png",
+      "bytes": 2210
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2020/05/iconbox2.png",
+      "alt": "",
+      "localPath": "bismart-assets/iconbox2.png",
+      "bytes": 2152
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2020/05/iconbox3.png",
+      "alt": "",
+      "localPath": "bismart-assets/iconbox3.png",
+      "bytes": 1708
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/comment-organiser-circuit-chauffage-maison.png",
+      "alt": "",
+      "localPath": "bismart-assets/comment-organiser-circuit-chauffage-maison.png",
+      "bytes": 528946
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-22-at-13.06.16-435x326.jpeg",
+      "alt": "Ref_1",
+      "localPath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.06.16-435x326.jpeg",
+      "bytes": 42998
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-22-at-13.18.18-435x326.jpeg",
+      "alt": "réf_2",
+      "localPath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.18.18-435x326.jpeg",
+      "bytes": 45393
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-22-at-13.09.04-435x326.jpeg",
+      "alt": "Ref_3",
+      "localPath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.09.04-435x326.jpeg",
+      "bytes": 34081
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-22-at-13.09.03-435x326.jpeg",
+      "alt": "ref_4",
+      "localPath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.09.03-435x326.jpeg",
+      "bytes": 32225
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/12/WhatsApp-Image-2022-12-22-at-13.09.05-435x326.jpeg",
+      "alt": "ref_5",
+      "localPath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.09.05-435x326.jpeg",
+      "bytes": 29636
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/OV_Logo_Claim.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/OV_Logo_Claim.jpg",
+      "bytes": 28469
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cordivari-1024x202.png",
+      "alt": "",
+      "localPath": "bismart-assets/cordivari-1024x202.png",
+      "bytes": 58921
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cosmosolarf.png",
+      "alt": "",
+      "localPath": "bismart-assets/cosmosolarf.png",
+      "bytes": 66219
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/06/img-logo.jpeg",
+      "alt": "",
+      "localPath": "bismart-assets/img-logo.jpeg",
+      "bytes": 25032
+    },
+    {
+      "url": "http://www.bismart.tn/wp-content/uploads/2023/05/smart-home.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/smart-home.jpg",
+      "bytes": 75524
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/cropped-favicon-32x32.png",
+      "alt": "",
+      "localPath": "bismart-assets/cropped-favicon-32x32.png",
+      "bytes": 1140
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/cropped-favicon-192x192.png",
+      "alt": "",
+      "localPath": "bismart-assets/cropped-favicon-192x192.png",
+      "bytes": 12542
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/cropped-favicon-180x180.png",
+      "alt": "",
+      "localPath": "bismart-assets/cropped-favicon-180x180.png",
+      "bytes": 11397
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/cropped-favicon-270x270.png",
+      "alt": "",
+      "localPath": "bismart-assets/cropped-favicon-270x270.png",
+      "bytes": 20229
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1.png",
+      "alt": "",
+      "localPath": "bismart-assets/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1.png",
+      "bytes": 2507230
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-300x300.png",
+      "alt": "",
+      "localPath": "bismart-assets/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-300x300.png",
+      "bytes": 193359
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-720x720.png",
+      "alt": "",
+      "localPath": "bismart-assets/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-720x720.png",
+      "bytes": 954314
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-100x100.png",
+      "alt": "",
+      "localPath": "bismart-assets/WEB_AME_Renewable-Energy-101_Florida-Solar-Water_16x9-1-100x100.png",
+      "bytes": 24906
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/72187401_2218921051569339_4985502199296557056_n.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/72187401_2218921051569339_4985502199296557056_n.jpg",
+      "bytes": 252882
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/72187401_2218921051569339_4985502199296557056_n-300x300.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/72187401_2218921051569339_4985502199296557056_n-300x300.jpg",
+      "bytes": 31713
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/72187401_2218921051569339_4985502199296557056_n-720x720.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/72187401_2218921051569339_4985502199296557056_n-720x720.jpg",
+      "bytes": 140830
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/72187401_2218921051569339_4985502199296557056_n-100x100.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/72187401_2218921051569339_4985502199296557056_n-100x100.jpg",
+      "bytes": 6721
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/heating-463904_1920.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/heating-463904_1920.jpg",
+      "bytes": 676329
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/heating-463904_1920-300x300.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/heating-463904_1920-300x300.jpg",
+      "bytes": 18291
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/heating-463904_1920-720x720.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/heating-463904_1920-720x720.jpg",
+      "bytes": 81189
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/heating-463904_1920-100x100.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/heating-463904_1920-100x100.jpg",
+      "bytes": 3582
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/radiant-underfloor-heating-800x445-1.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/radiant-underfloor-heating-800x445-1.jpg",
+      "bytes": 105639
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/radiant-underfloor-heating-800x445-1-300x300.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/radiant-underfloor-heating-800x445-1-300x300.jpg",
+      "bytes": 32165
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2019/11/radiant-underfloor-heating-800x445-1-100x100.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/radiant-underfloor-heating-800x445-1-100x100.jpg",
+      "bytes": 6163
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/IMG-20170925-WA0001.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/IMG-20170925-WA0001.jpg",
+      "bytes": 119892
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/IMG-20170925-WA0001-300x300.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/IMG-20170925-WA0001-300x300.jpg",
+      "bytes": 17877
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/IMG-20170925-WA0001-720x720.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/IMG-20170925-WA0001-720x720.jpg",
+      "bytes": 68436
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/IMG-20170925-WA0001-100x100.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/IMG-20170925-WA0001-100x100.jpg",
+      "bytes": 3354
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/slide2.png",
+      "alt": "",
+      "localPath": "bismart-assets/slide2.png",
+      "bytes": 1068848
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/slide2-300x300.png",
+      "alt": "",
+      "localPath": "bismart-assets/slide2-300x300.png",
+      "bytes": 139708
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/slide2-720x720.png",
+      "alt": "",
+      "localPath": "bismart-assets/slide2-720x720.png",
+      "bytes": 714621
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2021/12/slide2-100x100.png",
+      "alt": "",
+      "localPath": "bismart-assets/slide2-100x100.png",
+      "bytes": 19853
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/smart-home-768x512.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/smart-home-768x512.jpg",
+      "bytes": 64588
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/smart-home-435x290.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/smart-home-435x290.jpg",
+      "bytes": 34279
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/smart-home-720x480.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/smart-home-720x480.jpg",
+      "bytes": 59639
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1-768x602.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1-768x602.jpg",
+      "bytes": 50641
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1-435x341.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1-435x341.jpg",
+      "bytes": 20830
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1-720x565.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/29934471-2f57806ec355c9b36b828cc2d1ee2036-1024x803-1-720x565.jpg",
+      "bytes": 45218
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/solaire-300x300.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/solaire-300x300.jpg",
+      "bytes": 10341
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/solaire-150x150.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/solaire-150x150.jpg",
+      "bytes": 3745
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/solaire-435x435.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/solaire-435x435.jpg",
+      "bytes": 18641
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/solaire-100x100.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/solaire-100x100.jpg",
+      "bytes": 2295
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/comment-organiser-circuit-chauffage-maison-768x341.png",
+      "alt": "",
+      "localPath": "bismart-assets/comment-organiser-circuit-chauffage-maison-768x341.png",
+      "bytes": 345225
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/comment-organiser-circuit-chauffage-maison-435x193.png",
+      "alt": "",
+      "localPath": "bismart-assets/comment-organiser-circuit-chauffage-maison-435x193.png",
+      "bytes": 119391
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/comment-organiser-circuit-chauffage-maison-720x320.png",
+      "alt": "",
+      "localPath": "bismart-assets/comment-organiser-circuit-chauffage-maison-720x320.png",
+      "bytes": 305747
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/OV_Logo_Claim-435x122.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/OV_Logo_Claim-435x122.jpg",
+      "bytes": 13504
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/05/OV_Logo_Claim-720x202.jpg",
+      "alt": "",
+      "localPath": "bismart-assets/OV_Logo_Claim-720x202.jpg",
+      "bytes": 24033
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cordivari-768x152.png",
+      "alt": "",
+      "localPath": "bismart-assets/cordivari-768x152.png",
+      "bytes": 42605
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cordivari-435x86.png",
+      "alt": "",
+      "localPath": "bismart-assets/cordivari-435x86.png",
+      "bytes": 21529
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cordivari-720x142.png",
+      "alt": "",
+      "localPath": "bismart-assets/cordivari-720x142.png",
+      "bytes": 39089
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cordivari.png",
+      "alt": "",
+      "localPath": "bismart-assets/cordivari.png",
+      "bytes": 34408
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/cosmosolarf-435x81.png",
+      "alt": "",
+      "localPath": "bismart-assets/cosmosolarf-435x81.png",
+      "bytes": 46777
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2023/06/img-logo-768x384.jpeg",
+      "alt": "",
+      "localPath": "bismart-assets/img-logo-768x384.jpeg",
+      "bytes": 14109
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/01/logo-bismart-1-1-435x79.png",
+      "alt": "",
+      "localPath": "bismart-assets/logo-bismart-1-1-435x79.png",
+      "bytes": 13057
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402152_2_frei-1024x973.jpg",
+      "alt": "Tube plastique \"Copert\"",
+      "localPath": "bismart-assets/1402152_2_frei-1024x973.jpg",
+      "bytes": 62175
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1507934.jpg",
+      "alt": "Raccord à serrage «Cofit S»",
+      "localPath": "bismart-assets/1507934.jpg",
+      "bytes": 72731
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/kugelhahn_paar-1024x1024.jpg",
+      "alt": "Robinet à tournant sphérique à joint plat",
+      "localPath": "bismart-assets/kugelhahn_paar-1024x1024.jpg",
+      "bytes": 76370
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1400152_frei-1024x853.jpg",
+      "alt": "Tube plastique PER «Copex»",
+      "localPath": "bismart-assets/1400152_frei-1024x853.jpg",
+      "bytes": 79374
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402580_frei-1024x325.jpg",
+      "alt": "Rail à serrage pour système de rail à serrage «Cofloor»",
+      "localPath": "bismart-assets/1402580_frei-1024x325.jpg",
+      "bytes": 20567
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402594_frei-1024x1024.jpg",
+      "alt": "Agrafe",
+      "localPath": "bismart-assets/1402594_frei-1024x1024.jpg",
+      "bytes": 32042
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402500_frei-1024x1024.jpg",
+      "alt": "Rouleau isolant pour système à agrafage «Cofloor»",
+      "localPath": "bismart-assets/1402500_frei-1024x1024.jpg",
+      "bytes": 47226
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402210_frei-1-1024x1024.jpg",
+      "alt": "Cofloor Système de dalle à plots",
+      "localPath": "bismart-assets/1402210_frei-1-1024x1024.jpg",
+      "bytes": 120599
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1409095_frei-1-1024x1024.jpg",
+      "alt": "Additif pour le ciment",
+      "localPath": "bismart-assets/1409095_frei-1-1024x1024.jpg",
+      "bytes": 48493
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/03/ov_115_16_00_freisteller-992x1024.jpg",
+      "alt": "Regufloor Stations de régulation pour surfaces chauffantes",
+      "localPath": "bismart-assets/ov_115_16_00_freisteller-992x1024.jpg",
+      "bytes": 73304
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1400981_frei-1024x1024.jpg",
+      "alt": "Plaques à bornes",
+      "localPath": "bismart-assets/1400981_frei-1024x1024.jpg",
+      "bytes": 62203
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ov_101_24_15_freisteller-1-1024x1024.jpg",
+      "alt": "Moteur électrothermique «Aktor T 2P»",
+      "localPath": "bismart-assets/ov_101_24_15_freisteller-1-1024x1024.jpg",
+      "bytes": 28665
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1022761_frei-1024x702.jpg",
+      "alt": "Unibox E-RTL Régulation de la température de retour",
+      "localPath": "bismart-assets/1022761_frei-1024x702.jpg",
+      "bytes": 42779
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-2.jpg",
+      "alt": "Regumat S-130 Stations pour circuits de chauffage direct",
+      "localPath": "bismart-assets/ArticleImageHandler-2.jpg",
+      "bytes": 21860
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-3.jpg",
+      "alt": "Regumat M-130 Stations pour circuits de chauffage Mélangé",
+      "localPath": "bismart-assets/ArticleImageHandler-3.jpg",
+      "bytes": 21860
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-4.jpg",
+      "alt": "Regumat S-180 DN 25 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "localPath": "bismart-assets/ArticleImageHandler-4.jpg",
+      "bytes": 14519
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-5.jpg",
+      "alt": "Regumat M-180 DN 25 avec robinet d’isolement à tournant sphérique- circuit de chauffage mélangé",
+      "localPath": "bismart-assets/ArticleImageHandler-5.jpg",
+      "bytes": 14706
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-6.jpg",
+      "alt": "Regumat S-180 DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "localPath": "bismart-assets/ArticleImageHandler-6.jpg",
+      "bytes": 15577
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-7.jpg",
+      "alt": "Regumat M3-180 DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "localPath": "bismart-assets/ArticleImageHandler-7.jpg",
+      "bytes": 17569
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-8.jpg",
+      "alt": "Regumat S-180 plus DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "localPath": "bismart-assets/ArticleImageHandler-8.jpg",
+      "bytes": 17045
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-9.jpg",
+      "alt": "Regumat M3-180 plus DN 32 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "localPath": "bismart-assets/ArticleImageHandler-9.jpg",
+      "bytes": 18157
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-10.jpg",
+      "alt": "Regumat S-220 plus DN 40 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "localPath": "bismart-assets/ArticleImageHandler-10.jpg",
+      "bytes": 37240
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-11.jpg",
+      "alt": "Regumat M3-220 DN 40 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "localPath": "bismart-assets/ArticleImageHandler-11.jpg",
+      "bytes": 14134
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-12.jpg",
+      "alt": "Regumat S-280 DN 50 avec robinet d’isolement à tournant sphérique - circuit de chauffage direct",
+      "localPath": "bismart-assets/ArticleImageHandler-12.jpg",
+      "bytes": 35352
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-13.jpg",
+      "alt": "Regumat M3-280 DN 50 avec robinet d’isolement à tournant sphérique - circuit de chauffage mélangé",
+      "localPath": "bismart-assets/ArticleImageHandler-13.jpg",
+      "bytes": 37084
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-14.jpg",
+      "alt": "Regumat F Stations pour le réglage d'une valeur fixe",
+      "localPath": "bismart-assets/ArticleImageHandler-14.jpg",
+      "bytes": 18033
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-15.jpg",
+      "alt": "Regumat Blocs de répartition",
+      "localPath": "bismart-assets/ArticleImageHandler-15.jpg",
+      "bytes": 14743
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/06/1351758_frei-300x300.jpg",
+      "alt": "HydroFixx Combinaisons échangeur hydraulique/bloc de répartition",
+      "localPath": "bismart-assets/1351758_frei-300x300.jpg",
+      "bytes": 9070
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-17.jpg",
+      "alt": "Régulateur de chauffage \"Regtronic RH\"",
+      "localPath": "bismart-assets/ArticleImageHandler-17.jpg",
+      "bytes": 8868
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-18.jpg",
+      "alt": "Station de remplissage pour installations de chauffage",
+      "localPath": "bismart-assets/ArticleImageHandler-18.jpg",
+      "bytes": 19352
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1060216tif.jpg",
+      "alt": "Robinet d'équilibrage «Hydrocontrol VTR»",
+      "localPath": "bismart-assets/1060216tif.jpg",
+      "bytes": 101010
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1064504_frei.jpg",
+      "alt": "Hydromat DTR",
+      "localPath": "bismart-assets/1064504_frei.jpg",
+      "bytes": 11021
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler.jpg",
+      "alt": "Cocon QTZ",
+      "localPath": "bismart-assets/ArticleImageHandler.jpg",
+      "bytes": 13424
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1184083_frei.jpg",
+      "alt": "Multiblock T Raccords avec robinet thermostatique",
+      "localPath": "bismart-assets/1184083_frei.jpg",
+      "bytes": 15790
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandle.jpg",
+      "alt": "Multiblock T-RTL Raccords avec robinet thermostatique et limiteur de la température de retour",
+      "localPath": "bismart-assets/ArticleImageHandle.jpg",
+      "bytes": 10540
+    },
+    {
+      "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ov_101_24_15_freisteller.jpg",
+      "alt": "Aktor T Moteurs électrothermiques",
+      "localPath": "bismart-assets/ov_101_24_15_freisteller.jpg",
+      "bytes": 5991
+    }
+  ],
+  "partners": [
+    {
+      "name": "Oventrop",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2023/05/OV_Logo_Claim.jpg",
+      "imagePath": "bismart-assets/OV_Logo_Claim.jpg"
+    },
+    {
+      "name": "Cordivari",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/06/cordivari-1024x202.png",
+      "imagePath": "bismart-assets/cordivari-1024x202.png"
+    },
+    {
+      "name": "Cosmosolar",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/06/cosmosolarf.png",
+      "imagePath": "bismart-assets/cosmosolarf.png"
+    },
+    {
+      "name": "Viessmann",
+      "imageUrl": "https://www.bismart.tn/wp-content/uploads/2023/06/img-logo.jpeg",
+      "imagePath": "bismart-assets/img-logo.jpeg"
+    }
+  ],
+  "contact": {
+    "address": "32 Av. Habib Bourguiba, Nouvelle Ariana 2080",
+    "phones": [
+      "+216 71 718 323",
+      "+216 92 444 736"
+    ],
+    "commercialEmail": "Commercial@bismart.tn",
+    "technicalEmail": "Technique@bismart.tn"
+  },
+  "sourceUrl": "https://www.bismart.tn/",
+  "fetchedAt": "2026-11-27",
+  "gallery": [
+    {
+      "imagePath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.06.16-435x326.jpeg",
+      "title": "Pose de plancher chauffant",
+      "description": "Installation de tubes sur dalle à plots avant la réalisation de la chape.",
+      "sourceUrl": "https://www.bismart.tn/"
+    },
+    {
+      "imagePath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.18.18-435x326.jpeg",
+      "title": "Chauffage de surface dans un espace de vie",
+      "description": "Vue d’une installation de plancher chauffant dans une pièce de vie.",
+      "sourceUrl": "https://www.bismart.tn/"
+    },
+    {
+      "imagePath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.09.04-435x326.jpeg",
+      "title": "Bismart à la rencontre des professionnels",
+      "description": "Présentation de solutions de chauffage sur le stand Bismart.",
+      "sourceUrl": "https://www.bismart.tn/"
+    },
+    {
+      "imagePath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.09.03-435x326.jpeg",
+      "title": "Solutions et échanges techniques",
+      "description": "Photographie issue de la galerie Bismart.",
+      "sourceUrl": "https://www.bismart.tn/"
+    },
+    {
+      "imagePath": "bismart-assets/WhatsApp-Image-2022-12-22-at-13.09.05-435x326.jpeg",
+      "title": "Au contact des professionnels",
+      "description": "Photographie issue de la galerie Bismart.",
+      "sourceUrl": "https://www.bismart.tn/"
+    }
+  ],
+  "sourceNotes": [
+    "36 familles de produits correspondent à des pages publiques distinctes. Les variantes et références ont été regroupées à partir des paragraphes des pages sources.",
+    "Le catalogue source comporte aussi « AV 9 Robinets thermostatiques » avec un lien # sans page ni fiche identifiée.",
+    "Le lien « Régulateur Regtronic RM » renvoie à la même page que Regtronic RH et ne dispose pas de détails RM vérifiables.",
+    "La catégorie « Solaire circuit forcé » renvoie à # ; aucune fiche solaire n’a été inventée.",
+    "Les quatre logos partenaires de la page d’accueil ont été identifiés visuellement : Oventrop, Cordivari, Cosmosolar, Viessmann.",
+    "Les photographies de la galerie ne donnent ni client, ni lieu, ni performances mesurées. Ces données restent à fournir avant la création de véritables études de cas."
+  ]
+}

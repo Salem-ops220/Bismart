@@ -1,0 +1,202 @@
+[
+  {
+    "from": "/surface-chauffante/",
+    "to": "/solutions/surface/",
+    "status": 301
+  },
+  {
+    "from": "/local-chaufferie/",
+    "to": "/solutions/chaufferie/",
+    "status": 301
+  },
+  {
+    "from": "/regulation-et-equilibrage/",
+    "to": "/solutions/regulation/",
+    "status": 301
+  },
+  {
+    "from": "/tv/",
+    "to": "/bismart-tv/",
+    "status": 301
+  },
+  {
+    "from": "/copert-et-copex-tubes-plastiques/",
+    "to": "/produits/copert-et-copex-tubes-plastiques/",
+    "status": 301
+  },
+  {
+    "from": "/raccord-a-serrage-cofit-s/",
+    "to": "/produits/raccord-a-serrage-cofit-s/",
+    "status": 301
+  },
+  {
+    "from": "/robinet-a-tournant-spherique-a-joint-plat/",
+    "to": "/produits/robinet-a-tournant-spherique-a-joint-plat/",
+    "status": 301
+  },
+  {
+    "from": "/copex-tubes-plastiques/",
+    "to": "/produits/copex-tubes-plastiques/",
+    "status": 301
+  },
+  {
+    "from": "/rail-a-serrage-pour-systeme-de-rail-a-serrage-cofloor/",
+    "to": "/produits/rail-a-serrage-pour-systeme-de-rail-a-serrage-cofloor/",
+    "status": 301
+  },
+  {
+    "from": "/agrafe/",
+    "to": "/produits/agrafe/",
+    "status": 301
+  },
+  {
+    "from": "/rouleau-isolant-pour-systeme-a-agrafage-cofloor/",
+    "to": "/produits/rouleau-isolant-pour-systeme-a-agrafage-cofloor/",
+    "status": 301
+  },
+  {
+    "from": "/cofloor-systeme-de-dalle-a-plots/",
+    "to": "/produits/cofloor-systeme-de-dalle-a-plots/",
+    "status": 301
+  },
+  {
+    "from": "/additif-pour-le-ciment/",
+    "to": "/produits/additif-pour-le-ciment/",
+    "status": 301
+  },
+  {
+    "from": "/regufloor-stations-de-regulation-pour-surfaces-chauffantes/",
+    "to": "/produits/regufloor-stations-de-regulation-pour-surfaces-chauffantes/",
+    "status": 301
+  },
+  {
+    "from": "/plaques-a-bornes/",
+    "to": "/produits/plaques-a-bornes/",
+    "status": 301
+  },
+  {
+    "from": "/moteur-electrothermique-aktor-t-2p/",
+    "to": "/produits/moteur-electrothermique-aktor-t-2p/",
+    "status": 301
+  },
+  {
+    "from": "/unibox-e-rtl-regulation-de-la-temperature-de-retour/",
+    "to": "/produits/unibox-e-rtl-regulation-de-la-temperature-de-retour/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-s-130-stations-pour-circuits-de-chauffage-direct/",
+    "to": "/produits/regumat-s-130-stations-pour-circuits-de-chauffage-direct/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-m-130-stations-pour-circuits-de-chauffage-melange/",
+    "to": "/produits/regumat-m-130-stations-pour-circuits-de-chauffage-melange/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-s-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "to": "/produits/regumat-s-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-m-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "to": "/produits/regumat-m-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-s-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "to": "/produits/regumat-s-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-m3-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "to": "/produits/regumat-m3-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-s-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "to": "/produits/regumat-s-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-m3-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "to": "/produits/regumat-m3-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-s-220-plus-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "to": "/produits/regumat-s-220-plus-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-m3-220-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "to": "/produits/regumat-m3-220-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-s-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "to": "/produits/regumat-s-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-m3-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "to": "/produits/regumat-m3-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-f-stations-pour-le-reglage-dune-valeur-fixe/",
+    "to": "/produits/regumat-f-stations-pour-le-reglage-dune-valeur-fixe/",
+    "status": 301
+  },
+  {
+    "from": "/regumat-blocs-de-repartition/",
+    "to": "/produits/regumat-blocs-de-repartition/",
+    "status": 301
+  },
+  {
+    "from": "/hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition/",
+    "to": "/produits/hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition/",
+    "status": 301
+  },
+  {
+    "from": "/regtronic-regulateurs-electroniques/",
+    "to": "/produits/regtronic-regulateurs-electroniques/",
+    "status": 301
+  },
+  {
+    "from": "/station-de-remplissage-pour-installations-de-chauffage/",
+    "to": "/produits/station-de-remplissage-pour-installations-de-chauffage/",
+    "status": 301
+  },
+  {
+    "from": "/robinet-dequilibrage-hydrocontrol-vtr/",
+    "to": "/produits/robinet-dequilibrage-hydrocontrol-vtr/",
+    "status": 301
+  },
+  {
+    "from": "/hydromat-dtr/",
+    "to": "/produits/hydromat-dtr/",
+    "status": 301
+  },
+  {
+    "from": "/cocon-qtz/",
+    "to": "/produits/cocon-qtz/",
+    "status": 301
+  },
+  {
+    "from": "/multiblock-t-raccords-avec-robinet-thermostatique/",
+    "to": "/produits/multiblock-t-raccords-avec-robinet-thermostatique/",
+    "status": 301
+  },
+  {
+    "from": "/multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour/",
+    "to": "/produits/multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour/",
+    "status": 301
+  },
+  {
+    "from": "/aktor-t-moteurs-electrothermiques/",
+    "to": "/produits/aktor-t-moteurs-electrothermiques/",
+    "status": 301
+  }
+]
