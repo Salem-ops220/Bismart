@@ -17,6 +17,7 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
             <label for="quick-reference">Rechercher dans le catalogue</label>
             <div>${icon('search')}<input id="quick-reference" name="recherche" type="search" placeholder="Produit ou référence" autocomplete="off"><button type="submit">Rechercher</button></div>
           </form>
+          <a class="floor-entry" href="/solutions/surface/">Préparer mon projet de plancher chauffant</a>
         </div>
       </div>
     </section>
