@@ -976,7 +976,7 @@
         "Régulateur de chauffage «Regtronic RH» avec 1 capteur extérieur (pour application bus), 2 capteuradditionnels (PT 1000) et commande à distance incluant capteur de température ambiante (PT 1000)"
       ],
       "brand": "Oventrop",
-      "datasheet": "/wp-content/uploads/2022/01/db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf",
+      "datasheet": null,
       "imageUrl": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-17.jpg",
       "variants": [
         {
@@ -2447,6 +2447,7 @@
     "Le lien « Régulateur Regtronic RM » renvoie à la même page que Regtronic RH et ne dispose pas de détails RM vérifiables.",
     "La catégorie « Solaire circuit forcé » renvoie à # ; aucune fiche solaire n’a été inventée.",
     "Les quatre logos partenaires de la page d’accueil ont été identifiés visuellement : Oventrop, Cordivari, Cosmosolar, Viessmann.",
-    "Les photographies de la galerie ne donnent ni client, ni lieu, ni performances mesurées. Ces données restent à fournir avant la création de véritables études de cas."
+    "Les photographies de la galerie ne donnent ni client, ni lieu, ni performances mesurées. Ces données restent à fournir avant la création de véritables études de cas.",
+    "La fiche PDF associée au Regtronic RH sur le site source est celle des tubes Copert (réf. 1402052). Le lien est réservé aux tubes. La documentation du régulateur est disponible sur demande auprès du service technique."
   ]
 }

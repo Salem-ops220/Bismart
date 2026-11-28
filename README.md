@@ -1,6 +1,6 @@
 # Bismart website redesign
 
-A French website with 48 primary pages, 36 verified product families, 244 product variants, local manufacturer technical sheets, four solution pages, a project gallery, and an email quote builder. Buildless static output with no third-party runtime JavaScript or analytics. Original Bismart branding and assets are preserved.
+A French website with 49 primary pages, 36 verified product families, 244 product variants, local manufacturer technical sheets, a searchable technical library, four solution pages, a project gallery, and an email quote builder. Buildless static output with no third-party runtime JavaScript or analytics. Original Bismart branding and assets are preserved.
 
 ## Preview and build
 

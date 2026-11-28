@@ -1,7 +1,11 @@
 [
   {
     "url": "/",
-    "title": "Solutions de chauffage et de confort thermique en Tunisie"
+    "title": "Chauffage, régulation et hydraulique en Tunisie"
+  },
+  {
+    "url": "/documentation/",
+    "title": "Documentation technique"
   },
   {
     "url": "/solutions/",
