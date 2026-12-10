@@ -160,5 +160,71 @@
     "path": "/wp-content/uploads/2022/06/regumat-S-M-130-1.pdf",
     "bytes": 2182675,
     "ok": true
+  },
+  {
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0313_93_rev.06_06-08-2025.pdf",
+    "path": "/assets/pettinaroli/STF0313_93_rev.06_06-08-2025.pdf",
+    "bytes": 3066055,
+    "ok": true
+  },
+  {
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0314_91_rev.05_05-08-2025.pdf",
+    "path": "/assets/pettinaroli/STF0314_91_rev.05_05-08-2025.pdf",
+    "bytes": 3696345,
+    "ok": true
+  },
+  {
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0363_92_rev.10_13-04-2026.pdf",
+    "path": "/assets/pettinaroli/STF0363_92_rev.10_13-04-2026.pdf",
+    "bytes": 2860114,
+    "ok": true
+  },
+  {
+    "url": "https://new.pettinaroli.com/fileadmin/Pettinaroli_Worldwide/Commercial_Documents_Worldwide/Catalogs/Catalogo_SPA_LATAM_2024_1.1_r.pdf#page=71",
+    "path": "/assets/pettinaroli/SB1N-SB1NA-catalogue-p71.pdf",
+    "bytes": 160443,
+    "ok": true
+  },
+  {
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0492_SB1N-SB1NA_rev02_05-03-2025.pdf",
+    "path": "/assets/pettinaroli/STF0492_SB1N-SB1NA_rev02_05-03-2025.pdf",
+    "bytes": 2325358,
+    "ok": true
+  },
+  {
+    "path": "/assets/pettinaroli/Catalogue-France-2024-p120.pdf",
+    "url": "https://www.pettinaroli.com/fileadmin/Pettinaroli_Worldwide/Commercial_Documents_Worldwide/Catalogs_PDF/Catalogue_France_2024_r.pdf#page=120",
+    "ok": true,
+    "bytes": 204867
+  },
+  {
+    "path": "/assets/pettinaroli/Catalogue-France-2024-p121.pdf",
+    "url": "https://www.pettinaroli.com/fileadmin/Pettinaroli_Worldwide/Commercial_Documents_Worldwide/Catalogs_PDF/Catalogue_France_2024_r.pdf#page=121",
+    "ok": true,
+    "bytes": 188159
+  },
+  {
+    "path": "/assets/pettinaroli/STF0582_BF3SE_rev.03_05-06-2026.pdf",
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0582_BF3SE_rev.03_05-06-2026.pdf",
+    "ok": true,
+    "bytes": 734825
+  },
+  {
+    "path": "/assets/pettinaroli/STF0461_TB50_TB50-2_rev01_14-10-2022.pdf",
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0461_TB50_TB50-2_rev01_14-10-2022.pdf",
+    "ok": true,
+    "bytes": 1839581
+  },
+  {
+    "path": "/assets/pettinaroli/STF0460_TB30_TB30-2_rev01_14-10-2022.pdf",
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0460_TB30_TB30-2_rev01_14-10-2022.pdf",
+    "ok": true,
+    "bytes": 1614828
+  },
+  {
+    "path": "/assets/pettinaroli/STF0459_TB20_TB20-2_rev01_14-10-2022.pdf",
+    "url": "https://www.pettinaroli.com/fileadmin/Technical_sheets/STF0459_TB20_TB20-2_rev01_14-10-2022.pdf",
+    "ok": true,
+    "bytes": 1323429
   }
 ]

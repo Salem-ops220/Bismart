@@ -1,0 +1,27 @@
+{
+  "name": "Bismart — Solutions thermiques & hydrauliques",
+  "short_name": "Bismart",
+  "description": "Catalogue technique Bismart en Tunisie : chauffage de surface, local chaufferie, régulation hydraulique et solaire thermique.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#19242c",
+  "theme_color": "#222c34",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

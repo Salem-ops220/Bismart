@@ -29,7 +29,7 @@
   },
   {
     "url": "/catalogue/",
-    "title": "Catalogue produits"
+    "title": "Catalogue technique"
   },
   {
     "url": "/produits/copert-et-copex-tubes-plastiques/",
@@ -176,6 +176,114 @@
     "title": "Aktor T Moteurs électrothermiques"
   },
   {
+    "url": "/produits/av-9-robinets-thermostatiques/",
+    "title": "AV9 · Robinets thermostatiques et kits"
+  },
+  {
+    "url": "/produits/unibox-regulation-de-la-temperature-de-retour/",
+    "title": "Unibox RTL · Limiteur de température de retour"
+  },
+  {
+    "url": "/produits/regulation-de-la-temperature-par-piece-unibox-e-t/",
+    "title": "Unibox E-T · Régulation par pièce"
+  },
+  {
+    "url": "/produits/profile-de-dilatation-pour-joint/",
+    "title": "Profilé de dilatation pour joint de chape"
+  },
+  {
+    "url": "/produits/isolant-peripherique/",
+    "title": "Isolant périphérique"
+  },
+  {
+    "url": "/produits/multidis-sf-sfb/",
+    "title": "Multidis SF/SFB · Régulation de pression différentielle"
+  },
+  {
+    "url": "/produits/ballon-e-c-s/",
+    "title": "BOLLY® 1 ST · Ballon ECS simple échangeur"
+  },
+  {
+    "url": "/produits/capteur-solaire/",
+    "title": "EPI-NV 25 · Capteur solaire"
+  },
+  {
+    "url": "/produits/regusol/",
+    "title": "Regusol ELH-130-RC · Station solaire DN 25"
+  },
+  {
+    "url": "/produits/regtronic-rc/",
+    "title": "Regtronic RC · Régulateur solaire"
+  },
+  {
+    "url": "/produits/hydrocontrol-str/",
+    "title": "Hydrocontrol STR · Robinet d’équilibrage"
+  },
+  {
+    "url": "/produits/regusol-ph/",
+    "title": "Regusol PH · Station solaire"
+  },
+  {
+    "url": "/produits/ballon-double-echangeur/",
+    "title": "Ballon ECS double échangeur"
+  },
+  {
+    "url": "/produits/regtronic-rm/",
+    "title": "Régulateur Regtronic RM"
+  },
+  {
+    "url": "/produits/pettinaroli-91/",
+    "title": "EvoPICV 91"
+  },
+  {
+    "url": "/produits/pettinaroli-92/",
+    "title": "Dynasty 92"
+  },
+  {
+    "url": "/produits/pettinaroli-93/",
+    "title": "EvoPICV 93"
+  },
+  {
+    "url": "/produits/pettinaroli-terminator-g/",
+    "title": "Terminator G"
+  },
+  {
+    "url": "/produits/pettinaroli-sb1n/",
+    "title": "SB1N"
+  },
+  {
+    "url": "/produits/pettinaroli-sb1na/",
+    "title": "SB1NA"
+  },
+  {
+    "url": "/produits/pettinaroli-tb20/",
+    "title": "TB20"
+  },
+  {
+    "url": "/produits/pettinaroli-tb30/",
+    "title": "TB30"
+  },
+  {
+    "url": "/produits/pettinaroli-tb50/",
+    "title": "TB50"
+  },
+  {
+    "url": "/produits/pettinaroli-bf3se-l/",
+    "title": "BF3SE-L"
+  },
+  {
+    "url": "/produits/pettinaroli-bf3seal/",
+    "title": "BF3SEAL"
+  },
+  {
+    "url": "/produits/pettinaroli-bf3se-g/",
+    "title": "BF3SE-G"
+  },
+  {
+    "url": "/rapport-import/",
+    "title": "Rapport d’import du catalogue"
+  },
+  {
     "url": "/realisations/",
     "title": "Réalisations et rencontres professionnelles"
   },
@@ -184,8 +292,12 @@
     "title": "À propos de Bismart"
   },
   {
+    "url": "/le-fondateur/",
+    "title": "Le fondateur — Zied Sghaier"
+  },
+  {
     "url": "/bismart-tv/",
-    "title": "Bismart TV"
+    "title": "Bismart TV — Témoignages et chantiers en vidéo"
   },
   {
     "url": "/contact/",

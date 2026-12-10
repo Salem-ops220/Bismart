@@ -1,0 +1,2519 @@
+{
+  "checkedAt": "2026-12-10",
+  "scope": "Published Bismart WordPress inventory, all local PDFs and product-linked downloads. No access to private supplier inventories. Includes Pettinaroli product pages, associated technical sheets and the order-code tables in the manufacturer catalogues.",
+  "totals": {
+    "wordpressPages": 63,
+    "auditedProductAndCategoryPages": 51,
+    "productFamilies": 62,
+    "rawCanonicalWebsiteVariantRows": 282,
+    "importedVariants": 393,
+    "manufacturerTableVariants": 28,
+    "identicalRowsMerged": 1,
+    "uniqueReferences": 391,
+    "uniquePDFs": 41,
+    "physicalPDFPages": 275,
+    "downloadedAssets": 113,
+    "downloadFailures": 0,
+    "matchedProductPDFs": 49,
+    "productsWithoutConfirmedImage": 1,
+    "variantsWithReferenceFoundInPDF": 237,
+    "ocrPages": 7,
+    "manufacturerWebVariants": 101
+  },
+  "accuracyStatement": "Les références et descriptions publiées sont traçables. La présence d’une référence dans un PDF ne valide pas automatiquement toutes ses caractéristiques. Les données OCR et les associations ambiguës nécessitent une vérification humaine. Aucune garantie de précision à 100 %.",
+  "duplicates": [
+    {
+      "product": "robinet-dequilibrage-hydrocontrol-vtr",
+      "reference": "1060306",
+      "type": "identical-row",
+      "source": {
+        "type": "website",
+        "url": "https://www.bismart.tn/robinet-dequilibrage-hydrocontrol-vtr/",
+        "file": "sources/robinet-dequilibrage-hydrocontrol-vtr.html",
+        "selector": "cee0190"
+      }
+    }
+  ],
+  "sharedReferences": [
+    {
+      "reference": "1012415",
+      "products": [
+        "moteur-electrothermique-aktor-t-2p",
+        "aktor-t-moteurs-electrothermiques"
+      ]
+    },
+    {
+      "reference": "1060208",
+      "products": [
+        "robinet-dequilibrage-hydrocontrol-vtr",
+        "cocon-qtz"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "product": "additif-pour-le-ciment",
+      "message": "Aucune documentation fabricant confirmée dans les sources fournies."
+    },
+    {
+      "product": "regtronic-regulateurs-electroniques",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "cocon-qtz",
+      "message": "Référence aussi publiée pour Hydrocontrol VTR et absente du PDF Cocon QTZ ; ne pas utiliser pour commander."
+    },
+    {
+      "product": "av-9-robinets-thermostatiques",
+      "message": "Le visuel de la page source est celui du Hydrocontrol VTR ; association rejetée."
+    },
+    {
+      "product": "av-9-robinets-thermostatiques",
+      "message": "Visuel de gamme AV9 fourni par Oventrop ; l’aspect dépend de la variante."
+    },
+    {
+      "product": "av-9-robinets-thermostatiques",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "unibox-regulation-de-la-temperature-de-retour",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "regulation-de-la-temperature-par-piece-unibox-e-t",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "profile-de-dilatation-pour-joint",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "isolant-peripherique",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "multidis-sf-sfb",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "capteur-solaire",
+      "message": "Aucune référence de variante confirmée dans les sources fournies."
+    },
+    {
+      "product": "regusol",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : L_136954983_16a3c883-edb0-4d1f-9cd4-387c5fa4c7a8.pdf"
+    },
+    {
+      "product": "hydrocontrol-str",
+      "message": "PDF lié par Bismart sans correspondance produit confirmée : db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf"
+    },
+    {
+      "product": "hydrocontrol-str",
+      "message": "Aucune référence de variante confirmée dans les sources fournies."
+    },
+    {
+      "product": "regusol-ph",
+      "message": "Aucune documentation fabricant confirmée dans les sources fournies."
+    },
+    {
+      "product": "regusol-ph",
+      "message": "Aucune référence de variante confirmée dans les sources fournies."
+    },
+    {
+      "product": "ballon-double-echangeur",
+      "message": "Aucune documentation fabricant confirmée dans les sources fournies."
+    },
+    {
+      "product": "ballon-double-echangeur",
+      "message": "Aucune référence de variante confirmée dans les sources fournies."
+    },
+    {
+      "product": "regtronic-rm",
+      "message": "La catégorie Bismart cite Regtronic RM mais utilise le lien de Regtronic RH ; aucune référence RM confirmée."
+    },
+    {
+      "product": "regtronic-rm",
+      "message": "Aucune documentation fabricant confirmée dans les sources fournies."
+    },
+    {
+      "product": "regtronic-rm",
+      "message": "Aucune référence de variante confirmée dans les sources fournies."
+    },
+    {
+      "product": "pettinaroli-92",
+      "message": "Démarrage max. du 92H ½” à confirmer. Le tableau en ligne indique 25 kPa et la fiche technique indique 30 kPa (page 1)."
+    },
+    {
+      "product": "pettinaroli-terminator-g",
+      "message": "La page fabricant indique sept dimensions. Les codes de commande et la fiche PDF restent à confirmer."
+    },
+    {
+      "product": "pettinaroli-sb1n",
+      "message": "Code de commande à confirmer pour les diamètres DN 350, 400."
+    },
+    {
+      "product": "pettinaroli-sb1na",
+      "message": "Code de commande à confirmer pour les diamètres DN 100, 125, 200, 250, 300, 350, 400."
+    },
+    {
+      "product": "pettinaroli-bf3se-l",
+      "message": "Les DN 32 et 40 figurent dans le tableau dimensionnel et sur la page produit. La description de la fiche commence à DN 50. Disponibilité à confirmer."
+    },
+    {
+      "product": "pettinaroli-bf3seal",
+      "message": "Codes de commande à confirmer pour les diamètres DN 32, 40, 50."
+    },
+    {
+      "product": "pettinaroli-bf3seal",
+      "message": "Les DN 32 et 40 figurent dans le tableau dimensionnel et sur la page produit. La description de la fiche commence à DN 50. Disponibilité à confirmer."
+    },
+    {
+      "product": "pettinaroli-bf3se-g",
+      "message": "Codes de commande à confirmer pour les diamètres DN 350, 400, 450, 500, 600."
+    },
+    {
+      "product": "pettinaroli-bf3se-g",
+      "message": "Le tableau dimensionnel inclut aussi DN 125 et 150. La page produit et la description fabricant donnent DN 200 à 600 pour ce modèle."
+    }
+  ],
+  "coverage": [
+    {
+      "source": "https://www.bismart.tn/regusol/",
+      "products": [
+        "regusol"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/regtronic-rc/",
+      "products": [
+        "regtronic-rc"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/hydrocontrol-str/",
+      "products": [
+        "hydrocontrol-str"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 0
+    },
+    {
+      "source": "https://www.bismart.tn/capteur-solaire/",
+      "products": [
+        "capteur-solaire"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 0
+    },
+    {
+      "source": "https://www.bismart.tn/ballon-e-c-s/",
+      "products": [
+        "ballon-e-c-s"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 0
+    },
+    {
+      "source": "https://www.bismart.tn/solaire-forcee/",
+      "products": [
+        "regusol-ph",
+        "ballon-double-echangeur"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 0
+    },
+    {
+      "source": "https://www.bismart.tn/station-de-remplissage-pour-installations-de-chauffage/",
+      "products": [
+        "station-de-remplissage-pour-installations-de-chauffage"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/unibox-e-rtl-regulation-de-la-temperature-de-retour/",
+      "products": [
+        "unibox-e-rtl-regulation-de-la-temperature-de-retour"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 3
+    },
+    {
+      "source": "https://www.bismart.tn/regtronic-regulateurs-electroniques/",
+      "products": [
+        "regtronic-regulateurs-electroniques"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition/",
+      "products": [
+        "hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 8
+    },
+    {
+      "source": "https://www.bismart.tn/regulation-de-la-temperature-par-piece-unibox-e-t/",
+      "products": [
+        "regulation-de-la-temperature-par-piece-unibox-e-t"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-blocs-de-repartition/",
+      "products": [
+        "regumat-blocs-de-repartition"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 16
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-f-stations-pour-le-reglage-dune-valeur-fixe/",
+      "products": [
+        "regumat-f-stations-pour-le-reglage-dune-valeur-fixe"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 4
+    },
+    {
+      "source": "https://www.bismart.tn/unibox-regulation-de-la-temperature-de-retour/",
+      "products": [
+        "unibox-regulation-de-la-temperature-de-retour"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-m3-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "products": [
+        "regumat-m3-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-s-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "products": [
+        "regumat-s-280-dn-50-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/moteur-electrothermique-aktor-t-2p/",
+      "products": [
+        "moteur-electrothermique-aktor-t-2p"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-m3-220-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "products": [
+        "regumat-m3-220-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-s-220-plus-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "products": [
+        "regumat-s-220-plus-dn-40-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/plaques-a-bornes/",
+      "products": [
+        "plaques-a-bornes"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-m3-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "products": [
+        "regumat-m3-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regufloor-stations-de-regulation-pour-surfaces-chauffantes/",
+      "products": [
+        "regufloor-stations-de-regulation-pour-surfaces-chauffantes"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/profile-de-dilatation-pour-joint/",
+      "products": [
+        "profile-de-dilatation-pour-joint"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/isolant-peripherique/",
+      "products": [
+        "isolant-peripherique"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/additif-pour-le-ciment/",
+      "products": [
+        "additif-pour-le-ciment"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/additif-pour-le-ciment-contenu-du-bidon-10-kg/",
+      "products": [],
+      "disposition": "empty-product-body-needs-review",
+      "rawVariantRows": 0
+    },
+    {
+      "source": "https://www.bismart.tn/cofloor-systeme-de-dalle-a-plots/",
+      "products": [
+        "cofloor-systeme-de-dalle-a-plots"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/agrafe/",
+      "products": [
+        "agrafe"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/rail-a-serrage-pour-systeme-de-rail-a-serrage-cofloor/",
+      "products": [
+        "rail-a-serrage-pour-systeme-de-rail-a-serrage-cofloor"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/rouleau-isolant-pour-systeme-a-agrafage-cofloor/",
+      "products": [
+        "rouleau-isolant-pour-systeme-a-agrafage-cofloor"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 6
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-s-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "products": [
+        "regumat-s-180-plus-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-m3-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "products": [
+        "regumat-m3-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/copex-tubes-plastiques/",
+      "products": [
+        "copex-tubes-plastiques"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 15
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-s-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "products": [
+        "regumat-s-180-dn-32-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-m-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange/",
+      "products": [
+        "regumat-m-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-melange"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-s-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct/",
+      "products": [
+        "regumat-s-180-dn-25-avec-robinet-disolement-a-tournant-spherique-circuit-de-chauffage-direct"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/copert-et-copex-tubes-plastiques/",
+      "products": [
+        "copert-et-copex-tubes-plastiques"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 8
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-m-130-stations-pour-circuits-de-chauffage-melange/",
+      "products": [
+        "regumat-m-130-stations-pour-circuits-de-chauffage-melange"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/ensemble-de-regulation-de-la-pression-differentielle-pour-distributeur-collecteur-en-acier-inoxydablemultidis-sf-sfb-2/",
+      "products": [
+        "multidis-sf-sfb"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.bismart.tn/ensemble-de-regulation-de-la-pression-differentielle-pour-distributeur-collecteur-en-acier-inoxydablemultidis-sf-sfb/",
+      "products": [],
+      "disposition": "duplicate-source-with-Hydrocontrol-content",
+      "rawVariantRows": 29
+    },
+    {
+      "source": "https://www.bismart.tn/regumat-s-130-stations-pour-circuits-de-chauffage-direct/",
+      "products": [
+        "regumat-s-130-stations-pour-circuits-de-chauffage-direct"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.bismart.tn/robinet-a-tournant-spherique-a-joint-plat/",
+      "products": [
+        "robinet-a-tournant-spherique-a-joint-plat"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 4
+    },
+    {
+      "source": "https://www.bismart.tn/raccord-a-serrage-cofit-s/",
+      "products": [
+        "raccord-a-serrage-cofit-s"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 6
+    },
+    {
+      "source": "https://www.bismart.tn/aktor-t-moteurs-electrothermiques/",
+      "products": [
+        "aktor-t-moteurs-electrothermiques"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 7
+    },
+    {
+      "source": "https://www.bismart.tn/multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour/",
+      "products": [
+        "multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 3
+    },
+    {
+      "source": "https://www.bismart.tn/multiblock-t-raccords-avec-robinet-thermostatique/",
+      "products": [
+        "multiblock-t-raccords-avec-robinet-thermostatique"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 21
+    },
+    {
+      "source": "https://www.bismart.tn/av-9-robinets-thermostatiques/",
+      "products": [
+        "av-9-robinets-thermostatiques"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 30
+    },
+    {
+      "source": "https://www.bismart.tn/cocon-qtz/",
+      "products": [
+        "cocon-qtz"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 54
+    },
+    {
+      "source": "https://www.bismart.tn/hydromat-dtr/",
+      "products": [
+        "hydromat-dtr"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 23
+    },
+    {
+      "source": "https://www.bismart.tn/robinet-dequilibrage-hydrocontrol-vtr/",
+      "products": [
+        "robinet-dequilibrage-hydrocontrol-vtr"
+      ],
+      "disposition": "canonical-product-source",
+      "rawVariantRows": 29
+    },
+    {
+      "source": "https://www.bismart.tn/tube-plastique/",
+      "products": [],
+      "disposition": "legacy-Copert-reference-1402152-already-imported",
+      "rawVariantRows": 1
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/hvac/vannes-dequilibrage-dynamique-picv/91/",
+      "products": [
+        "pettinaroli-91"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 12
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/hvac/vannes-dequilibrage-dynamique-picv/92/",
+      "products": [
+        "pettinaroli-92"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 20
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/hvac/vannes-dequilibrage-dynamique-picv/93/",
+      "products": [
+        "pettinaroli-93"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 12
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/hvac/vannes-dequilibrage-statique-dpcv/terminator-g/",
+      "products": [
+        "pettinaroli-terminator-g"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 7
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/hvac/vannes-dequilibrage-statique-dpcv/sb1n/",
+      "products": [
+        "pettinaroli-sb1n"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 10
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/hvac/vannes-dequilibrage-statique-dpcv/sb1na/",
+      "products": [
+        "pettinaroli-sb1na"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 10
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/eau/vannes-dequilibrage-thermique-tbv/tb20/",
+      "products": [
+        "pettinaroli-tb20"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/eau/vannes-dequilibrage-thermique-tbv/tb30/",
+      "products": [
+        "pettinaroli-tb30"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/eau/vannes-dequilibrage-thermique-tbv/tb50/",
+      "products": [
+        "pettinaroli-tb50"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 2
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/solutions-hvac-a-brides/butterfly-valves/bf3se-l/",
+      "products": [
+        "pettinaroli-bf3se-l"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 8
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/solutions-hvac-a-brides/butterfly-valves/bf3seal/",
+      "products": [
+        "pettinaroli-bf3seal"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 8
+    },
+    {
+      "source": "https://www.pettinaroli.com/fr/catalog/solutions-hvac-a-brides/butterfly-valves/bf3se-g/",
+      "products": [
+        "pettinaroli-bf3se-g"
+      ],
+      "disposition": "Pettinaroli · variantes du modèle sélectionné",
+      "rawVariantRows": 8
+    }
+  ],
+  "unassignedDocumentNumbers": [
+    {
+      "reference": "5240000000051",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000052",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000053",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000047",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000048",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000049",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000050",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5240000000031",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "5032240000107",
+      "file": "/assets/ballon-e-c-s.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "3479414",
+      "file": "/assets/capteur-solaire.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "3479484",
+      "file": "/assets/capteur-solaire.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1369050",
+      "file": "/assets/hydrocontrol-str.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1369055",
+      "file": "/assets/hydrocontrol-str.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1369062",
+      "file": "/assets/hydrocontrol-str.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1369050",
+      "file": "/assets/hydrocontrol-str.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1355070",
+      "file": "/assets/imported/04ac5535811d93.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1355270",
+      "file": "/assets/imported/04ac5535811d93.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402130",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402490",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402390",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409082",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402600",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402607",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402605",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402610",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402620",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402191",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 5,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402092",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 5,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1501184",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409082",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409085",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409086",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409087",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409090",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402096",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402098",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402099",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402596",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402598",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 8,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402599",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 8,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402092",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 10,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402191",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 10,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402600",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 11,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1409082",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 11,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1501184",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 12,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402092",
+      "file": "/assets/imported/3716223bca7838.pdf",
+      "page": 12,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1027151",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060120",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688703",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688704",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688706",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688708",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688710",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688712",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688716",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060191",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060281",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060381",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060295",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688295",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060298",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1688296",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1089091",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060180",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060591",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060592",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060593",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060594",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060595",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060596",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060597",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061092",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061093",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061094",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061095",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061096",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061097",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061098",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061491",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061492",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061493",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061494",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061495",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061496",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061497",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1019364",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1019366",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061394",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1061395",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060081",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060082",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060083",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060084",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060085",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060086",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060481",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060482",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060483",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060484",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060485",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060486",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 9,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1069278",
+      "file": "/assets/imported/470498a5c1ddff.pdf",
+      "page": 10,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1400460",
+      "file": "/assets/imported/48c5543d881a17.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1400461",
+      "file": "/assets/imported/48c5543d881a17.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1401194",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1406708",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1406383",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1406384",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407152",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407153",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407154",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407155",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407156",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407157",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407158",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407159",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407160",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407161",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1407162",
+      "file": "/assets/imported/4b1711c9e4b21c.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1400982",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012416",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012425",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012496",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012418",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012419",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012820",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1772915",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012821",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1772916",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1400982",
+      "file": "/assets/imported/559e54b85f702b.pdf",
+      "page": 2,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1064706",
+      "file": "/assets/imported/55a8d3e0083f6e.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1188051",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1090551",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184088",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184090",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184095",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184097",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184089",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184091",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184096",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184098",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1188051",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1090551",
+      "file": "/assets/imported/6abf2d0c93330e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012425",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012418",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012416",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012419",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152051",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152052",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152551",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152552",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152554",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152451",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1152452",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012890",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012450",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012462",
+      "file": "/assets/imported/7db17dfef6958b.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351596",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351696",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1354171",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1354165",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1354270",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1344270",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1354272",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1354070",
+      "file": "/assets/imported/8b3821f6edb517.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1089091",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1060191",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012729",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012710",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012725",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012726",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012425",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012717",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012711",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012416",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012745",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012746",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012420",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1012953",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1027153",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1027155",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1141292",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1027157",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1141293",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1027158",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1141294",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1141295",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1140281",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1140282",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1140284",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1140285",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1140286",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1149120",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1149104",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1149121",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1149095",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1149122",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1149190",
+      "file": "/assets/imported/97815d8743ea69.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351589",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351590",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 4,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351758",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 5,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351759",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 5,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351591",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 6,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351697",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1351695",
+      "file": "/assets/imported/a9f6035d797974.pdf",
+      "page": 7,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1357070",
+      "file": "/assets/imported/aa173b48994b3e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1357270",
+      "file": "/assets/imported/aa173b48994b3e.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1355075",
+      "file": "/assets/imported/c2a315f37014a6.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1355275",
+      "file": "/assets/imported/c2a315f37014a6.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1355051",
+      "file": "/assets/imported/d1b987edfd56ed.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1355251",
+      "file": "/assets/imported/d1b987edfd56ed.pdf",
+      "page": 2,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402130",
+      "file": "/assets/imported/f6919e13934f9c.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184094",
+      "file": "/assets/imported/f6b08d88552c00.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184077",
+      "file": "/assets/imported/f6b08d88552c00.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1184087",
+      "file": "/assets/imported/f6b08d88552c00.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1189077",
+      "file": "/assets/imported/f6b08d88552c00.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1189087",
+      "file": "/assets/imported/f6b08d88552c00.pdf",
+      "page": 3,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402600",
+      "file": "/assets/imported/f6db967bc97bbb.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402607",
+      "file": "/assets/imported/f6db967bc97bbb.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402605",
+      "file": "/assets/imported/f6db967bc97bbb.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402610",
+      "file": "/assets/imported/f6db967bc97bbb.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1402620",
+      "file": "/assets/imported/f6db967bc97bbb.pdf",
+      "page": 1,
+      "method": "ocr",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "9910447",
+      "file": "/assets/pettinaroli/STF0363_92_rev.10_13-04-2026.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "1428884",
+      "file": "/assets/pettinaroli/STF0363_92_rev.10_13-04-2026.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    },
+    {
+      "reference": "3067772",
+      "file": "/assets/pettinaroli/STF0363_92_rev.10_13-04-2026.pdf",
+      "page": 1,
+      "method": "embedded-text",
+      "status": "unassigned-document-number",
+      "reason": "Peut désigner une variante, un accessoire, une notice ou un numéro de document ; association à valider."
+    }
+  ],
+  "ocrReview": [
+    {
+      "file": "/assets/imported/8fdba14d0c02e4.pdf",
+      "page": 2,
+      "confidence": 91.5
+    },
+    {
+      "file": "/assets/imported/8fdba14d0c02e4.pdf",
+      "page": 3,
+      "confidence": 88.2
+    },
+    {
+      "file": "/wp-content/uploads/2022/03/plaques-a-bornes-1.pdf",
+      "page": 1,
+      "confidence": 90.4
+    },
+    {
+      "file": "/wp-content/uploads/2022/03/plaques-a-bornes-1.pdf",
+      "page": 2,
+      "confidence": 88.9
+    },
+    {
+      "file": "/wp-content/uploads/2022/03/cofitraccord.pdf",
+      "page": 1,
+      "confidence": 94.1
+    },
+    {
+      "file": "/wp-content/uploads/2022/03/NP.pdf",
+      "page": 1,
+      "confidence": 92
+    },
+    {
+      "file": "/wp-content/uploads/2022/03/Base-mat-roll-fiche.pdf",
+      "page": 1,
+      "confidence": 90.9
+    }
+  ]
+}

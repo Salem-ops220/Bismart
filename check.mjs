@@ -22,9 +22,9 @@ for(const route of routes){
  }
  for(const script of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){try{JSON.parse(script[1]);}catch{check(false,'Invalid structured data');}}
 }
-assert.equal(data.products.length,36);assert.equal(new Set(data.products.map(p=>p.id)).size,36);
-assert.equal(data.products.reduce((n,p)=>n+p.variants.length,0),244);
+assert.equal(data.products.length,62);assert.equal(new Set(data.products.map(p=>p.id)).size,62);
+assert.equal(data.products.reduce((n,p)=>n+p.variants.length,0),393);
 const contact=fs.readFileSync('dist/contact/index.html','utf8');
 assert.ok(contact.includes('<option value="surface">Surface chauffante</option>'));
 if(failures.length){console.error(failures.join('\n'));process.exit(1);}
-console.log(`PASS: ${routes.length} pages, ${references} internal links/assets, 36 product families, 244 variants, metadata, image alt text, structured data, form options and no placeholder links.`);
+console.log(`PASS: ${routes.length} pages, ${references} internal links/assets, 62 product families, 393 variants, metadata, image alt text, structured data, form options and no placeholder links.`);

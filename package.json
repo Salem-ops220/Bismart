@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node build.mjs",
     "check": "node check.mjs",
-    "dev": "python -m http.server 4173 --bind 127.0.0.1 --directory dist"
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "test": "node --test --experimental-test-isolation=none tests/*.test.mjs"
   }
 }

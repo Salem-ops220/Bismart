@@ -1,20 +1,46 @@
-# Bismart website redesign
+# Bismart local catalogue upgrade
 
-A French website with 49 primary pages, 36 verified product families, 244 product variants, local manufacturer technical sheets, a searchable technical library, four solution pages, a project gallery, and an email quote builder. Buildless static output with no third-party runtime JavaScript or analytics. Original Bismart branding and assets are preserved.
+Local preview: http://127.0.0.1:4173/catalogue/.
 
-## Preview and build
-
-Requires Node.js 20+ to regenerate pages. No npm installation is needed.
-
-```powershell
+```sh
 npm run build
 npm run check
+npm test
 npm run dev
 ```
 
-Open http://127.0.0.1:4173/. Serve `dist/` as the document root; opening HTML files directly will not resolve the root-relative links.
+No runtime npm dependencies. Building requires Node.js 22+. The preview uses Python 3.
 
-Product information is in `data.json`, page components and copy in `build.mjs`, shared styles in `dist/assets/styles.css`, and browser interactions in `dist/assets/app.js`. Technical documents retain their original WordPress upload paths under `dist/wp-content/uploads/`.
+The catalogue includes 50 product families, 292 variant records (including one ambiguous source record withheld from quote selection), and 290 distinct references. Eleven Cordivari manufacturer table variants were imported and visually checked. One exact duplicate website row was merged. Regtronic RM remains an explicitly unconfirmed consultation item.
+
+The import report is available at `/rapport-import/`, `import-report.json`, and `dist/assets/import-report.json`. It inventories 63 public WordPress pages, 51 product/category candidate pages, 30 distinct PDF files, 170 physical PDF pages and seven OCR text pages. Source-linked documents are distinguished from documents matched to the product family. A reference's presence in a PDF does not certify every associated specification.
+
+The AV9 image incorrectly published by Bismart was replaced with the image from Oventrop's official AV9 product page. The tank photo was extracted from its manufacturer PDF. Regtronic RM has no confirmed image. Twelve families have no confirmed product PDF. Additional numeric strings in PDFs are recorded for review; numbers belonging to accessories, diagrams, manuals and other families are not silently converted into orderable variants. No claim of 100% data accuracy is made.
+
+Search supports accents, punctuation, partial and exact references, manufacturer PDF text, physical PDF page links, same-variant DN/PN/material/connection filtering, and persistent URL state. Reference-specific quote selections use the existing browser-local quote store and email preparation flow. No enquiries were sent during verification.
+
+## Updating source data
+
+- `sources/wp-pages.json`: public WordPress page inventory.
+- `sources/inventory.json` and `sources/*.html`: cached product source pages with source hashes and exact variant locations.
+- `sources/assets.json`: source asset URLs, local files and SHA-256 hashes.
+- `sources/documents.json`: PDF hashes and text by physical page; OCR is explicitly marked.
+- `sources/manufacturer-supplements.json`: official manufacturer image source and a failed manual download recorded as unresolved.
+- `data.json`: reconciled products, variants, extracted attributes and their provenance.
+
+The Python import helpers require `lxml`; PDF extraction uses `pdftotext`/Poppler. OCR requires Tesseract and French/English language data. The current run used temporary OCR binaries under `/tmp/bismart-ocr`; they are not an application dependency. Preserve the cached extraction results when rebuilding. To repeat the audit, review the source helpers before using them; remote pages can change.
+
+```sh
+python3 scripts/fetch-sources.py
+python3 scripts/fetch-assets.py
+python3 scripts/extract-documents.py
+# If extraction identifies image-only pages, run OCR with available Tesseract paths.
+python3 scripts/ocr-documents.py
+python3 scripts/import-catalogue.py
+npm run build
+npm run check
+npm test
+```
 
 ## Enquiries
 

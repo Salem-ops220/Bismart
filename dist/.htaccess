@@ -39,4 +39,18 @@ RedirectMatch 301 ^/cocon-qtz/$ /produits/cocon-qtz/
 RedirectMatch 301 ^/multiblock-t-raccords-avec-robinet-thermostatique/$ /produits/multiblock-t-raccords-avec-robinet-thermostatique/
 RedirectMatch 301 ^/multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour/$ /produits/multiblock-t-rtl-raccords-avec-robinet-thermostatique-et-limiteur-de-la-temperature-de-retour/
 RedirectMatch 301 ^/aktor-t-moteurs-electrothermiques/$ /produits/aktor-t-moteurs-electrothermiques/
+RedirectMatch 301 ^/av-9-robinets-thermostatiques/$ /produits/av-9-robinets-thermostatiques/
+RedirectMatch 301 ^/unibox-regulation-de-la-temperature-de-retour/$ /produits/unibox-regulation-de-la-temperature-de-retour/
+RedirectMatch 301 ^/regulation-de-la-temperature-par-piece-unibox-e-t/$ /produits/regulation-de-la-temperature-par-piece-unibox-e-t/
+RedirectMatch 301 ^/profile-de-dilatation-pour-joint/$ /produits/profile-de-dilatation-pour-joint/
+RedirectMatch 301 ^/isolant-peripherique/$ /produits/isolant-peripherique/
+RedirectMatch 301 ^/ensemble-de-regulation-de-la-pression-differentielle-pour-distributeur-collecteur-en-acier-inoxydablemultidis-sf-sfb-2/$ /produits/multidis-sf-sfb/
+RedirectMatch 301 ^/ballon-e-c-s/$ /produits/ballon-e-c-s/
+RedirectMatch 301 ^/capteur-solaire/$ /produits/capteur-solaire/
+RedirectMatch 301 ^/regusol/$ /produits/regusol/
+RedirectMatch 301 ^/regtronic-rc/$ /produits/regtronic-rc/
+RedirectMatch 301 ^/hydrocontrol-str/$ /produits/hydrocontrol-str/
+RedirectMatch 301 ^/solaire-forcee/$ /produits/regusol-ph/
+RedirectMatch 301 ^/solaire-forcee/$ /produits/ballon-double-echangeur/
+RedirectMatch 301 ^/local-chaufferie/$ /produits/regtronic-rm/
 </IfModule>

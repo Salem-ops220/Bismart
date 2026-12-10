@@ -198,5 +198,75 @@
     "from": "/aktor-t-moteurs-electrothermiques/",
     "to": "/produits/aktor-t-moteurs-electrothermiques/",
     "status": 301
+  },
+  {
+    "from": "/av-9-robinets-thermostatiques/",
+    "to": "/produits/av-9-robinets-thermostatiques/",
+    "status": 301
+  },
+  {
+    "from": "/unibox-regulation-de-la-temperature-de-retour/",
+    "to": "/produits/unibox-regulation-de-la-temperature-de-retour/",
+    "status": 301
+  },
+  {
+    "from": "/regulation-de-la-temperature-par-piece-unibox-e-t/",
+    "to": "/produits/regulation-de-la-temperature-par-piece-unibox-e-t/",
+    "status": 301
+  },
+  {
+    "from": "/profile-de-dilatation-pour-joint/",
+    "to": "/produits/profile-de-dilatation-pour-joint/",
+    "status": 301
+  },
+  {
+    "from": "/isolant-peripherique/",
+    "to": "/produits/isolant-peripherique/",
+    "status": 301
+  },
+  {
+    "from": "/ensemble-de-regulation-de-la-pression-differentielle-pour-distributeur-collecteur-en-acier-inoxydablemultidis-sf-sfb-2/",
+    "to": "/produits/multidis-sf-sfb/",
+    "status": 301
+  },
+  {
+    "from": "/ballon-e-c-s/",
+    "to": "/produits/ballon-e-c-s/",
+    "status": 301
+  },
+  {
+    "from": "/capteur-solaire/",
+    "to": "/produits/capteur-solaire/",
+    "status": 301
+  },
+  {
+    "from": "/regusol/",
+    "to": "/produits/regusol/",
+    "status": 301
+  },
+  {
+    "from": "/regtronic-rc/",
+    "to": "/produits/regtronic-rc/",
+    "status": 301
+  },
+  {
+    "from": "/hydrocontrol-str/",
+    "to": "/produits/hydrocontrol-str/",
+    "status": 301
+  },
+  {
+    "from": "/solaire-forcee/",
+    "to": "/produits/regusol-ph/",
+    "status": 301
+  },
+  {
+    "from": "/solaire-forcee/",
+    "to": "/produits/ballon-double-echangeur/",
+    "status": 301
+  },
+  {
+    "from": "/local-chaufferie/",
+    "to": "/produits/regtronic-rm/",
+    "status": 301
   }
 ]

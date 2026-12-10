@@ -1,0 +1,632 @@
+[
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/1366597_frei-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/089fe23591c15a.jpg",
+    "sha256": "8fdb025dbc1da699f8bd013508154add2d287d532512630034d636ef531c4f11",
+    "bytes": 96238
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2023/01/L_136954983_16a3c883-edb0-4d1f-9cd4-387c5fa4c7a8.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/32fbd528cf4e6d.pdf",
+    "sha256": "d95bd2f1d754e0d68249d771f057eaf32db82f1a341b60b3d9c76c82a15cd2eb",
+    "bytes": 3725669
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/1369549_frei-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/c403b13165f548.jpg",
+    "sha256": "6a031ab74db3aa0e9b5c93a48faabbf01066ee16566c8977d8264b58b1eddc26",
+    "bytes": 44877
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/L_136954983_16a3c883-edb0-4d1f-9cd4-387c5fa4c7a8.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/a24c4b06fb495d.pdf",
+    "sha256": "d95bd2f1d754e0d68249d771f057eaf32db82f1a341b60b3d9c76c82a15cd2eb",
+    "bytes": 3725669
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/1369050_frei-1024x1012.jpg",
+    "kind": "image",
+    "file": "/assets/imported/1745151aadaa05.jpg",
+    "sha256": "dc7216deb82182e7d520aa2f16e26717f3a14e90bd49b2dad21a0898a0bfc506",
+    "bytes": 119050
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/01/db_1402052_fr_ca2bab93_8258_43a6_8894_3e8cea382a15_pdf_ca2bab93-8258-43a6-8894-3e8cea382a15.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/65caa930374048.pdf",
+    "sha256": "e5f9fd1c61e04685735df3b694dbeed8b419b499b73ae40b14e498aa9857843f",
+    "bytes": 1638709
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/Capteurs-NV.jpg",
+    "kind": "image",
+    "file": "/assets/imported/bd7459deafe6f6.jpg",
+    "sha256": "dd147c48ac30f587df926ee76a54f74aa6944f0510722b649c57f6ddeab33628",
+    "bytes": 27123
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2023/01/hliakoi-syllektesepi-300x300.jpg",
+    "kind": "image",
+    "file": "/assets/imported/3c81f11829c410.jpg",
+    "sha256": "8366491b0f76dcff5211c0156a9b037b07cb0141ff13d9c18bcaf29762fcd0f9",
+    "bytes": 8061
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2023/01/IMG-20201209-WA0025-300x300.jpg",
+    "kind": "image",
+    "file": "/assets/imported/6779a974b0a91d.jpg",
+    "sha256": "9f10fbb83a91cbbedd39c557819d9b32dbf80db291efc1a6cecf3cb9224f8228",
+    "bytes": 16802
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2023/01/EPI_NV.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/8fdba14d0c02e4.pdf",
+    "sha256": "5f254883c28fea1d0d45f73ab3f6443be8eab49742f088738db38d6bd8a3c56c",
+    "bytes": 462226
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/1674_n_bolly-2-st-bollitore-polywarm-scambiatore-fisso-acqua-calda-sanitaria-555x390-1.jpg",
+    "kind": "image",
+    "file": "/assets/imported/6d8a217b54c279.jpg",
+    "sha256": "c9dd7899d93690cd299b2de7b79d4ea855c8ba17fa59ed382fe8efbb1a54c7fa",
+    "bytes": 17282
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/5853_n_bolly-1-st-bollitore-polywarm-scambiatore-fisso-acqua-calda-sanitaria-555x390-3-435x306.jpg",
+    "kind": "image",
+    "file": "/assets/imported/68caeed165a167.jpg",
+    "sha256": "b3c85a54706eb5611d42a3daf915a361488e88c32ac9c4391e7582084bfb1df9",
+    "bytes": 8100
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/4219_n_bolly-1-st-bollitore-polywarm-scambiatore-fisso-acqua-calda-sanitaria-555x390-2-435x306.jpg",
+    "kind": "image",
+    "file": "/assets/imported/107c4d30c19078.jpg",
+    "sha256": "f058444b5bc7768a367714ff9df13155db61fa4501c815c594b16a633fd1970a",
+    "bytes": 8166
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2023/01/Cordivari-Technical-Sheet-BOLLY-1-ST-FB.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/4d3a5fb43abe53.pdf",
+    "sha256": "74706b2206705b882e0d6e6df5abfec5cf2dea2fa8fc73bf8c1992f2a945abc6",
+    "bytes": 459351
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/BOILER-ΛΕΒΗΤΟΣΤΑΣΙΟΥ.png",
+    "kind": "image",
+    "file": "/assets/imported/e472e2141c3d33.png",
+    "sha256": "1a2bc0366b4d68a31e75264c16fbbd328e5114552b46103d65e305edda4c18cb",
+    "bytes": 711206
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2023/01/1362063_frei-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/ef7d03fdd18abc.jpg",
+    "sha256": "6c53d4863c90d6349e8e2f14291898516548c417d8f413149d38045e19f5f39a",
+    "bytes": 94598
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/12/Hydrocontrol-STR-Datasheet.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/e5bc95afe27d21.pdf",
+    "sha256": "547b64b75ee1703bdf121d232fddfa365d5d6194372029fd32289240049e89ec",
+    "bytes": 2300150
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-18.jpg",
+    "kind": "image",
+    "file": "/assets/imported/1a932e2409e8dd.jpg",
+    "sha256": "4eb809529704645d9b2f098991a22379033a55c61a158b533183c9f817a79a92",
+    "bytes": 19352
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Station-de-remplissage-auto.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/5e6aff9de45bfa.pdf",
+    "sha256": "6ec3e37f7b5323a893a14202028b735fc394e93876b220ca2723e92a25b3161e",
+    "bytes": 1660104
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1022761_frei-1024x702.jpg",
+    "kind": "image",
+    "file": "/assets/imported/f22509f9164730.jpg",
+    "sha256": "389e6596f2acd37b63a0a8846cadf18ba8320f0153ea5b5cf90a57fe87238ddc",
+    "bytes": 42779
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1022731_frei-1-1024x707.jpg",
+    "kind": "image",
+    "file": "/assets/imported/42f3542ce088c9.jpg",
+    "sha256": "1f76def982b0d317f0ee93ac7cbf9c791632f39773052b3d5f03f4305845f800",
+    "bytes": 38408
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/E-RTl.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/5170d39db0a080.pdf",
+    "sha256": "0fb9528f71114f0b5934c6b1c5e0f76050aa7375df69f82250cdeb34abd669f1",
+    "bytes": 911818
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-17.jpg",
+    "kind": "image",
+    "file": "/assets/imported/1450df2e7d17f7.jpg",
+    "sha256": "6c9e79534b267fe6d045f7c19e17e9c779bfb2ebb26943907c1271ad119aac46",
+    "bytes": 8868
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/1351758_frei-300x300.jpg",
+    "kind": "image",
+    "file": "/assets/imported/ae6029ff4efb8b.jpg",
+    "sha256": "7cef72281895cac0f560681f2ef63367fe923bd4af9bd045ab32956371608029",
+    "bytes": 9070
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/regumat_hydrofixx_3-300x300.jpg",
+    "kind": "image",
+    "file": "/assets/imported/765950594bc7bd.jpg",
+    "sha256": "5ace2fab96c08d6783880384c83570e3f175ced70e18472fe33dd94f7a7ffa34",
+    "bytes": 22329
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Hydrofixx.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/a9f6035d797974.pdf",
+    "sha256": "ab76378446b661b1d08f386b182b7c087165dbf8bb6c29717435185f69408c81",
+    "bytes": 1433842
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1022632_unibox_et-1024x772.jpg",
+    "kind": "image",
+    "file": "/assets/imported/0c3e421b304748.jpg",
+    "sha256": "9c6301c9c08b921342107b8e32c3d28e50864e7d0969ab158d26ecc32d92d8f2",
+    "bytes": 80947
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-15.jpg",
+    "kind": "image",
+    "file": "/assets/imported/bd43a1ec3e2a2f.jpg",
+    "sha256": "ea49b59feb703a8e92e1ecae9a284be3aebc96875cd3254c0aa4f54c93b5acd8",
+    "bytes": 14743
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Bloc-de-repartition.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/1d2153553712a6.pdf",
+    "sha256": "77b75326c63964b67a2ed7fa2f626b3407c76f09c07ccb6ba5b2e932a3d7cb19",
+    "bytes": 1815019
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-14.jpg",
+    "kind": "image",
+    "file": "/assets/imported/eda6c59203f26c.jpg",
+    "sha256": "03ee686f55165dff77e289c8f766fb1fec38ce98975f1b4a38ae4118d3555d75",
+    "bytes": 18033
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-F-FR-DN25.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/8b3821f6edb517.pdf",
+    "sha256": "7a99a920ba8b800711ce4e6c6b606179f2a5d23a24fd77eedbca9039e77f5322",
+    "bytes": 2127685
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1022751_neu_frei-1024x641.jpg",
+    "kind": "image",
+    "file": "/assets/imported/634c122b2a4d7b.jpg",
+    "sha256": "1ca940e103086ce695595aacd368b3195be16625efdd0d96e9773e520f211dfb",
+    "bytes": 48470
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1022750_neu_frei-1-1024x647.jpg",
+    "kind": "image",
+    "file": "/assets/imported/039fd3ce5044ea.jpg",
+    "sha256": "13621551a8c6a187ad9173a09aae03a2a10ea5aef74269b1d9dafca8b5c9e9d2",
+    "bytes": 47685
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-13.jpg",
+    "kind": "image",
+    "file": "/assets/imported/0eeefd6cf118bb.jpg",
+    "sha256": "cf41bba988743688de60358a5fe9b5426e982915d8cd42a8f8b7859ab691c801",
+    "bytes": 37084
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M280-DN50.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/389d8b06cbd07a.pdf",
+    "sha256": "c233f7673ddd6437765837b89f08207188ad434ca9981267e8849d5cacd5fcb5",
+    "bytes": 2148509
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-12.jpg",
+    "kind": "image",
+    "file": "/assets/imported/9623de42249210.jpg",
+    "sha256": "015e46ea475a66abbfd7fe4a640888eb05517fc985b367149ecac8f294890898",
+    "bytes": 35352
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ov_101_24_15_freisteller-1-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/3ba3df811a3238.jpg",
+    "sha256": "de0cb8d6e1d1907f8bd5b1e963b3ef5682a1a9cb1f56eb8dfecc05e827d5690f",
+    "bytes": 28665
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/ti_aktor_t2p.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/7db17dfef6958b.pdf",
+    "sha256": "8db76161efc4b03d6d6a940c35ba27fe56154c076c6138964ee1a85fb2eb2b33",
+    "bytes": 1835559
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-11.jpg",
+    "kind": "image",
+    "file": "/assets/imported/c647060749d7cd.jpg",
+    "sha256": "5e262b5daf11e278b6e290b0ba6e91f241c81a510a66bd2d6bb4b1c20847a4c2",
+    "bytes": 14134
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-220-DN-40.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/0993890dc8a60d.pdf",
+    "sha256": "958310565c293b6133a7961b8bc9ccb56f8ee00d8f4cc2bff33059245ee0009d",
+    "bytes": 2129211
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-10.jpg",
+    "kind": "image",
+    "file": "/assets/imported/9b8fa06f2ee006.jpg",
+    "sha256": "22b86adc4b36afa8290acfcb5910bbe801e175f98fc3e47fdb81ae600cb8a798",
+    "bytes": 37240
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1400981_frei-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/06151c7a912792.jpg",
+    "sha256": "807fd7d9bd1423320612b5ec8d37f4fdd796118c30ecaa0a4c8128cef69717d5",
+    "bytes": 62203
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/plaques-a-bornes-1.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/559e54b85f702b.pdf",
+    "sha256": "71fb346c0d9f424e75b83302c945e7b8e6c579bc2287765665337b08ed527af8",
+    "bytes": 3198494
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-9.jpg",
+    "kind": "image",
+    "file": "/assets/imported/dc9f985edbf93e.jpg",
+    "sha256": "fddea5fe81fe3de4abafde0a02b6800648d2e063a185a2680d8a2414128ecd7b",
+    "bytes": 18157
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/RegumatS-M-180-plus-DN32.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/04ac5535811d93.pdf",
+    "sha256": "8389b7f538dc9fcf8b6a0e16756f49693d991ccfcbd90d871fec58542fa06d79",
+    "bytes": 2511897
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/ov_115_16_00_freisteller-992x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/5bd73a81113eb2.jpg",
+    "sha256": "58bb18e315f7866f86a939a61c658e9b6219fd33fc2efc3bfb4a2ce77b3443fc",
+    "bytes": 73304
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/regufloor-HN.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/179092d0118bb1.pdf",
+    "sha256": "09635e8c1a8f9ce4a4fba399fa6a35b00c8ae0f9e598645c8be6ea55df471615",
+    "bytes": 2081489
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402091_frei-1-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/dc941ddfcfa4ae.jpg",
+    "sha256": "4492c7cf93b493e63ab6096a5ec1d73653ed75491324fcdf681d9117c9cc8b82",
+    "bytes": 20840
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402090.jpg",
+    "kind": "image",
+    "file": "/assets/imported/9dcb1745da56bd.jpg",
+    "sha256": "5f296a42c10f0c0671fb8556129294b578ffffa3b0132887fbb8ef0c8508dcbc",
+    "bytes": 72073
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1409095_frei-1-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/ac0aab6d3036a2.jpg",
+    "sha256": "9dc53b028191f4fef20dcd23ccfb07dc2f1b800dba39843f02f5f973c12d0404",
+    "bytes": 48493
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402210_frei-1-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/65e14cb90264e9.jpg",
+    "sha256": "f98c93f36fa5938453ae3932e9737135832a83e7676767fd9b123df37fcb46f1",
+    "bytes": 120599
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/NP.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/f6919e13934f9c.pdf",
+    "sha256": "c845dd3d98b2913308be7e68f777142f66724f94aa473f206faf9530e5521cb6",
+    "bytes": 503753
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402594_frei-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/236426903c2246.jpg",
+    "sha256": "c5e9d684dbdab06495766b668fbc5b860ba5576e2c9143bf67907824ae6d3624",
+    "bytes": 32042
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/Cofloor.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/3716223bca7838.pdf",
+    "sha256": "730d10cd41a5d9766f5ed2566b34f79e51b4e5df08794e76e788116daa3bef36",
+    "bytes": 6496800
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402580_frei-1024x325.jpg",
+    "kind": "image",
+    "file": "/assets/imported/c44ec0d15df7f4.jpg",
+    "sha256": "f83f0cf81d451d6187e68141b2aaea1ebd03953d52c6ab8c729e34cc207051dc",
+    "bytes": 20567
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402500_frei-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/ab6ed446c9830a.jpg",
+    "sha256": "9385be1aad548dbce5840eaa6a0249c41a71bfddac9a61e49e278a0360404b8f",
+    "bytes": 47226
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/Base-mat-roll-fiche.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/f6db967bc97bbb.pdf",
+    "sha256": "8f48c4735c23ba8567282bbd7da2a7a190b64437366ccb05a115e6caa0378422",
+    "bytes": 258351
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-8.jpg",
+    "kind": "image",
+    "file": "/assets/imported/2bb0b5a730e7fc.jpg",
+    "sha256": "e021cbda278174a506b52dd32a7f373f33e3e014270a62d16c05093c30cc45a7",
+    "bytes": 17045
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-7.jpg",
+    "kind": "image",
+    "file": "/assets/imported/64e3750686b8bf.jpg",
+    "sha256": "9c45f4780940691f494c398584f99dcc71af297a4c89f21f783a4f5253d3ec68",
+    "bytes": 17569
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-180-DN32.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/c2a315f37014a6.pdf",
+    "sha256": "1de28e3d4f071a07d68f38a1d43d659265842ff4f1c70c9632f2a3e2dc45b754",
+    "bytes": 2267986
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1400152_frei-1024x853.jpg",
+    "kind": "image",
+    "file": "/assets/imported/78f61740afe5d3.jpg",
+    "sha256": "f5c1e5fd9447357d6819461129e14d710d2fc108a730f26cea405e3953fe08a4",
+    "bytes": 79374
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/tube-copex.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/48c5543d881a17.pdf",
+    "sha256": "7c24c54fe39df9e9bd2de6c3c5d121dfb57d56debb2e3884e1b8b8081c24d75d",
+    "bytes": 1681104
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-6.jpg",
+    "kind": "image",
+    "file": "/assets/imported/9efd4bba980cee.jpg",
+    "sha256": "5ac9d8093aea127e01b8540a6dfba0dd38b403e084a1a430342eb08ff8b87295",
+    "bytes": 15577
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-5.jpg",
+    "kind": "image",
+    "file": "/assets/imported/5ff89d61994f85.jpg",
+    "sha256": "ba5b1aa73149670d24170b27316ff607fb31c86bc6a4741b0133e119d1f64c69",
+    "bytes": 14706
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Regumat-S-M-180-DN25.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/aa173b48994b3e.pdf",
+    "sha256": "efbb88e57b03c448ae49cf8ed84811f66849af2a4e5c8e099d9e3760694563e1",
+    "bytes": 2229988
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-4.jpg",
+    "kind": "image",
+    "file": "/assets/imported/d4cd9c78405673.jpg",
+    "sha256": "4878a9da97d0aa7d24fd266e6a70348483fa1f7bc5d12f992ec909d9a8579e27",
+    "bytes": 14519
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1402152_2_frei-1024x973.jpg",
+    "kind": "image",
+    "file": "/assets/imported/8e9a1422ac986a.jpg",
+    "sha256": "7b4f4ad32891a42d316571558eb2b582f16e167123f84bfd8926acf5fed53ec8",
+    "bytes": 62175
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-3.jpg",
+    "kind": "image",
+    "file": "/assets/imported/8344d6e3243f20.jpg",
+    "sha256": "109d73f62bac1b431aaf08bab7a7017af2762ef02bcee4427b430ef01028ae4a",
+    "bytes": 21860
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/regumat-S-M-130-1.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/d1b987edfd56ed.pdf",
+    "sha256": "2ec2bdcc2759c0924cc67b16e58d6a807961e7b1c7dcf1146cad8f038c754f8c",
+    "bytes": 2182675
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1404790_ueberstroemventil-1024x772.jpg",
+    "kind": "image",
+    "file": "/assets/imported/4e0d2a07664df8.jpg",
+    "sha256": "be55ab11ff8bbc302deab9d68334ff831c4d981be09c3615d3bc0af33597e642",
+    "bytes": 41815
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1060216tif.jpg",
+    "kind": "image",
+    "file": "/assets/imported/f77b0b2dc46224.jpg",
+    "sha256": "9ef90cca033b5d60a7c902955bc8b417a046b1f9ef2714b81412ac9def1faeb5",
+    "bytes": 101010
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-2.jpg",
+    "kind": "image",
+    "file": "/assets/imported/3f5508f4aff073.jpg",
+    "sha256": "109d73f62bac1b431aaf08bab7a7017af2762ef02bcee4427b430ef01028ae4a",
+    "bytes": 21860
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/kugelhahn_paar-1024x1024.jpg",
+    "kind": "image",
+    "file": "/assets/imported/cc17d8b8939797.jpg",
+    "sha256": "205108661c90e2a87a0c70cfe4304d660869d145e6958d8d574b935616164d1f",
+    "bytes": 76370
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/robinetthermo.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/4b1711c9e4b21c.pdf",
+    "sha256": "11235c2730f3e65a340f6fe1b3dce520212924d565960d8d348d6ebf8b2801f5",
+    "bytes": 1947558
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1507934.jpg",
+    "kind": "image",
+    "file": "/assets/imported/6d680d8b23578a.jpg",
+    "sha256": "2cb16afe3c1a79c95148857506a46b96cafde7dc9f3640c039fdf7c10d5abd46",
+    "bytes": 72731
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/03/cofitraccord.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/9aa15428db74f9.pdf",
+    "sha256": "acdf637f86816ccbbac616080b2eb1995fe984478225059e7f52492b8bc7dd70",
+    "bytes": 247526
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ov_101_24_15_freisteller.jpg",
+    "kind": "image",
+    "file": "/assets/imported/a7fe234f450c96.jpg",
+    "sha256": "398c517beda25b4086594793087c3847a000a9519f4257daabdddd956e18a6a3",
+    "bytes": 5991
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Aktor-T2p.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/a42d3316943ffb.pdf",
+    "sha256": "8db76161efc4b03d6d6a940c35ba27fe56154c076c6138964ee1a85fb2eb2b33",
+    "bytes": 1835559
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandle.jpg",
+    "kind": "image",
+    "file": "/assets/imported/bef73daade0da8.jpg",
+    "sha256": "35a20918102ce72d5305784e1ae1d43661ad440802a28426a823a20a2843921c",
+    "bytes": 10540
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler-1.jpg",
+    "kind": "image",
+    "file": "/assets/imported/ac2d74d8909b73.jpg",
+    "sha256": "43e809d62f64e182d2fc7774acd95fed91e43d77aa65749cf84ed2576890cc16",
+    "bytes": 16501
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Multiblock-T-RTL.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/f6b08d88552c00.pdf",
+    "sha256": "755bc73d87cd514d91a71c1efef922925f935883f26984fdccf9c7bef18d51b1",
+    "bytes": 2215504
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1184083_frei.jpg",
+    "kind": "image",
+    "file": "/assets/imported/56a91924fda499.jpg",
+    "sha256": "358690e84f5da8f7ff302d4684269ffdc99c71d6db844eeb6d07dbf2a0081d82",
+    "bytes": 15790
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Multiblock-T.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/6abf2d0c93330e.pdf",
+    "sha256": "56823d787ab1214442cf807781f4d5a014622a177a25e1328ca1b6ed93d3536c",
+    "bytes": 2030273
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/ArticleImageHandler.jpg",
+    "kind": "image",
+    "file": "/assets/imported/528c39ab265ff9.jpg",
+    "sha256": "bb88bbfd3099c48249d45a7d018a25156087a58158b7f0a2267c91224f9dacf8",
+    "bytes": 13424
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/OV-Cocon-QTZ.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/97815d8743ea69.pdf",
+    "sha256": "7f09ebfb17e8d5ef66719e031754e047feeb47aa9d6cdb0b834a8f653f9594e2",
+    "bytes": 837564
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/02/1064504_frei.jpg",
+    "kind": "image",
+    "file": "/assets/imported/333e17dd5042b7.jpg",
+    "sha256": "e2caef1582992285bb482b65f14a1d9c3f686f443860786791cae7a3920e50ad",
+    "bytes": 11021
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Hydromat-DTR-15-50.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/55a8d3e0083f6e.pdf",
+    "sha256": "90ae4a97f4039ce86f8f7046fea7d8f60a08d929b8b80a22cc46314c82621e90",
+    "bytes": 2455626
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/06/Hydrocontrol-VTR-DN10-50.pdf",
+    "kind": "pdf",
+    "file": "/assets/imported/470498a5c1ddff.pdf",
+    "sha256": "35f87919ec890e7ee1b5974838e85b4f991790348c85d151327bbfbfc5b8f549",
+    "bytes": 3043489
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/01/1402152_2_frei-scaled.jpg",
+    "kind": "image",
+    "file": "/assets/imported/25b1e285e35197.jpg",
+    "sha256": "19de69e92c42eaeca62a3c347e118cd3d6452faed34290d05d6bc08c3e62f7b9",
+    "bytes": 245384
+  },
+  {
+    "url": "https://www.bismart.tn/wp-content/uploads/2022/01/1402152_frei-scaled.jpg",
+    "kind": "image",
+    "file": "/assets/imported/3108eac375f83d.jpg",
+    "sha256": "ed651bbc4ccfd1feee2dd2b8a73e7e3512be8d73eab3a61e3b7df76aed5542e0",
+    "bytes": 206979
+  }
+]

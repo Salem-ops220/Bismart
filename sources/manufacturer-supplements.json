@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "av9-image",
+    "url": "https://www.oventrop.com.cn/Pools/pimimages/7b5d03fce4d766a40e95c04081e2d5ee/org/1183704_frei.jpg",
+    "file": "/assets/imported/av9-manufacturer.jpg",
+    "sha256": "0778a48f5fe8241cf450441a5777daf27f44fdafbf679965c78fa333d1b46eea",
+    "sourcePage": "https://www.oventrop.com.cn/zh-CN/产品和系统/文章细节/1183703"
+  },
+  {
+    "kind": "av9-manual",
+    "url": "https://www.oventrop.com.cn/zh-CN/file/i/44947ab8-e1c6-4bad-97ba-4519377ba90e?Download=1",
+    "error": "Download was not a PDF"
+  }
+]
