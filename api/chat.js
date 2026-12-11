@@ -184,11 +184,55 @@ async function callOpenAI(systemPrompt, messages, apiKey) {
   return data.choices?.[0]?.message?.content?.trim() || '';
 }
 
+const RATE_LIMIT_MAX = Number(process.env.CHAT_RATE_LIMIT_MAX || 20);
+const RATE_LIMIT_WINDOW_MS = Number(process.env.CHAT_RATE_LIMIT_WINDOW_MS || 10 * 60 * 1000);
+const rateBuckets = new Map();
+
+function checkRateLimit(req) {
+  const fwd = req.headers?.['x-forwarded-for'];
+  const ip = (Array.isArray(fwd) ? fwd[0] : String(fwd || '')).split(',')[0].trim() || req.socket?.remoteAddress || 'unknown';
+  const now = Date.now();
+  const recent = (rateBuckets.get(ip) || []).filter(ts => now - ts < RATE_LIMIT_WINDOW_MS);
+  if (recent.length >= RATE_LIMIT_MAX) {
+    rateBuckets.set(ip, recent);
+    return false;
+  }
+  recent.push(now);
+  rateBuckets.set(ip, recent);
+  if (rateBuckets.size > 500) {
+    for (const [k, v] of rateBuckets) {
+      const kept = v.filter(ts => now - ts < RATE_LIMIT_WINDOW_MS);
+      if (kept.length) rateBuckets.set(k, kept);
+      else rateBuckets.delete(k);
+    }
+  }
+  return true;
+}
+
 function fallbackReply(matches, userText) {
   if (matches.length) {
     const top = matches[0];
     const refs = top.topVariants.slice(0, 3).map(v => v.reference).join(', ');
     return `Voici les équipements Bismart les plus pertinents pour « ${userText.slice(0, 80)} » (${matches.length} résultat${matches.length > 1 ? 's' : ''}) — notamment **${top.name}**${top.brand ? ` (${top.brand})` : ''}${refs ? ` (ex. réf. ${refs})` : ''}. Vous pouvez ouvrir les fiches ci-dessous, les ajouter à votre devis en un clic, ou nous écrire sur WhatsApp au +216 92 444 736.`;
+  }
+  const q = String(userText || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  if (/\b(adresse|showroom|localisation|ou etes|ou se trouve|ariana|maps|visite|agence)\b/.test(q)) {
+    return 'Le showroom et agence technique **Bismart** est situé au **32 Avenue Habib Bourguiba, Nouvelle Ariana 2080, Tunisie**. Consultez l’itinéraire sur /contact/#localisation-bismart ou appelez le **+216 71 718 323**.';
+  }
+  if (/\b(telephone|tel|appeler|whatsapp|contact|mail|email|joindre)\b/.test(q)) {
+    return 'Vous pouvez joindre **Bismart** par téléphone au **+216 71 718 323**, sur WhatsApp au **+216 92 444 736**, par e-mail à **commercial@bismart.tn** (devis) ou **technique@bismart.tn** (conseil technique), ou via /contact/.';
+  }
+  if (/\b(devis|prix|tarif|cout|commander|acheter|disponibilite|stock)\b/.test(q)) {
+    return 'Les prix et disponibilités sont confirmés sur devis par notre équipe commerciale. Sélectionnez vos produits depuis /catalogue/ ou préparez votre liste avec quantités, export **PDF / CSV** et envoi WhatsApp sur /contact/.';
+  }
+  if (/\b(marque|partenaire|fabricant|fournisseur|viessmann)\b/.test(q)) {
+    return 'Bismart distribue en Tunisie des marques européennes de référence : **Oventrop** (Allemagne), **Pettinaroli** (Italie), **Cordivari** (Italie), **Cosmosolar** (Grèce) et **Viessmann** (Allemagne). Explorez toutes les gammes sur /catalogue/.';
+  }
+  if (/\b(plancher|surface chauffante|estimateur|m2|boucle)\b/.test(q)) {
+    return 'Pour dimensionner un projet de plancher chauffant, utilisez notre estimateur interactif (longueurs de tube, boucles et composants) sur /solutions/surface/#estimateur-plancher ou explorez /catalogue/?categorie=surface.';
+  }
+  if (/\b(pdf|fiche|documentation|notice|manuel|catalogue)\b/.test(q)) {
+    return 'Toutes nos fiches techniques et extraits catalogues fabricant vérifiés sont consultables et téléchargeables gratuitement sur /documentation/.';
   }
   return `Je n’ai pas trouvé de référence exacte pour « ${userText.slice(0, 80)} » dans notre catalogue en ligne. Essayez un nom de gamme (ex. Cocon QTZ, Hydrocontrol, Cofloor, Ballon ECS), un diamètre (DN 25) ou contactez notre équipe technique au +216 71 718 323 / WhatsApp +216 92 444 736.`;
 }
@@ -228,6 +272,17 @@ export default async function handler(req, res) {
   if (!lastUser) {
     res.statusCode = 400;
     res.end(JSON.stringify({ error: 'Message required' }));
+    return;
+  }
+
+  if (!checkRateLimit(req)) {
+    res.statusCode = 429;
+    res.end(JSON.stringify({
+      error: 'rate_limited',
+      reply: 'Vous avez atteint la limite temporaire de questions (20 messages / 10 min). Pour continuer immédiatement, contactez notre équipe sur WhatsApp au **+216 92 444 736** ou explorez /catalogue/.',
+      products: [],
+      provider: 'rate-limit'
+    }));
     return;
   }
 

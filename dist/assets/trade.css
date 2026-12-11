@@ -1,6 +1,6 @@
 :root{--ink:#26323c;--muted:#50606b;--light:#f2f4f5;--line:#d6dce0;--orange:#e26921}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
-.utility{background:#252e36}.site-header{height:78px;background:#fff;border-bottom:3px solid #ec772e}.site-footer,.approach{background:#252e36}.mobile-nav.is-open{top:75px}
+.utility{background:#252e36}.site-header{height:78px;background:#fff;border-bottom:3px solid #ec772e}.desktop-nav{gap:clamp(14px,1.7vw,24px)}.desktop-nav a,.nav-actions .btn{white-space:nowrap}.site-footer,.approach{background:#252e36}.mobile-nav.is-open{top:75px}
 .trade-hero{position:relative;isolation:isolate;overflow:hidden;color:white;background:#222c34}
 .trade-photo{position:absolute;right:0;top:0;height:100%;width:57%;object-fit:cover;object-position:58% 48%;z-index:-2}
 .trade-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#222c34 0%,#222c34 42%,rgba(34,44,52,.95) 46%,rgba(34,44,52,.15) 66%,rgba(11,17,22,.10) 100%)}

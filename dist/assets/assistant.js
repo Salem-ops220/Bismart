@@ -79,6 +79,7 @@
           </div>
         </div>
         <div class="bai-head-actions">
+          <a class="bai-icon-btn" href="/assistant/" title="Ouvrir en plein écran" aria-label="Ouvrir l’assistant en plein écran">⤢</a>
           <button type="button" class="bai-icon-btn" id="bai-clear" title="Nouvelle conversation" aria-label="Nouvelle conversation">↺</button>
           <button type="button" class="bai-icon-btn" id="bai-close" title="Fermer" aria-label="Fermer l’assistant">×</button>
         </div>
@@ -227,7 +228,7 @@
       });
       const data = await res.json();
       typing.remove();
-      if (!res.ok) throw new Error(data?.error || 'Erreur serveur');
+      if (!res.ok && !data?.reply) throw new Error(data?.error || 'Erreur serveur');
       const assistantMsg = {
         role: 'assistant',
         content: data.reply || 'Je reste à votre disposition pour toute question technique.',

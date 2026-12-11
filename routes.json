@@ -300,6 +300,10 @@
     "title": "Contact et demande de devis"
   },
   {
+    "url": "/assistant/",
+    "title": "Assistant technique IA"
+  },
+  {
     "url": "/confidentialite/",
     "title": "Confidentialité"
   }
