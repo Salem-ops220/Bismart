@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "functions": {
+    "api/chat.js": {
+      "maxDuration": 30,
+      "includeFiles": "dist/assets/catalogue-lite.json"
+    }
+  }
+}

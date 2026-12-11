@@ -39,6 +39,8 @@ function syncQuote(){let selected=[];try{selected=JSON.parse(localStorage.getIte
   }
   if(empty)empty.hidden=selected.length>0;
   if(clearBtn)clearBtn.hidden=selected.length===0;
+  const exportBar=$('#catalogue-drawer-export');
+  if(exportBar)exportBar.hidden=selected.length===0;
  }
  if(waBtn){
   const textMsg=selected.length
@@ -55,12 +57,14 @@ $('#catalogue-clear-quote')?.addEventListener('click',()=>window.dispatchEvent(n
 $$('.catalogue-add').forEach(b=>b.addEventListener('click',()=>window.dispatchEvent(new CustomEvent('bismart:quote-toggle',{detail:{id:b.dataset.add}}))));
 window.addEventListener('bismart:quote-changed',syncQuote);window.addEventListener('storage',syncQuote);syncQuote();
 const compact=matchMedia('(max-width:900px)'),panel=$('.filter-panel');function resizeFilters(){panel.open=!compact.matches;}compact.addEventListener('change',resizeFilters);resizeFilters();
+const assetVer=document.querySelector('meta[name="asset-version"]')?.content||'';
+const verUrl=u=>assetVer?`${u}?v=${encodeURIComponent(assetVer)}`:u;
 let docsLoaded=false,docsLoading=false;
 async function ensureDocs(){
  if(docsLoaded||docsLoading||!state.query.trim())return;
  docsLoading=true;
  try{
-  const r=await fetch('/assets/catalogue-docs.json',{cache:'force-cache'});
+  const r=await fetch(verUrl('/assets/catalogue-docs.json'),{cache:'force-cache'});
   if(!r.ok)throw Error();
   const docsMap=await r.json();
   for(const p of products)for(const d of p.documents||[])if(docsMap[d.file])d.pagesText=docsMap[d.file];
@@ -69,7 +73,7 @@ async function ensureDocs(){
  }catch{}finally{docsLoading=false;}
 }
 try{
- const response=await fetch('/assets/catalogue-lite.json',{cache:'no-cache'});if(!response.ok)throw Error('Index indisponible');const index=await response.json();products=index.products;$('#catalogue-loading').hidden=true;fillControls();render(false);ensureDocs();
+ const response=await fetch(verUrl('/assets/catalogue-lite.json'),{cache:'force-cache'});if(!response.ok)throw Error('Index indisponible');const index=await response.json();products=index.products;$('#catalogue-loading').hidden=true;fillControls();render(false);ensureDocs();
  search.addEventListener('input',()=>{collect();render();ensureDocs();});$('#catalogue-search-form').addEventListener('submit',e=>{e.preventDefault();collect();render();ensureDocs();});$$('.catalogue-filters input,.catalogue-filters select').forEach(el=>el.addEventListener('change',()=>{collect();render();}));
  $$('[data-brand-filter]').forEach(b=>b.addEventListener('click',()=>{collect();state.brand=b.dataset.brandFilter;fillControls();render();}));$$('[data-view]').forEach(b=>b.addEventListener('click',()=>{collect();state.view=b.dataset.view;fillControls();render();}));
  $('#catalogue-reset').addEventListener('click',reset);$('#catalogue-empty-reset').addEventListener('click',reset);$$('[data-example]').forEach(b=>b.addEventListener('click',()=>{state.query=b.dataset.example;fillControls();render();ensureDocs();}));window.addEventListener('popstate',()=>{state=readState(location.search);fillControls();render(false);ensureDocs();});

@@ -1,169 +1,4 @@
 const WHATSAPP_NUM = '21692444736';
-const liIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.22 8.22C14.43 8.22 13.48 9.21 13.01 9.95V8.5H9.64C9.68 9.45 9.64 19.5 9.64 19.5H13.01V13.36C13.01 13.03 13.04 12.7 13.14 12.46C13.4 11.8 14 11.12 15.02 11.12C16.34 11.12 17.07 12.13 17.07 13.61V19.5H20.44V13.02Z"/></svg>';
-const FOUNDER_LINKEDIN = 'https://www.linkedin.com/in/zied-sghaier-bb010a45/';
-
-export function founderPage({ icon, products, breadcrumb }) {
-  const totalVariants = products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
-  const pillars = [
-    {
-      num: '01',
-      tag: 'Ingénierie & Conseil',
-      title: 'La rigueur technique avant tout',
-      text: 'Aborder chaque installation comme un système hydraulique global : dimensionnement cohérent, régulation fiable et documentation fabricant vérifiée.'
-    },
-    {
-      num: '02',
-      tag: 'Sélection Européenne',
-      title: 'Des partenaires industriels de référence',
-      text: 'Fédérer en Tunisie des équipements reconnus d’Oventrop, Pettinaroli, Cordivari, Cosmosolar et Viessmann pour garantir performance et pérennité.'
-    },
-    {
-      num: '03',
-      tag: 'Proximité Tunisie',
-      title: 'Accompagner les professionnels sur le terrain',
-      text: 'Offrir aux installateurs, bureaux d’études et maîtres d’ouvrage un interlocuteur réactif depuis le showroom et agence technique de Nouvelle Ariana.'
-    }
-  ];
-
-  return `
-    <div class="st-about founder-page">
-      <section class="founder-hero">
-        <div class="st-hero-dots" aria-hidden="true"></div>
-        <svg class="st-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 560" aria-hidden="true">
-          <defs>
-            <linearGradient id="fndHot" x1="0%" x2="100%" y1="0%" y2="0%">
-              <stop offset="0%" stop-color="#e26921" stop-opacity="0"/>
-              <stop offset="35%" stop-color="#e26921" stop-opacity=".85"/>
-              <stop offset="75%" stop-color="#ffae71" stop-opacity=".95"/>
-              <stop offset="100%" stop-color="#e26921" stop-opacity=".1"/>
-            </linearGradient>
-            <linearGradient id="fndCold" x1="0%" x2="100%" y1="0%" y2="0%">
-              <stop offset="0%" stop-color="#0088cc" stop-opacity=".1"/>
-              <stop offset="35%" stop-color="#0088cc" stop-opacity=".8"/>
-              <stop offset="75%" stop-color="#38bdf8" stop-opacity=".85"/>
-              <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <path d="M-40,420 L460,420 L520,360 L1480,360" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="2"/>
-          <path class="hydraulic-flow-hot" d="M-40,420 L460,420 L520,360 L1480,360" fill="none" stroke="url(#fndHot)" stroke-width="2.2" stroke-linecap="round"/>
-          <path class="hydraulic-flow-cold" d="M-40,442 L472,442 L532,382 L1480,382" fill="none" stroke="url(#fndCold)" stroke-width="2.2" stroke-linecap="round"/>
-        </svg>
-
-        <div class="wrap founder-hero-grid">
-          <div class="founder-hero-copy">
-            ${breadcrumb([['À propos', '/a-propos/'], ['Le fondateur']])}
-            <div class="st-status-chip">
-              <span class="st-ping-dot"></span>
-              <span>Direction &amp; Vision · Bismart Tunisie</span>
-            </div>
-            <h1>Le fondateur</h1>
-            <p class="founder-subtitle"><strong>Zied Sghaier</strong> — Fondateur de Bismart, au service de la performance thermique et hydraulique en Tunisie.</p>
-            <div class="founder-hero-actions">
-              <a class="st-pill-btn ghost" href="#portrait"><span class="st-dash"></span><span>Lire plus</span></a>
-              <a class="st-pill-btn founder-li-btn" href="${FOUNDER_LINKEDIN}" target="_blank" rel="noopener">${liIcon}<span>Profil LinkedIn</span></a>
-            </div>
-          </div>
-
-          <figure class="founder-portrait-frame">
-            <div class="founder-medallion">
-              <svg class="founder-medallion-ring" viewBox="0 0 360 360" aria-hidden="true">
-                <circle class="hydraulic-flow-slow-cold" cx="180" cy="180" r="172" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity=".45"/>
-                <circle cx="180" cy="180" r="158" fill="none" stroke="url(#fndHot)" stroke-width="3"/>
-              </svg>
-              <img src="/assets/fondateur-zied-sghaier.webp" alt="Portrait de Zied Sghaier, fondateur de Bismart" width="360" height="360" fetchpriority="high">
-            </div>
-            <figcaption>
-              <strong>Zied Sghaier</strong>
-              <span>Fondateur · Bismart Tunisie</span>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="st-section st-bg-fade" id="portrait" data-reveal>
-        <div class="wrap st-grid-12">
-          <div class="st-col-6 st-collage">
-            <div class="st-collage-back">
-              <img src="/assets/showroom-bismart.webp" alt="Showroom Bismart au 32 Avenue Habib Bourguiba, Nouvelle Ariana" width="912" height="686" loading="lazy">
-            </div>
-            <div class="st-collage-front">
-              <div class="st-collage-front-img">
-                <img src="/assets/WhatsApp-Image-2022-12-22-at-13.09.03-435x326.jpeg" alt="Stand Bismart et présentation de solutions thermiques aux professionnels" width="435" height="326" loading="lazy">
-              </div>
-              <div class="st-collage-caption">
-                <span class="st-collage-caption-left"><strong>Nouvelle Ariana · Tunisie</strong></span>
-                <span class="st-dot-orange"></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="st-col-6 st-copy-stack">
-            <div>
-              <span class="st-eyebrow">Parcours &amp; Engagement</span>
-              <h2>Bâtir une référence technique du chauffage en Tunisie.</h2>
-              <span class="st-bar" aria-hidden="true"></span>
-            </div>
-            <p>À la tête de <strong>Bismart</strong>, <strong>Zied Sghaier</strong> porte une ambition claire : proposer en Tunisie un concepteur-distributeur spécialisé dans les systèmes thermiques innovants, régulables et durables pour les professionnels du chauffage et du bâtiment.</p>
-            <p>De la surface chauffante à la chaufferie collective, en passant par l’équilibrage hydraulique et le solaire thermique, l’approche de Bismart repose sur la qualité des équipements européens sélectionnés et sur un accompagnement concret des bureaux d’études, architectes et installateurs.</p>
-            <blockquote class="founder-quote">
-              « Un confort thermique durable ne dépend jamais d’un seul composant : il naît de la cohérence entre l’étude, la régulation et la fiabilité de chaque équipement. »
-              <cite>— Zied Sghaier, Fondateur de Bismart</cite>
-            </blockquote>
-            <div class="founder-inline-links">
-              <a class="st-pill-btn solid" href="/contact/"><span class="st-dash"></span><span>Échanger avec notre équipe</span></a>
-              <a class="text-link" href="${FOUNDER_LINKEDIN}" target="_blank" rel="noopener">Suivre Zied Sghaier sur LinkedIn ↗</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="st-section st-bg-cad" data-reveal>
-        <div class="wrap">
-          <div class="st-center-head">
-            <span class="st-eyebrow">Principes directeurs</span>
-            <h2>Une vision fondée sur la maîtrise technique.</h2>
-            <span class="st-bar" aria-hidden="true"></span>
-          </div>
-          <div class="founder-pillars" data-reveal-stagger>
-            ${pillars.map(p => `
-              <article class="founder-pillar-card">
-                <div class="founder-pillar-top">
-                  <span class="founder-pillar-num">${p.num}</span>
-                  <span class="founder-pillar-tag">${p.tag}</span>
-                </div>
-                <h3>${p.title}</h3>
-                <p>${p.text}</p>
-              </article>`).join('')}
-          </div>
-        </div>
-      </section>
-
-      <section class="st-section st-bg-white" data-reveal>
-        <div class="wrap">
-          <div class="st-cta-card">
-            <div class="st-cta-dots" aria-hidden="true"></div>
-            <svg class="st-cta-rings" viewBox="0 0 200 200" aria-hidden="true">
-              <circle class="hydraulic-flow-slow-hot" cx="100" cy="100" fill="none" r="70" stroke="#e26921" stroke-width="3"/>
-              <circle class="hydraulic-flow-slow-cold" cx="100" cy="100" fill="none" r="86" stroke="#0088cc" stroke-width="2.5"/>
-            </svg>
-            <div class="st-cta-inner">
-              <div class="st-cta-copy">
-                <span class="st-cta-loc">${icon('pin')}<span>Bismart · ${products.length} gammes · ${totalVariants} références · Nouvelle Ariana</span></span>
-                <h2>Discutons de votre projet thermique.</h2>
-                <p>Rencontrez notre équipe au showroom de Nouvelle Ariana, explorez notre catalogue technique ou connectez-vous directement avec Zied Sghaier sur LinkedIn.</p>
-              </div>
-              <div class="st-cta-btns">
-                <a class="st-pill-btn solid" href="/contact/"><span class="st-dash"></span><span>Demander un devis</span></a>
-                <a class="st-pill-btn founder-li-btn" href="${FOUNDER_LINKEDIN}" target="_blank" rel="noopener">${liIcon}<span>LinkedIn · Zied Sghaier</span></a>
-                <a class="st-pill-btn whatsapp" href="${waHref('Bonjour Bismart, je souhaite échanger avec votre équipe au sujet d’un projet.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp direct</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>`;
-}
-
 const waHref = (text) => `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(text)}`;
 const waIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3a8.5 8.5 0 1 1 15.7-4.4Z"/><path d="M9.4 8.8c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.6.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.3 2.5 1 3 .8 3.5.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.4l-1.8-.9c-.3-.1-.5-.1-.7.2l-.7.9c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-.8-1.8Z"/></svg>';
 
@@ -732,6 +567,7 @@ export function contactPage({ icon, breadcrumb, faq }) {
             <div><small>Téléphone</small><strong>+216 71 718 323 · 92 444 736</strong></div>
             <div><small>Devis &amp; Technique</small><strong>commercial@bismart.tn</strong></div>
             <div><small>Adresse</small><strong>32 Av. Habib Bourguiba, Ariana 2080</strong></div>
+            <div><small>Disponibilité</small><strong>Réponse rapide · Devis &amp; conseil technique</strong></div>
           </div>
           <a class="hm-frosted-link" href="${BISMART_MAPS_LINK}" target="_blank" rel="noopener">Ouvrir l’itinéraire Google Maps ↗</a>
         </aside>
@@ -774,13 +610,18 @@ export function contactPage({ icon, breadcrumb, faq }) {
             <span class="st-eyebrow">Devis &amp; conseil technique</span>
             <h2>Préparer ma demande de devis</h2>
             <span class="st-bar" aria-hidden="true"></span>
-            <p class="form-intro">Composez votre liste d’équipements avec quantités, précisez votre projet, puis envoyez le récapitulatif en un clic sur WhatsApp ou par e-mail.</p>
+            <p class="form-intro">Composez votre liste d’équipements avec quantités, indiquez votre téléphone ou e-mail, puis envoyez le récapitulatif en un clic sur WhatsApp ou par e-mail.</p>
+            <div class="ct-trust-row"><span>✓ Réponse rapide de notre équipe</span><span>✓ Téléphone ou e-mail au choix</span><span>✓ Devis sans engagement</span></div>
           </div>
 
           <div class="selection-box ct-selection-box">
             <div class="selection-box-head">
               <h3><span class="ct-step-badge">1</span> Les produits de ma demande</h3>
-              <a class="btn btn-whatsapp small" id="send-whatsapp-selection" href="${waHref('Bonjour Bismart, je souhaite un devis.')}" target="_blank" rel="noopener" hidden>${waIcon}<span>Envoyer la sélection sur WhatsApp</span></a>
+              <div class="ct-sel-actions" id="selection-export-actions" hidden>
+                <button type="button" class="btn secondary small" id="print-quote-btn" data-quote-print>${icon('file')}<span>Imprimer / PDF</span></button>
+                <button type="button" class="btn secondary small" id="export-csv-btn" data-quote-csv>Export CSV</button>
+                <a class="btn btn-whatsapp small" id="send-whatsapp-selection" href="${waHref('Bonjour Bismart, je souhaite un devis.')}" target="_blank" rel="noopener" hidden>${waIcon}<span>WhatsApp</span></a>
+              </div>
             </div>
 
             <div class="ct-quick-add">
@@ -807,8 +648,9 @@ export function contactPage({ icon, breadcrumb, faq }) {
             </div>
           </div>
 
-          <div class="ct-chip-group">
+          <div class="ct-chip-group" id="need-group">
             <span class="ct-chip-label">Solution recherchée *</span>
+            <select id="need" name="need" class="sr-only" tabindex="-1" aria-hidden="true"><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Régulation & équilibrage</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select>
             <div class="ct-pills" role="group" aria-label="Choisir une solution">
               <button type="button" data-need-chip="surface" aria-pressed="false">Surface chauffante</button>
               <button type="button" data-need-chip="chaufferie" aria-pressed="false">Local chaufferie</button>
@@ -816,6 +658,7 @@ export function contactPage({ icon, breadcrumb, faq }) {
               <button type="button" data-need-chip="solaire" aria-pressed="false">Solaire thermique</button>
               <button type="button" data-need-chip="autre" aria-pressed="false">Projet global / autre</button>
             </div>
+            <p class="ct-field-error" id="need-error" role="alert" hidden>Veuillez sélectionner une solution recherchée.</p>
           </div>
 
           <div class="ct-step-heading"><span class="ct-step-badge">3</span> Vos coordonnées et détails du projet</div>
@@ -823,11 +666,11 @@ export function contactPage({ icon, breadcrumb, faq }) {
           <div class="form-grid">
             <div class="field"><label for="name">Nom et prénom *</label><input id="name" name="name" autocomplete="name" required maxlength="120" placeholder="Ex. Ahmed Ben Ali"></div>
             <div class="field"><label for="company">Entreprise / Cabinet <span>(facultatif)</span></label><input id="company" name="company" autocomplete="organization" maxlength="160" placeholder="Nom de votre société ou bureau d’études"></div>
-            <div class="field"><label for="email">Adresse e-mail *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="180" placeholder="nom@entreprise.tn"></div>
-            <div class="field"><label for="phone">Téléphone / WhatsApp <span>(facultatif)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+216 …"></div>
-            <div class="field"><label for="need">Votre besoin *</label><div class="select-wrap"><select id="need" name="need" required><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Régulation & équilibrage</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select></div></div>
-            <div class="field"><label for="location">Ville / Gouvernorat <span>(facultatif)</span></label><input id="location" name="location" autocomplete="address-level2" maxlength="120" placeholder="Ex. Tunis, Ariana, Sousse, Sfax…"></div>
-            <div class="field full"><label for="message">Décrivez votre projet *</label><textarea id="message" name="message" required minlength="10" maxlength="5000" placeholder="Type de bâtiment, surface approximative, équipements existants, références ou délais souhaités…"></textarea></div>
+            <div class="field"><label for="phone">Téléphone / WhatsApp <span>(ou e-mail)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+216 …"></div>
+            <div class="field"><label for="email">Adresse e-mail <span>(ou téléphone)</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="180" placeholder="nom@entreprise.tn"></div>
+            <p class="ct-field-error field full" id="contact-way-error" role="alert" hidden>Indiquez au moins un numéro de téléphone/WhatsApp ou une adresse e-mail pour que nous puissions vous répondre.</p>
+            <div class="field full"><label for="location">Ville / Gouvernorat <span>(facultatif)</span></label><input id="location" name="location" autocomplete="address-level2" maxlength="120" placeholder="Ex. Tunis, Ariana, Sousse, Sfax…"></div>
+            <div class="field full"><label for="message" id="message-label">Décrivez votre projet <span id="message-hint">*</span></label><textarea id="message" name="message" maxlength="5000" placeholder="Type de bâtiment, surface approximative, équipements existants, références ou délais souhaités…"></textarea><p class="ct-field-error" id="message-error" role="alert" hidden>Décrivez brièvement votre projet (ou sélectionnez au moins un produit à l’étape 1).</p></div>
           </div>
 
           <div class="form-footer">
@@ -847,6 +690,8 @@ export function contactPage({ icon, breadcrumb, faq }) {
             <div class="actions">
               <a class="st-pill-btn whatsapp" id="open-whatsapp" href="${waHref('Bonjour Bismart')}" target="_blank" rel="noopener">${waIcon}<span>Envoyer sur WhatsApp</span></a>
               <a class="st-pill-btn solid" id="open-email" href="mailto:commercial@bismart.tn"><span class="st-dash"></span><span>Ouvrir ma messagerie</span></a>
+              <button class="btn secondary small" type="button" data-quote-print>Imprimer / PDF</button>
+              <button class="btn secondary small" type="button" data-quote-csv>Export CSV</button>
               <button class="btn secondary small" id="copy-email" type="button">Copier</button>
               <button class="btn secondary small" id="download-email" type="button">Télécharger (.txt)</button>
             </div>
@@ -1357,11 +1202,11 @@ export function aboutPage({ cats, icon, products }) {
     </a>`;
 
   const values = [
-    { ic: 'thermo', img: 'underfloor.jpg', title: 'Votre confort', text: 'Température homogène, acoustique silencieuse et régulation millimétrée au quotidien pour les occupants.' },
-    { ic: 'shield', img: 'hero-heating.jpg', title: 'Fiabilité', text: 'Composants européens certifiés aux normes les plus rigoureuses (DIN, EN, CE) pour une longévité éprouvée.' },
+    { ic: 'thermo', img: 'underfloor.webp', title: 'Votre confort', text: 'Température homogène, acoustique silencieuse et régulation millimétrée au quotidien pour les occupants.' },
+    { ic: 'shield', img: 'hero-heating.webp', title: 'Fiabilité', text: 'Composants européens certifiés aux normes les plus rigoureuses (DIN, EN, CE) pour une longévité éprouvée.' },
     { ic: 'leaf', img: 'solaire.jpg', title: 'Impact vert', text: 'Maîtrise rigoureuse des consommations énergétiques et valorisation maximale des apports solaires.' },
     { ic: 'trend', img: 'Regulation-et-Equilibrage1.jpg', title: 'Efficacité', text: 'Rendements hydrauliques optimaux, équilibrage précis et pertes de charge maîtrisées sur chaque circuit.' },
-    { ic: 'support', img: 'boiler-room.jpg', title: 'Orientation client', text: 'Accompagnement de l’étude thermique initiale jusqu’à la mise en service et au suivi sur chantier.' }
+    { ic: 'support', img: 'boiler-room.webp', title: 'Orientation client', text: 'Accompagnement de l’étude thermique initiale jusqu’à la mise en service et au suivi sur chantier.' }
   ];
 
   const steps = [
@@ -1430,7 +1275,6 @@ export function aboutPage({ cats, icon, products }) {
             <p class="st-hero-lead">Des solutions complètes et optimisées pour le chauffage, le rafraîchissement de surface, la régulation hydraulique et le solaire thermique.</p>
             <div class="st-hero-actions">
               <a class="st-pill-btn ghost" href="#qui-sommes-nous"><span class="st-dash"></span><span>En savoir plus</span></a>
-              <a class="st-method-link" href="/le-fondateur/"><span>Découvrir le fondateur</span>${stSvg('arrow')}</a>
             </div>
           </div>
 

@@ -2,8 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {searchCatalogue,readState,stateParams} from '../dist/assets/catalogue-search.js';
-const index=JSON.parse(fs.readFileSync('dist/assets/catalogue-index.json','utf8'));
+const index=JSON.parse(fs.readFileSync('dist/assets/catalogue-lite.json','utf8'));
+const docsMap=JSON.parse(fs.readFileSync('dist/assets/catalogue-docs.json','utf8'));
 const products=index.products;
+for(const p of products)for(const d of p.documents||[])if(docsMap[d.file])d.pagesText=docsMap[d.file];
 test('exact reference resolves the correct family and suppresses the conflicting Cocon source row',()=>{
  const result=searchCatalogue(products,{query:'1060-208'});assert.equal(result[0].product.id,'robinet-dequilibrage-hydrocontrol-vtr');assert.equal(result[0].variants[0].reference,'1060208');assert.equal(result[0].exact,true);assert.ok(!result.some(r=>r.product.id==='cocon-qtz'));
 });

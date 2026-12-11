@@ -11,7 +11,7 @@ npm run dev
 
 No runtime npm dependencies. Building requires Node.js 22+. The preview uses Python 3.
 
-The catalogue includes 50 product families, 292 variant records (including one ambiguous source record withheld from quote selection), and 290 distinct references. Eleven Cordivari manufacturer table variants were imported and visually checked. One exact duplicate website row was merged. Regtronic RM remains an explicitly unconfirmed consultation item.
+The catalogue includes 62 product families, 393 variant records (including one ambiguous source record withheld from quote selection), and 391 distinct references across 76 generated pages. Eleven Cordivari manufacturer table variants and Pettinaroli catalogue variants were imported and checked. One exact duplicate website row was merged. Regtronic RM remains an explicitly unconfirmed consultation item.
 
 The import report is available at `/rapport-import/`, `import-report.json`, and `dist/assets/import-report.json`. It inventories 63 public WordPress pages, 51 product/category candidate pages, 30 distinct PDF files, 170 physical PDF pages and seven OCR text pages. Source-linked documents are distinguished from documents matched to the product family. A reference's presence in a PDF does not certify every associated specification.
 
