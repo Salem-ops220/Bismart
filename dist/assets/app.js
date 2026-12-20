@@ -1,5 +1,18 @@
 (()=>{'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const brandLogo=$('.site-header .brand-logo');
+if(brandLogo){
+ const finishLogo=e=>{
+  if(e.animationName==='brand-settle')document.documentElement.classList.remove('brand-enter');
+  if(e.animationName==='brand-shift')brandLogo.classList.remove('is-waving');
+ };
+ brandLogo.addEventListener('animationend',finishLogo);
+ brandLogo.addEventListener('animationcancel',finishLogo);
+ brandLogo.parentElement.addEventListener('pointerenter',e=>{
+  if(e.pointerType==='touch'||!matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches)return;
+  if(!brandLogo.getAnimations({subtree:true}).length)brandLogo.classList.add('is-waving');
+ });
+}
 const assetVer=$('meta[name="asset-version"]')?.content||'';
 const verUrl=u=>assetVer?`${u}?v=${encodeURIComponent(assetVer)}`:u;
 const key='bismart-quote-v1',qtyKey='bismart-quote-qty-v1';let selected=[];let quantities={};let catalogue=[];let toastTimer;
@@ -22,10 +35,21 @@ function updateCounts(){
   if(label)label.textContent=added?'Ajouté':'Devis';
  }
  $$('.quote-count').forEach(el=>{el.textContent=selected.length;el.classList.toggle('has-items',selected.length>0);el.setAttribute('aria-label',`${selected.length} produit${selected.length>1?'s':''} sélectionné${selected.length>1?'s':''}`);});}
-function save(){try{localStorage.setItem(key,JSON.stringify(selected));}catch{notify('Le stockage est indisponible. Votre sélection reste disponible sur cette page.');}updateCounts();renderSelection();window.dispatchEvent(new CustomEvent('bismart:quote-changed'));}
+function save(){invalidateEmail();try{localStorage.setItem(key,JSON.stringify(selected));}catch{notify('Le stockage est indisponible. Votre sélection reste disponible sur cette page.');}updateCounts();renderSelection();window.dispatchEvent(new CustomEvent('bismart:quote-changed'));}
 function add(id){if(!selected.includes(id)){selected.push(id);save();notify('Produit ajouté à votre demande de devis.');}else notify('Ce produit est déjà dans votre demande.');}
-$$('[data-add]').filter(b=>!b.classList.contains('catalogue-add')).forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('pc-quote-btn')&&selected.includes(b.dataset.add)){selected=selected.filter(id=>id!==b.dataset.add);save();notify('Produit retiré de votre demande.');}else add(b.dataset.add);}));
-window.addEventListener('bismart:quote-toggle',e=>{const id=e.detail?.id;if(typeof id!=='string')return;if(selected.includes(id)){selected=selected.filter(value=>value!==id);save();notify('Produit retiré de votre demande.');}else add(id);});
+$$('[data-add]').filter(b=>!b.classList.contains('catalogue-add')).forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('family-quote')&&selected.includes(b.dataset.add))$('.open-basket').click();else if(b.classList.contains('pc-quote-btn')&&selected.includes(b.dataset.add)){selected=selected.filter(id=>id!==b.dataset.add);delete quantities[b.dataset.add];saveQty();save();notify('Produit retiré de votre demande.');}else add(b.dataset.add);}));
+window.addEventListener('bismart:quote-add',e=>{
+ const id=e.detail?.id;
+ if(typeof id!=='string')return;
+ const qty=e.detail.qty;
+ if(!selected.includes(id)&&selected.length>=100){notify('Votre sélection contient déjà 100 articles.');return;}
+ if(Number.isInteger(qty)&&qty>0&&qty<=999){
+  quantities[id]=qty;saveQty();
+  if(selected.includes(id)){save();notify('Quantité mise à jour.');return;}
+ }
+ if(!selected.includes(id))add(id);
+});
+window.addEventListener('bismart:quote-toggle',e=>{const id=e.detail?.id;if(typeof id!=='string')return;if(selected.includes(id)){selected=selected.filter(value=>value!==id);delete quantities[id];saveQty();save();notify('Produit retiré de votre demande.');}else add(id);});
 window.addEventListener('bismart:quote-clear',()=>{if(!selected.length)return;selected=[];save();invalidateEmail();notify('Sélection de devis vidée.');});
 updateCounts();
 const menu=$('.menu-button');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',open);menu.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');$('#mobile-nav').classList.toggle('is-open',open);});
@@ -46,7 +70,7 @@ function filter(){if(!search)return;const words=normalize(search.value.trim()).s
 if(search){const params=new URLSearchParams(location.search);if(chips.some(c=>c.dataset.filter===params.get('categorie')))currentFilter=params.get('categorie');search.value=params.get('recherche')||'';search.addEventListener('input',filter);chips.forEach(c=>c.addEventListener('click',()=>{currentFilter=c.dataset.filter;filter();}));$('#reset-filters')?.addEventListener('click',()=>{currentFilter='all';search.value='';filter();search.focus();});window.addEventListener('popstate',()=>{const p=new URLSearchParams(location.search);currentFilter=chips.some(c=>c.dataset.filter===p.get('categorie'))?p.get('categorie'):'all';search.value=p.get('recherche')||'';filter();});filter();}
 const lightbox=$('.lightbox');$$('.gallery-trigger').forEach(b=>b.addEventListener('click',()=>{$('#lightbox-image').src=b.dataset.image;$('#lightbox-image').alt=b.dataset.title;$('#lightbox-title').textContent=b.dataset.title;lightbox.showModal();}));$('.close-lightbox')?.addEventListener('click',()=>lightbox.close());lightbox?.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close();});
 function invalidateEmail(){const preview=$('#email-preview');if(preview)preview.hidden=true;}
-function renderSelection(){const list=$('#selected-products');if(!list||!catalogue.length)return;list.replaceChildren();const items=selected.map(id=>catalogue.find(p=>p.id===id)).filter(Boolean);$('.empty-selection').hidden=items.length>0;const expBox=$('#selection-export-actions');if(expBox)expBox.hidden=items.length===0;const msgHint=$('#message-hint'),msgErr=$('#message-error');if(msgHint)msgHint.textContent=items.length?'(facultatif avec vos produits sélectionnés)':'*';if(msgErr&&items.length)msgErr.hidden=true;const waSel=$('#send-whatsapp-selection');if(waSel){waSel.hidden=items.length===0;if(items.length){const msg=`Bonjour Bismart,\n\nJe souhaite un devis pour les références suivantes :\n${items.map(p=>`• ${p.name} (× ${qtyOf(p.id)})`).join('\n')}\n\nMerci de me recontacter.`;waSel.href='https://wa.me/21692444736?text='+encodeURIComponent(msg);}}for(const p of items){const li=document.createElement('li'),name=document.createElement('span'),controls=document.createElement('div'),dec=document.createElement('button'),qval=document.createElement('span'),inc=document.createElement('button'),b=document.createElement('button');name.className='ct-sel-name';name.textContent=p.name;controls.className='ct-sel-controls';dec.type='button';dec.className='ct-qty-btn';dec.textContent='−';dec.setAttribute('aria-label',`Diminuer la quantité pour ${p.name}`);qval.className='ct-qty-val';qval.textContent=String(qtyOf(p.id));inc.type='button';inc.className='ct-qty-btn';inc.textContent='+';inc.setAttribute('aria-label',`Augmenter la quantité pour ${p.name}`);dec.addEventListener('click',()=>{quantities[p.id]=Math.max(1,qtyOf(p.id)-1);saveQty();renderSelection();invalidateEmail();});inc.addEventListener('click',()=>{quantities[p.id]=Math.min(999,qtyOf(p.id)+1);saveQty();renderSelection();invalidateEmail();});b.type='button';b.className='remove-product';b.textContent='Retirer';b.setAttribute('aria-label',`Retirer ${p.name}`);b.addEventListener('click',()=>{selected=selected.filter(id=>id!==p.id);delete quantities[p.id];saveQty();save();invalidateEmail();});controls.append(dec,qval,inc,b);li.append(name,controls);list.append(li);}}
+function renderSelection(){const list=$('#selected-products');if(!list||!catalogue.length)return;list.replaceChildren();const items=selected.map(id=>catalogue.find(p=>p.id===id)).filter(Boolean);$('.empty-selection').hidden=items.length>0;const msgHint=$('#message-hint'),msgErr=$('#message-error');if(msgHint)msgHint.textContent=items.length?'(facultatif)':'(si aucun produit sélectionné)';if(msgErr&&items.length)msgErr.hidden=true;for(const p of items){const li=document.createElement('li'),name=document.createElement('span'),controls=document.createElement('div'),dec=document.createElement('button'),qval=document.createElement('span'),inc=document.createElement('button'),b=document.createElement('button');name.className='ct-sel-name';name.textContent=p.name;controls.className='ct-sel-controls';dec.type='button';dec.className='ct-qty-btn';dec.textContent='−';dec.setAttribute('aria-label',`Diminuer la quantité pour ${p.name}`);qval.className='ct-qty-val';qval.textContent=String(qtyOf(p.id));inc.type='button';inc.className='ct-qty-btn';inc.textContent='+';inc.setAttribute('aria-label',`Augmenter la quantité pour ${p.name}`);dec.addEventListener('click',()=>{quantities[p.id]=Math.max(1,qtyOf(p.id)-1);saveQty();renderSelection();invalidateEmail();});inc.addEventListener('click',()=>{quantities[p.id]=Math.min(999,qtyOf(p.id)+1);saveQty();renderSelection();invalidateEmail();});b.type='button';b.className='remove-product';b.textContent='Retirer';b.setAttribute('aria-label',`Retirer ${p.name}`);b.addEventListener('click',()=>{selected=selected.filter(id=>id!==p.id);delete quantities[p.id];saveQty();save();invalidateEmail();});controls.append(dec,qval,inc,b);li.append(name,controls);list.append(li);}}
 const form=$('#quote-form');let emailBody='';
 if(form){
  const needSelect=$('#need'),needChips=$$('[data-need-chip]'),needError=$('#need-error'),profileInput=$('#profile'),profileChips=$$('[data-profile-chip]');
@@ -76,7 +100,7 @@ if(form){
    const btn=document.createElement('button');btn.type='button';btn.role='option';btn.className='ct-quick-item';
    const added=selected.includes(item.id);
    btn.innerHTML=`<span>${item.name.replace(/</g,'&lt;')}</span><b>${added?'✓ Ajouté':'+ Ajouter'}</b>`;
-   btn.addEventListener('click',()=>{add(item.id);quickInput.value='';quickResults.hidden=true;quickResults.replaceChildren();quickIdx=-1;});
+   btn.addEventListener('click',()=>{add(item.id);quickInput.value='';invalidateEmail();quickResults.hidden=true;quickResults.replaceChildren();quickIdx=-1;});
    quickResults.append(btn);
   }
   quickResults.hidden=false;
@@ -91,9 +115,67 @@ if(form){
   else if(e.key==='Escape'){quickResults.hidden=true;quickIdx=-1;}
  });
  document.addEventListener('click',e=>{if(quickResults&&!e.target.closest('.ct-quick-add')){quickResults.hidden=true;quickIdx=-1;}});
- fetch(verUrl('/assets/catalogue.json'),{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(items=>{catalogue=items;selected=selected.filter(id=>catalogue.some(p=>p.id===id));const params=new URLSearchParams(location.search);const id=params.get('produit');if(id&&catalogue.some(p=>p.id===id)&&!selected.includes(id))selected.push(id);const need=params.get('besoin');if(['surface','chaufferie','regulation','solaire','autre'].includes(need))$('#need').value=need;else if(id)$('#need').value=catalogue.find(p=>p.id===id)?.category||'';syncNeedChips();save();}).catch(()=>{notify('Le catalogue n’a pas pu être chargé. Vous pouvez décrire vos références dans le message.');});
- form.addEventListener('input',()=>{invalidateEmail();const cwErr=$('#contact-way-error'),mErr=$('#message-error');if(cwErr&&($('#phone')?.value.trim()||$('#email')?.value.trim()))cwErr.hidden=true;if(mErr&&($('#message')?.value.trim().length>=5||selected.length>0))mErr.hidden=true;});form.addEventListener('change',invalidateEmail);
- form.addEventListener('submit',e=>{e.preventDefault();if(needSelect&&!needSelect.value){if(needError)needError.hidden=false;needChips[0]?.scrollIntoView({behavior:'smooth',block:'center'});needChips[0]?.focus();return;}const phoneVal=($('#phone')?.value||'').trim(),emailVal=($('#email')?.value||'').trim(),cwErr=$('#contact-way-error');if(!phoneVal&&!emailVal){if(cwErr)cwErr.hidden=false;$('#phone')?.focus();return;}if(cwErr)cwErr.hidden=true;const msgVal=($('#message')?.value||'').trim(),mErr=$('#message-error');if(!selected.length&&msgVal.length<5){if(mErr)mErr.hidden=false;$('#message')?.focus();return;}if(mErr)mErr.hidden=true;if(!form.reportValidity())return;const values=new FormData(form);const label=$('#need').selectedOptions[0].textContent;const profile=values.get('profile')?.trim()||'';const products=selected.map(id=>catalogue.find(p=>p.id===id)).filter(Boolean);const msgOut=msgVal||'Demande de chiffrage et disponibilité pour les équipements sélectionnés ci-dessus.';emailBody=`Bonjour Bismart,\n\nJe souhaite obtenir un conseil et un devis pour mon projet.\n\nNom : ${values.get('name').trim()}\n${profile?`Profil : ${profile}\n`:''}Entreprise : ${values.get('company').trim()||'Non renseignée'}\nTéléphone / WhatsApp : ${phoneVal||'Non renseigné'}\nE-mail : ${emailVal||'Non renseigné'}\nVille du projet : ${values.get('location').trim()||'Non renseignée'}\nBesoin : ${label}\n\nProduits sélectionnés :\n${products.length?products.map(p=>`• ${p.name} (× ${qtyOf(p.id)})\n  ${location.origin}${p.url||'/produits/'+p.id+'/'}`).join('\n'):'Aucun produit présélectionné.'}\n\nDescription du projet :\n${msgOut}\n\nMerci de me recontacter pour préciser les références, les quantités, les prix et les disponibilités.\n\nCordialement,\n${values.get('name').trim()}`;$('#email-body').textContent=emailBody;$('#open-email').href='mailto:commercial@bismart.tn?subject='+encodeURIComponent('Demande de devis — '+label)+'&body='+encodeURIComponent(emailBody);const openWa=$('#open-whatsapp');if(openWa)openWa.href='https://wa.me/21692444736?text='+encodeURIComponent(emailBody);const preview=$('#email-preview');preview.hidden=false;preview.focus();});
+ const actions=form.querySelectorAll('button[type="submit"]');
+ actions.forEach(button=>button.disabled=true);
+ fetch(verUrl('/assets/catalogue.json'),{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(items=>{catalogue=items;selected=selected.filter(id=>catalogue.some(p=>p.id===id));const params=new URLSearchParams(location.search);const id=params.get('produit');if(id&&catalogue.some(p=>p.id===id)&&!selected.includes(id))selected.push(id);const need=params.get('besoin');if(['surface','chaufferie','regulation','solaire','autre'].includes(need))$('#need').value=need;else if(id)$('#need').value=catalogue.find(p=>p.id===id)?.category||'';syncNeedChips();save();}).catch(()=>{const warning=$('.empty-selection');
+ warning.hidden=false;
+ warning.textContent='Catalogue indisponible. Vos produits ne seront pas inclus. Indiquez les références et quantités dans votre message.';
+ quickInput.disabled=true;
+ }).finally(()=>actions.forEach(button=>button.disabled=false));
+ form.addEventListener('input',()=>{
+  invalidateEmail();
+  if($('#message').value.trim())$('#message-error').hidden=true;
+ });
+ form.addEventListener('change',invalidateEmail);
+ form.addEventListener('invalid',()=>{form.querySelector('details').open=true;},true);
+ quickInput.addEventListener('keydown',e=>{if(e.key==='Enter')e.preventDefault();});
+ form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const products=selected.map(id=>catalogue.find(p=>p.id===id)).filter(Boolean);
+  if(quickInput.value.trim()&&!quickInput.disabled){
+   quickInput.focus();
+   renderQuickResults();
+   notify('Choisissez un produit ou effacez la recherche avant de continuer.');
+   return;
+  }
+  const message=$('#message').value.trim();
+  if(!products.length&&!message){
+   $('#message-error').hidden=false;
+   $('#message').focus();
+   return;
+  }
+  const values=new FormData(form);
+  const label=needSelect.value?needSelect.selectedOptions[0].textContent:'';
+  const info=[['name','Nom'],['company','Entreprise'],['phone','Téléphone'],['email','E-mail'],['location','Ville'],['profile','Profil']]
+   .filter(([key])=>values.get(key)?.trim()).map(([key,title])=>title+' : '+values.get(key).trim());
+  const lines=products.map(p=>'• '+p.name+' × '+qtyOf(p.id));
+  emailBody=['Bonjour Bismart,','Je souhaite obtenir un devis'+(label?' pour '+label:'')+'.',
+   lines.join('\n'),message,info.join('\n'),'Merci de me confirmer les prix et les disponibilités.'].filter(Boolean).join('\n\n');
+  $('#email-body').textContent=emailBody;
+  const body=encodeURIComponent(emailBody);
+  const email=$('#open-email'),wa=$('#open-whatsapp');
+  const recipient='commercial@bismart.tn';
+  const subject=encodeURIComponent('Demande de devis'+(label?' — '+label:''));
+  const gmail=$('#quote-gmail'),outlook=$('#quote-outlook');
+  const drafts=[
+   [email,'mailto:'+recipient+'?subject='+subject+'&body='],
+   [gmail,'https://mail.google.com/mail/?view=cm&fs=1&to='+recipient+'&su='+subject+'&body='],
+   [outlook,'https://outlook.live.com/mail/0/deeplink/compose?to='+recipient+'&subject='+subject+'&body='],
+   [wa,'https://wa.me/21692444736?text=']
+  ];
+  const long=drafts.some(([,prefix])=>prefix.length+body.length>1900);
+  for(const [link,prefix] of drafts)link.href=prefix+(long?'':body);
+  const help=$('#quote-help');
+  help.textContent=long?'Message long. Copiez le texte puis collez-le dans votre messagerie avant l’envoi.':'Choisissez votre messagerie pour ouvrir un brouillon. Si rien ne s’ouvre, copiez le message.';
+  email.onclick=()=>{if(!long)help.textContent='Si aucune application ne s’ouvre, choisissez Gmail ou Outlook.com, ou copiez le message.';};
+  const preview=$('#email-preview');
+  preview.hidden=false;
+  const channel=e.submitter?.value;
+  if(!long&&channel==='whatsapp')wa.click();
+  $('#email-preview-heading').textContent=channel==='email'?'Envoyer par e-mail':'Aperçu de votre demande';
+  preview.focus({preventScroll:true});
+  preview.scrollIntoView({block:'start'});
+ });
  $('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(emailBody);notify('Demande copiée. Collez-la dans un e-mail à commercial@bismart.tn.');}catch{const selection=window.getSelection(),range=document.createRange();range.selectNodeContents($('#email-body'));selection.removeAllRanges();selection.addRange(range);notify('Texte sélectionné. Utilisez la commande Copier de votre appareil.');}});
  $('#download-email').addEventListener('click',()=>{const blob=new Blob(['Destinataire : commercial@bismart.tn\n\n'+emailBody],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='demande-devis-bismart.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});}
 const catNames={surface:'Surface chauffante',chaufferie:'Local chaufferie',regulation:'Régulation & équilibrage',solaire:'Solaire thermique'};
@@ -156,6 +238,64 @@ async function printQuoteSheet(){
 }
 $$('[data-quote-csv]').forEach(b=>b.addEventListener('click',exportQuoteCsv));
 $$('[data-quote-print]').forEach(b=>b.addEventListener('click',printQuoteSheet));
+const basket=$('.product-basket');
+if(basket){
+ const open=$('.open-basket'),items=$('.basket-items');
+ function syncBasket(){
+  $('[data-basket-count]').textContent=selected.length;
+  const family=$('.family-quote');
+  family.textContent=selected.includes(family.dataset.add)?'Voir mon devis':'Ajouter la gamme';
+  if(basket.open)renderBasket();
+ }
+ function total(){
+  const n=selected.reduce((sum,id)=>sum+qtyOf(id),0);
+  $('[data-basket-total]').textContent=n?n+' unité'+(n>1?'s':'')+' · Prix sur demande':'Votre devis est vide.';
+  basket.querySelector('[data-quote-csv]').disabled=!n;
+ }
+ function renderBasket(){
+  items.replaceChildren();
+  for(const row of resolveQuoteItems()){
+   const line=document.createElement('article');
+   line.innerHTML='<small></small><a></a><div><button type="button">−</button><input type="number" min="1" max="999" inputmode="numeric"><button type="button">+</button><button type="button">Retirer</button></div>';
+   const link=line.querySelector('a'),qty=line.querySelector('input');
+   const [minus,plus,remove]=line.querySelectorAll('button');
+   link.textContent=row.name;
+   link.href=row.url;
+   line.querySelector('small').textContent=row.brand+' / '+row.category;
+   qty.value=row.qty;
+   [minus,qty,plus,remove].forEach((el,i)=>el.setAttribute('aria-label',['Réduire la quantité','Quantité','Augmenter la quantité','Retirer'][i]+' · '+row.name));
+   function change(n){
+    quantities[row.id]=Math.max(1,Math.min(999,Math.floor(Number(n)||1)));
+    qty.value=qtyOf(row.id);
+    saveQty();total();
+   }
+   minus.onclick=()=>change(qtyOf(row.id)-1);
+   plus.onclick=()=>change(qtyOf(row.id)+1);
+   qty.onchange=()=>change(qty.value);
+   remove.onclick=()=>{
+    selected=selected.filter(id=>id!==row.id);
+    delete quantities[row.id];saveQty();save();
+    basket.querySelector('[data-close-basket]').focus();
+   };
+   items.append(line);
+  }
+  total();
+ }
+ open.onclick=async()=>{
+  basket.showModal();
+  items.textContent='Chargement…';
+  await ensureCatalogue();
+  renderBasket();
+ };
+ basket.querySelector('[data-close-basket]').onclick=()=>basket.close();
+ basket.onclick=e=>{if(e.target===basket&&e.clientX<basket.getBoundingClientRect().left)basket.close()};
+ window.addEventListener('bismart:quote-changed',syncBasket);
+ window.addEventListener('storage',e=>{
+  if(e.key===qtyKey){try{quantities=JSON.parse(e.newValue)||{}}catch{quantities={}}}
+  if(e.key===qtyKey||e.key===key)syncBasket();
+ });
+ syncBasket();
+}
 $$('[data-map-embed]').forEach(box=>{
  box.querySelector('[data-map-load]')?.addEventListener('click',()=>{
   const src=box.dataset.mapEmbed;
@@ -172,22 +312,6 @@ $$('[data-map-embed]').forEach(box=>{
 });
 window.addEventListener('storage',e=>{if(e.key===key){try{const v=JSON.parse(e.newValue||'[]');selected=Array.isArray(v)?v.filter(id=>typeof id==='string'):[];}catch{selected=[];}updateCounts();renderSelection();invalidateEmail();}});
 $$('[data-carousel]').forEach(carousel=>{const vp=carousel.querySelector('[data-carousel-viewport]'),track=carousel.querySelector('[data-carousel-track]');if(!vp||!track)return;let paused=false,last=0,pos=vp.scrollLeft;const half=()=>track.scrollWidth/2;const tick=t=>{if(!last)last=t;const dt=Math.min(50,t-last);last=t;const h=half();if(!paused&&h>0&&!matchMedia('(prefers-reduced-motion: reduce)').matches){pos+=dt*0.065;if(pos>=h)pos-=h;vp.scrollLeft=pos;}requestAnimationFrame(tick);};requestAnimationFrame(tick);const pause=()=>{paused=true;pos=vp.scrollLeft;},resume=()=>{pos=vp.scrollLeft;paused=false;last=0;};carousel.addEventListener('mouseenter',pause);carousel.addEventListener('mouseleave',resume);carousel.addEventListener('focusin',pause);carousel.addEventListener('focusout',resume);vp.addEventListener('touchstart',pause,{passive:true});vp.addEventListener('touchend',()=>setTimeout(resume,2200),{passive:true});const step=dir=>{pause();const cardW=(track.firstElementChild?.getBoundingClientRect().width || 290)+parseFloat(getComputedStyle(track).columnGap),h=half();if(dir<0&&vp.scrollLeft<=cardW){vp.scrollLeft+=h;pos=vp.scrollLeft;}vp.scrollBy({left:dir*cardW,behavior:'smooth'});setTimeout(resume,900);};carousel.querySelector('[data-carousel-prev]')?.addEventListener('click',()=>step(-1));carousel.querySelector('[data-carousel-next]')?.addEventListener('click',()=>step(1));});
-$$('[data-schematic]').forEach(root=>{
- const tabs=[...root.querySelectorAll('[data-schematic-tab]')],panels=[...root.querySelectorAll('[data-schematic-panel]')];
- tabs.forEach(tab=>tab.addEventListener('click',()=>{
-  const id=tab.dataset.schematicTab;
-  tabs.forEach(t=>t.setAttribute('aria-selected',String(t===tab)));
-  panels.forEach(p=>p.hidden=p.dataset.schematicPanel!==id);
- }));
- panels.forEach(panel=>{
-  const triggers=[...panel.querySelectorAll('[data-hotspot]')],cards=[...panel.querySelectorAll('[data-inspector-panel]')];
-  triggers.forEach(btn=>btn.addEventListener('click',()=>{
-   const num=btn.dataset.hotspot;
-   triggers.forEach(t=>{const on=t.dataset.hotspot===num;t.classList.toggle('is-active',on);t.setAttribute('aria-pressed',String(on));});
-   cards.forEach(c=>c.hidden=c.dataset.inspectorPanel!==num);
-  }));
- });
-});
 $$('[data-showcase]').forEach(root=>{
  const tabs=[...root.querySelectorAll('[data-showcase-tab]')],panels=[...root.querySelectorAll('[data-showcase-panel]')],cta=root.querySelector('[data-showcase-cta]');
  tabs.forEach(tab=>tab.addEventListener('click',()=>{
@@ -240,6 +364,50 @@ $$('[data-gallery-filter]').forEach(root=>{
   tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)));
   items.forEach(item=>item.hidden=val!=='all'&&item.dataset.galleryItem!==val);
  }));
+ const viewer=root.querySelector('.album-view');
+ if(!viewer)return;
+ const strip=viewer.querySelector('.album-strip'),image=viewer.querySelector('.album-stage img');
+ let index=0,origin;
+ function showPhoto(n){
+  const photos=strip.children;
+  index=(n+photos.length)%photos.length;
+  const active=photos[index];
+  image.src=active.dataset.src;
+  image.alt=active.getAttribute('aria-label');
+  viewer.querySelector('.album-info span').textContent=image.alt;
+  viewer.querySelector('.album-info b').textContent=(index+1)+' / '+photos.length;
+  for(const thumb of photos)thumb.setAttribute('aria-pressed',String(thumb===active));
+  strip.scrollLeft=active.offsetLeft-(strip.clientWidth-active.offsetWidth)/2;
+ }
+ for(const item of items)item.querySelector('.album-open').addEventListener('click',()=>{
+  viewer.querySelector('strong').textContent=item.querySelector('.album-title').textContent;
+  strip.replaceChildren(item.querySelector('template').content.cloneNode(true));
+  viewer.classList.toggle('album-single',strip.children.length===1);
+  viewer.showModal();
+  showPhoto(0);
+ });
+ viewer.querySelector('[data-close-album]').onclick=()=>viewer.close();
+ viewer.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>showPhoto(index+Number(b.dataset.step)));
+ strip.onclick=e=>{
+  const thumb=e.target.closest('button');
+  if(thumb)showPhoto([...strip.children].indexOf(thumb));
+ };
+ viewer.onkeydown=e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();showPhoto(index+(e.key==='ArrowLeft'?-1:1));
+  }
+ };
+ image.ontouchstart=e=>{origin=e.touches.length===1?e.touches[0]:null};
+ image.ontouchend=e=>{
+  if(!origin)return;
+  const end=e.changedTouches[0],dx=end.clientX-origin.clientX;
+  if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(end.clientY-origin.clientY))showPhoto(index-Math.sign(dx));
+  origin=null;
+ };
+ viewer.onclick=e=>{
+  const r=viewer.getBoundingClientRect();
+  if(e.target===viewer&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))viewer.close();
+ };
 });
 $$('[data-yt-player]').forEach(box=>{
  const btn=box.querySelector('[data-yt-trigger]');
@@ -270,4 +438,127 @@ if(reveals.length&&'IntersectionObserver'in window&&!matchMedia('(prefers-reduce
   else io.observe(el);
  });
 }
+})();
+
+(() => {
+ const header=document.querySelector('.site-header');
+ if(!header)return;
+ const menu=header.querySelector('.menu-button');
+ const resources=header.querySelectorAll('details');
+ const close=()=>{
+   resources.forEach(item=>item.open=false);
+   if(menu.getAttribute('aria-expanded')==='true')menu.click();
+ };
+ document.addEventListener('click',event=>{
+   if(!header.contains(event.target)||event.target.closest('a'))close();
+   else if(!event.target.closest('details'))resources.forEach(item=>item.open=false);
+ });
+ document.addEventListener('focusin',event=>{
+   if(!header.contains(event.target))close();
+   else if(!event.target.closest('details'))resources.forEach(item=>item.open=false);
+ });
+ document.addEventListener('keydown',event=>{
+   const open=header.querySelector('details[open]');
+   if(event.key==='Escape'&&open){
+     event.stopPropagation();
+     open.open=false;
+     open.querySelector('summary').focus();
+   }
+ },true);
+ header.querySelectorAll('nav a').forEach(link=>{
+   if(link.origin!==location.origin || link.hash)return;
+   if(link.pathname===location.pathname)link.setAttribute('aria-current','page');
+   else if((location.pathname.startsWith('/produits/') && link.pathname==='/catalogue/') ||
+           (location.pathname.startsWith('/solutions/') && link.pathname==='/solutions/'))
+     link.setAttribute('aria-current','location');
+ });
+ const gallery=document.querySelector('.bis-gallery');
+ if(!gallery)return;
+ const photos=document.querySelectorAll('.bis-photos img');
+ const schematic=document.querySelector('.circuit-band + #schema-systeme');
+ if(schematic){
+   const trigger=document.querySelector('.circuit-inner .btn');
+   trigger.setAttribute('aria-controls',schematic.id);
+   const expand=(open)=>{
+     schematic.hidden=!open;
+     trigger.setAttribute('aria-expanded',String(open));
+     trigger.textContent=open?'Masquer le schéma ↑':'Explorer le schéma ↗';
+   };
+   expand(location.hash==='#schema-systeme');
+   window.addEventListener('hashchange',()=>{
+     if(location.hash==='#schema-systeme'){
+       expand(true);
+       schematic.scrollIntoView();
+     }
+   });
+   document.querySelectorAll('a[href="#schema-systeme"],a[href="/#schema-systeme"]').forEach(link=>{
+     link.addEventListener('click',e=>{
+       if(link===trigger&&!schematic.hidden){
+         e.preventDefault();
+         expand(false);
+         if(location.hash==='#schema-systeme')history.replaceState(null,'',location.pathname+location.search);
+         return;
+       }
+       expand(true);
+       if(link.dataset.part){
+         const explorer=schematic.querySelector('bismart-explorer');
+         explorer.dataset.part=link.dataset.part;
+         explorer.dispatchEvent(new Event('select-part'));
+       }
+     });
+   });
+ }
+ let index=0;
+ const film=document.querySelector('.bis-film');
+ const toggle=gallery.querySelector('.bis-play');
+ const screen=document.querySelector('#bis-screen');
+ const feature=screen.querySelector('video');
+ const watch=gallery.querySelector('.bis-watch');
+ let enabled=!navigator.connection?.saveData, inView=false;
+ function showState(){
+   toggle.setAttribute('aria-label',film.paused?'Lire la vidéo d’arrière-plan':'Mettre la vidéo en pause');
+   toggle.classList.toggle('playing',!film.paused);
+ }
+ function syncFilm(){
+   toggle.hidden=index!==0||!!film.error;
+   film.hidden=index!==0;
+   if(!enabled||screen.open||toggle.hidden||document.hidden||!inView){film.pause();return}
+   film.play().catch(()=>showState());
+ }
+ film.addEventListener('playing',()=>{film.classList.add('ready');showState()});
+ film.addEventListener('pause',showState);
+ film.addEventListener('error',()=>{film.classList.remove('ready');toggle.hidden=true});
+ toggle.onclick=()=>{enabled=film.paused;syncFilm()};
+ document.addEventListener('visibilitychange',syncFilm);
+ new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;syncFilm()}).observe(film.parentElement);
+ watch.onclick=()=>{
+   screen.showModal();
+   syncFilm();
+   if(!feature.hasAttribute('src'))feature.src=feature.dataset.src;
+   feature.currentTime=0;
+   feature.play().catch(()=>{ /* The native controls remain available. */ });
+   if(feature.requestFullscreen && document.fullscreenEnabled){
+     feature.requestFullscreen().catch(()=>{});
+   }else if(feature.webkitEnterFullscreen){
+     feature.addEventListener('loadedmetadata',()=>feature.webkitEnterFullscreen(),{once:true});
+   }
+ };
+ screen.querySelector('button').onclick=()=>screen.close();
+ screen.addEventListener('close',()=>{
+   feature.pause();
+   if(document.fullscreenElement===feature)document.exitFullscreen().catch(()=>{});
+   syncFilm();
+ });
+ feature.addEventListener('ended',()=>screen.close());
+ gallery.querySelectorAll('button:not(.bis-play,.bis-watch)').forEach((button,i)=>button.onclick=()=>{
+   index=(index+(i?1:-1)+photos.length)%photos.length;
+   const next=photos[index];
+   if(next.dataset.slideSrc&&!next.hasAttribute('src')){
+     if(next.dataset.slideSrcset)next.srcset=next.dataset.slideSrcset;
+     next.src=next.dataset.slideSrc;
+   }
+   photos.forEach((photo,n)=>photo.hidden=n!==index);
+   gallery.querySelector('span').textContent=photos[index].alt;
+   syncFilm();
+ });
 })();

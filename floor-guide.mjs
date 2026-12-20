@@ -70,7 +70,7 @@ export function floorGuide({ hero, icon, schematic, featuredCards = '', cta }) {
     ${schematic}
 
     <section class="section"><div class="wrap floor-layout">
-      <figure class="floor-photo"><img src="/assets/underfloor.webp" width="800" height="445" alt="Pose du tube de chauffage entre les plots de la dalle" loading="lazy"><figcaption>Pose du circuit · Le tube suit précisément les passages entre les plots Cofloor.</figcaption></figure>
+      <figure class="floor-photo"><img src="/assets/realisations/plancher-1.webp" width="590" height="440" alt="Pose du tube de chauffage entre les plots de la dalle" loading="lazy"><figcaption>Illustration de principe · Tubes de chauffage posés sur une dalle à plots.</figcaption></figure>
       <div>
         <span class="st-eyebrow">Architecture du système</span>
         <h2>Les 4 étapes clés du circuit</h2>

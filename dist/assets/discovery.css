@@ -1,0 +1,119 @@
+.product-detail{background:linear-gradient(var(--light),white 770px);padding-top:26px}
+.product-detail .product-detail-grid{align-items:start;gap:clamp(24px,4vw,64px);margin-top:30px}
+.product-detail .detail-photo{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 28px #17232d09;overflow:hidden}
+.product-detail .product-image-preview{background:white;padding:8%}
+.product-detail .detail-copy{min-width:0}
+.product-detail .detail-copy h1{font-size:clamp(30px,3.3vw,52px);letter-spacing:-.045em;line-height:1.1;margin:12px 0 18px;text-wrap:balance}
+.product-detail .product-meta{color:var(--orange-dark);font-size:12px;letter-spacing:.095em;font-weight:800;text-transform:uppercase}
+.product-detail .description{font-size:16px;line-height:1.6;color:#455565;margin:0}
+.tech-facts{display:flex;flex-wrap:wrap;gap:16px 30px;padding:18px 0;border-block:1px solid var(--line);margin:22px 0 14px}
+.tech-facts dt,.tech-filters label,.comp-name small{font-size:12px;font-weight:700;color:var(--muted)}
+.tech-facts dd{margin:4px 0 0;font-weight:800;font-size:16px}
+.tech-links,.detail-actions,.tech-filters,.compare-tools,.compare-dialog header,.compare-dialog footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tech-links,.tech-help,.tech-info{font-size:14px;line-height:1.6}
+.tech-links a,.tech-help a,.tech-info a,.compare-dialog a{color:var(--orange-dark);font-weight:800}
+.tech-links a:hover,.compare-dialog a:hover{text-decoration:underline}
+.product-detail .detail-actions{margin:20px 0 14px;gap:10px}
+.product-detail .detail-actions .btn,.compare-pick,.family-quote,[data-open-compare],.comp-quote,#reset-specs,#clear-comparison{border:1px solid #c5d0d9;border-radius:8px;padding:11px 15px;background:white;color:#1b3246;font:inherit;font-size:14px;font-weight:800;cursor:pointer;min-height:44px}
+.product-detail .detail-actions .btn,.comp-quote{background:var(--orange-dark);color:white;border-color:var(--orange-dark)}
+.compare-pick:before{content:'⇄';font-size:17px;margin-right:6px}
+.compare-pick:hover,.picked,[data-open-compare]:hover,.family-quote:hover,#reset-specs:hover{background:#fff3e9;color:var(--orange-dark);border-color:#c65b21}
+.tech-info{border-top:1px solid var(--line);margin-top:20px;padding:16px 0}
+.tech-info summary{cursor:pointer;font-weight:800}
+.tech-info p{margin:12px 0}
+.product-detail .product-section-nav{background:var(--ink);color:white;padding:16px 22px;border-radius:10px;gap:16px 30px;margin:24px 0 42px}
+.product-detail .product-section-nav a:hover{color:#ffb476}
+.product-detail .product-section-heading h2{margin-bottom:0}
+.tech-filters{align-items:end;background:#f2f5f7;border-radius:12px;padding:16px}
+.tech-filters select,.compare-dialog select,.compare-tools input{display:block;border:1px solid #c6d0d7;border-radius:7px;background:white;color:var(--ink);font:inherit;font-size:15px;padding:9px;min-height:44px;width:100%;margin-top:4px}
+.tech-filters label{min-width:110px;flex:1;max-width:320px}
+.product-detail .upgraded-variants thead{background:#eaf0f4}
+.product-detail .upgraded-variants td:nth-child(2){width:auto}
+.product-detail .upgraded-variants tbody tr:hover{background:var(--light)}
+.product-detail .variant-quote{white-space:nowrap;border-radius:7px}
+.catalogue-product .compare-pick{margin-top:8px;font-size:13px;padding:6px 10px;min-height:38px}
+.catalogue-results-heading{flex-wrap:wrap}
+.smart-options{position:fixed;z-index:1100;overflow:auto;overscroll-behavior:contain;background:white;color:var(--ink);box-shadow:0 18px 40px #14253433;border-radius:12px;border:1px solid var(--line);text-align:left}
+.smart-options [role=option]{display:flex;padding:10px 14px;align-items:center;gap:14px;cursor:pointer;border-bottom:1px solid #edf1f4}
+.smart-options [role=option]:hover,.smart-options [aria-selected=true]{background:#fff1e5}
+.smart-options img{width:48px;height:48px;object-fit:contain;flex:none;border-radius:5px;background:white}
+.smart-options span{min-width:0}
+.smart-options strong,.smart-options small{display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;font-size:14px}
+.smart-options small{color:var(--muted);font-size:13px;margin-top:3px}
+.smart-options p{padding:16px;font-size:14px}
+body:has(.compare-dialog[open]){overflow:hidden}
+dialog.compare-dialog{width:min(1120px,95vw);max-width:95vw;max-height:92dvh;border:none;border-radius:18px;padding:24px;margin:auto;color:var(--ink);background:white}
+.compare-dialog[open]:has(.smart-options:not([hidden])){min-height:min(570px,92dvh)}
+.compare-dialog[open]{display:flex;flex-direction:column;gap:14px}
+.compare-dialog::backdrop{background:#0a1c2bc2}
+.compare-dialog header,.compare-dialog footer{justify-content:space-between;flex-wrap:nowrap}
+.compare-dialog h2{font-size:clamp(20px,3vw,30px);margin:0}
+.compare-dialog button{cursor:pointer}
+.compare-dialog header button,.comp-name button{background:#edf1f4;color:var(--ink);width:38px;height:38px;border:0;border-radius:50%;font-size:24px;flex:none}
+.compare-tools>div{flex:1;position:relative;min-width:0}
+.compare-tools input{margin:0;padding-inline:14px;font-size:16px}
+.compare-tools .smart-options{position:absolute;inset:100% 0 auto;max-height:40dvh}
+.compare-dialog p,.compare-dialog footer{margin:0;font-size:14px}
+.compare-scroll{overflow:auto;overscroll-behavior:contain}
+.compare-scroll table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;table-layout:fixed;text-align:left}
+.compare-scroll th,.compare-scroll td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.compare-scroll th{width:150px;background:#eef3f6;position:sticky;left:0;z-index:1}
+.compare-scroll tr:nth-child(even) td{background:var(--light)}
+.compare-scroll tr:has(td:nth-child(5)) td{width:225px}
+.compare-scroll table:has(td:nth-child(5)){min-width:1050px}
+.compare-scroll table:has(td:nth-child(4)){min-width:830px}
+.compare-scroll table:has(td:nth-child(3)){min-width:610px}
+.comp-name button{float:right}
+.comp-name img{display:block;width:90px;height:78px;object-fit:contain;margin-bottom:8px}
+.comp-name small{display:block;text-transform:uppercase;margin-bottom:6px}
+.comp-name a{color:var(--ink)}
+@media(max-width:760px){
+ .product-detail .product-detail-grid{gap:12px;margin-top:15px}
+ .product-detail .detail-copy h1,.product-detail .tech-facts,.product-detail .detail-actions,.product-detail .tech-info{margin:0}
+ .product-detail .detail-photo{height:240px}
+ .product-detail .detail-photo img{max-height:196px}
+ .product-detail .product-image-caption{margin:8px 0;font-size:12px}
+ .product-detail .detail-actions>*{flex:auto;text-align:center;padding:10px;font-size:13px}
+ .product-detail .product-section-nav{font-size:13px;padding:14px;gap:10px}
+ .product-detail .tech-filters label{max-width:100%}
+ .product-detail .tech-filters select{font-size:16px}
+ .catalogue-product .compare-pick{width:100%}
+ dialog.compare-dialog{padding:14px;gap:10px}
+ .compare-dialog p,.compare-dialog footer,.compare-scroll table{font-size:12px}
+ .compare-tools{gap:6px}
+ #clear-comparison{padding:6px;font-size:12px}
+ .compare-tools .smart-options{width:calc(95vw - 30px)}
+ .compare-scroll th{width:86px;font-size:11px;hyphens:auto}
+ .compare-scroll select{padding:4px;font-size:12px}
+ .compare-dialog .comp-name{font-size:11px;line-height:1.4}
+ .compare-dialog .comp-name button{width:30px;height:30px;font-size:20px}
+ .product-detail .detail-copy .description{order:1;font-size:14px}
+ .product-detail .tech-info{order:2}
+ .product-detail .product-section-nav{display:grid;gap:12px}
+ .product-detail .product-section-nav a{padding:4px 0}
+ .product-detail .detail-photo .zoom-frame{height:100%}
+ .compare-dialog .comp-name img{width:44px;height:44px}
+ .compare-scroll td,.compare-scroll th{padding:8px}
+ .compare-scroll table:has(td:nth-child(3)){min-width:302px}
+ .compare-scroll table:has(td:nth-child(4)){min-width:492px}
+ .compare-scroll table:has(td:nth-child(5)){min-width:646px}
+ .compare-scroll tr:has(td:nth-child(5)) td{width:140px}
+ .comp-name img{width:60px;height:55px}
+ .comp-quote{font-size:12px;padding:6px}
+}
+
+.compare-options{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 20px;font-size:13px;flex-wrap:wrap}
+.compare-options label{display:flex;align-items:center;gap:6px}
+.compare-options input{accent-color:#de5915;width:16px;height:16px}
+.compare-options button,.compare-dialog .comp-name button.comp-more{display:block;float:none;border:0;border-radius:6px;width:auto;height:auto;padding:6px 10px;background:#fff1e5;color:#983900;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.compare-dialog .comp-name button.comp-more{margin-top:8px}
+.compare-dialog:has(#compare-differences:checked) .same-value{display:none}
+@media(min-width:901px) and (min-height:760px){.compare-scroll tr:first-child>*{position:sticky;top:0;background:white;z-index:2}}
+@media print{
+ body:has(.compare-dialog[open])>:not(.compare-dialog){display:none!important}
+ .compare-dialog[open],.compare-dialog[open] .compare-scroll{display:block!important;position:static!important;max-height:none!important;height:auto!important;width:100%!important;max-width:none!important;overflow:visible!important;margin:0!important;box-shadow:none!important}
+ .compare-dialog::backdrop{background:white}
+ .compare-dialog :is(button,footer,.compare-options,.compare-tools,[role=status]),.compare-dialog tr:last-child{display:none!important}
+ .compare-dialog table{table-layout:fixed;width:100%!important;min-width:0!important}
+ .compare-dialog :is(td,th,select){position:static!important;min-width:0!important;width:auto!important;max-width:100%;overflow-wrap:anywhere;font-size:9pt!important;padding:4px!important}
+}

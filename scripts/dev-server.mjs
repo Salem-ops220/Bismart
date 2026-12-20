@@ -24,6 +24,8 @@ for (const envFile of ['.env', '.env.local']) {
 }
 
 const MIME = {
+  '.mp4': 'video/mp4',
+  '.webm': 'video/webm',
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'application/javascript; charset=utf-8',
@@ -99,6 +101,23 @@ const server = http.createServer(async (req, res) => {
   const ext = path.extname(filePath).toLowerCase();
   res.statusCode = 200;
   res.setHeader('Content-Type', MIME[ext] || 'application/octet-stream');
+  if (ext === '.mp4' || ext === '.webm') {
+    const size = fs.statSync(filePath).size;
+    res.setHeader('Accept-Ranges', 'bytes');
+    const range = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || '');
+    if (range) {
+      const start = Number(range[1]);
+      const end = Math.min(size-1, range[2] ? Number(range[2]) : size-1);
+      if (start > end) {
+        res.writeHead(416, {'Content-Range': 'bytes */'+size}).end();
+        return;
+      }
+      res.writeHead(206, {'Content-Range': 'bytes '+start+'-'+end+'/'+size, 'Content-Length': end-start+1});
+      fs.createReadStream(filePath,{start,end}).pipe(res);
+      return;
+    }
+    res.setHeader('Content-Length',size);
+  }
   fs.createReadStream(filePath).pipe(res);
 });
 

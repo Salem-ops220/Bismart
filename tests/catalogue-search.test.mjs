@@ -78,3 +78,32 @@ test('thermal and butterfly listings keep the photographed model, flange and siz
  assert.deepEqual(searchCatalogue(products,{brand,equipment:['butterfly'],dn:'65',connection:'ANSI Class 150'}).map(r=>r.product.model),['BF3SEAL']);
  assert.equal(searchCatalogue(products,{brand,equipment:['butterfly'],dn:'600'})[0].variants[0].referenceStatus,'size-only');
 });
+
+test('compact DN and PN queries narrow the named family to matching references',()=>{
+ const hits=searchCatalogue(products,{query:'Cocon QTZ DN25 PN25'});
+ assert.equal(hits[0].product.id,'cocon-qtz');
+ assert.ok(hits[0].variants.length>0);
+ for(const v of hits[0].variants){
+  assert.ok(v.attributes.DN.includes('25'));
+  assert.ok(v.attributes.PN.includes('25'));
+ }
+});
+
+test('recommended grid starts with regulation and preserves alternate views and sorting',()=>{
+ assert.equal(readState('').view,'grid');
+ assert.deepEqual(searchCatalogue(products).slice(0,4).map(r=>r.product.id),['cocon-qtz','robinet-dequilibrage-hydrocontrol-vtr','pettinaroli-91','hydromat-dtr']);
+ const state=readState('?vue=table&tri=nom&dn=25');
+ assert.deepEqual(readState(stateParams(state)),state);
+});
+test('heating synonyms select the whole floor heating range',()=>{
+ const expected=products.filter(p=>p.category==='surface').map(p=>p.id).sort();
+ assert.ok(expected.length);
+ for(const query of ['plancher chauffant','chauffage au sol'])assert.deepEqual(searchCatalogue(products,{query}).map(r=>r.product.id).sort(),expected);
+});
+test('spelling corrections preserve DN and PN constraints',()=>{
+ const matches=query=>searchCatalogue(products,{query}).map(r=>[r.product.id,r.variants.map(v=>v.reference)]);
+ assert.deepEqual(matches('Coccon DN 25 PN 16'),[]);
+ const correct=matches('Cocon DN 25 PN 25');
+ assert.ok(correct.length);
+ assert.deepEqual(matches('Coccon DN 25 PN 25'),correct);
+});

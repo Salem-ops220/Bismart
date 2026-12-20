@@ -1,0 +1,407 @@
+{
+  "/assets/bismart-salon-1080p50.webp": {
+    "480": "/assets/fast/c272fe6b0603b3-480.webp",
+    "900": "/assets/fast/c272fe6b0603b3-900.webp"
+  },
+  "/assets/boiler-room.webp": {
+    "480": "/assets/fast/4a5663fb2b71bb-480.webp"
+  },
+  "/assets/plancher-villa.webp": {
+    "480": "/assets/fast/0d7d281027ddd0-480.webp",
+    "900": "/assets/fast/0d7d281027ddd0-900.webp"
+  },
+  "/assets/OV_Logo_Claim.jpg": {
+    "440": "/assets/fast/0bd223b71c93ee-440.webp"
+  },
+  "/assets/pettinaroli/logo.png": {
+    "440": "/assets/fast/08c8df614af0c1-440.webp"
+  },
+  "/assets/cordivari-1024x202.png": {
+    "440": "/assets/fast/fd9ab62caafae2-440.webp"
+  },
+  "/assets/cosmosolarf.png": {
+    "440": "/assets/fast/1fbfa991c3fb1d-440.webp"
+  },
+  "/assets/img-logo.jpeg": {
+    "440": "/assets/fast/d6e68f0ec75418-440.webp"
+  },
+  "/assets/bis-vannes.webp": {
+    "480": "/assets/fast/daefe2e36a3d01-480.webp",
+    "900": "/assets/fast/daefe2e36a3d01-900.webp"
+  },
+  "/assets/catalogue-chaufferie.webp": {
+    "480": "/assets/fast/49688d5f73bede-480.webp"
+  },
+  "/assets/bis-solaire.webp": {
+    "480": "/assets/fast/29697af96612e8-480.webp",
+    "900": "/assets/fast/29697af96612e8-900.webp"
+  },
+  "/assets/imported/f77b0b2dc46224.jpg": {
+    "480": "/assets/fast/9ef90cca033b5d-480.webp"
+  },
+  "/assets/imported/3f5508f4aff073.jpg": {
+    "480": "/assets/fast/109d73f62bac1b-480.webp"
+  },
+  "/assets/imported/5bd73a81113eb2.jpg": {
+    "480": "/assets/fast/58bb18e315f786-480.webp"
+  },
+  "/assets/imported/8e9a1422ac986a.jpg": {
+    "480": "/assets/fast/7b4f4ad32891a4-480.webp"
+  },
+  "/assets/imported/65e14cb90264e9.jpg": {
+    "480": "/assets/fast/f98c93f36fa593-480.webp"
+  },
+  "/assets/imported/f22509f9164730.jpg": {
+    "480": "/assets/fast/389e6596f2acd3-480.webp"
+  },
+  "/assets/imported/8344d6e3243f20.jpg": {
+    "480": "/assets/fast/109d73f62bac1b-480.webp"
+  },
+  "/assets/pettinaroli/91.jpg": {
+    "480": "/assets/fast/f2daf81ee6212c-480.webp",
+    "900": "/assets/fast/f2daf81ee6212c-900.webp"
+  },
+  "/assets/imported/bd7459deafe6f6.jpg": {
+    "480": "/assets/fast/dd147c48ac30f5-480.webp"
+  },
+  "/assets/imported/089fe23591c15a.jpg": {
+    "480": "/assets/fast/8fdb025dbc1da6-480.webp"
+  },
+  "/assets/imported/1745151aadaa05.jpg": {
+    "480": "/assets/fast/dc7216deb82182-480.webp"
+  },
+  "/assets/tv-apogee.webp": {
+    "480": "/assets/fast/bd733703da4b57-480.webp",
+    "900": "/assets/fast/bd733703da4b57-900.webp"
+  },
+  "/assets/tv-ayadi.webp": {
+    "480": "/assets/fast/d64525affbeea7-480.webp",
+    "900": "/assets/fast/d64525affbeea7-900.webp"
+  },
+  "/assets/tv-plancher.webp": {
+    "480": "/assets/fast/c4e77a466d9caf-480.webp"
+  },
+  "/assets/showroom-bismart.webp": {
+    "480": "/assets/fast/3ea5f0660dba6a-480.webp"
+  },
+  "/assets/hero-documentation.webp": {
+    "480": "/assets/fast/bde5c2b05f7273-480.webp"
+  },
+  "/assets/imported/6d680d8b23578a.jpg": {
+    "480": "/assets/fast/2cb16afe3c1a79-480.webp"
+  },
+  "/assets/imported/cc17d8b8939797.jpg": {
+    "480": "/assets/fast/205108661c90e2-480.webp"
+  },
+  "/assets/imported/78f61740afe5d3.jpg": {
+    "480": "/assets/fast/f5c1e5fd944735-480.webp"
+  },
+  "/assets/imported/c44ec0d15df7f4.jpg": {
+    "480": "/assets/fast/f83f0cf81d451d-480.webp"
+  },
+  "/assets/imported/ab6ed446c9830a.jpg": {
+    "480": "/assets/fast/9385be1aad548d-480.webp"
+  },
+  "/assets/imported/06151c7a912792.jpg": {
+    "480": "/assets/fast/807fd7d9bd1423-480.webp"
+  },
+  "/assets/imported/3ba3df811a3238.jpg": {
+    "480": "/assets/fast/de0cb8d6e1d190-480.webp"
+  },
+  "/assets/imported/9efd4bba980cee.jpg": {
+    "480": "/assets/fast/5ac9d8093aea12-480.webp"
+  },
+  "/assets/imported/2bb0b5a730e7fc.jpg": {
+    "480": "/assets/fast/e021cbda278174-480.webp"
+  },
+  "/assets/imported/9b8fa06f2ee006.jpg": {
+    "480": "/assets/fast/22b86adc4b36af-480.webp"
+  },
+  "/assets/imported/9623de42249210.jpg": {
+    "480": "/assets/fast/015e46ea475a66-480.webp"
+  },
+  "/assets/imported/eda6c59203f26c.jpg": {
+    "480": "/assets/fast/03ee686f55165d-480.webp"
+  },
+  "/assets/imported/1a932e2409e8dd.jpg": {
+    "480": "/assets/fast/4eb80952970464-480.webp"
+  },
+  "/assets/imported/56a91924fda499.jpg": {
+    "480": "/assets/fast/358690e84f5da8-480.webp"
+  },
+  "/assets/pettinaroli/92.jpg": {
+    "480": "/assets/fast/3d33e853085660-480.webp",
+    "900": "/assets/fast/3d33e853085660-900.webp"
+  },
+  "/assets/pettinaroli/93.jpg": {
+    "480": "/assets/fast/cbd2bcf87cacc3-480.webp",
+    "900": "/assets/fast/cbd2bcf87cacc3-900.webp"
+  },
+  "/assets/pettinaroli/SB1N.jpg": {
+    "480": "/assets/fast/56279cad334db1-480.webp",
+    "900": "/assets/fast/56279cad334db1-900.webp"
+  },
+  "/assets/pettinaroli/TB20.jpg": {
+    "480": "/assets/fast/a75cd81306e2e4-480.webp",
+    "900": "/assets/fast/a75cd81306e2e4-900.webp"
+  },
+  "/assets/pettinaroli/TB30.jpg": {
+    "480": "/assets/fast/fd73c03da9c1db-480.webp",
+    "900": "/assets/fast/fd73c03da9c1db-900.webp"
+  },
+  "/assets/pettinaroli/TB50.jpg": {
+    "480": "/assets/fast/9c445378ef2815-480.webp",
+    "900": "/assets/fast/9c445378ef2815-900.webp"
+  },
+  "/assets/pettinaroli/BF3SE-L.png": {
+    "480": "/assets/fast/c47f6ae758a189-480.webp"
+  },
+  "/assets/imported/c403b13165f548.jpg": {
+    "480": "/assets/fast/6a031ab74db3aa-480.webp"
+  },
+  "/assets/realisations/bancs-1.webp": {
+    "480": "/assets/fast/1e561347c7ea87-480.webp",
+    "900": "/assets/fast/1e561347c7ea87-900.webp"
+  },
+  "/assets/hero-expertise.webp": {
+    "480": "/assets/fast/bb7bfc44b6970f-480.webp",
+    "900": "/assets/fast/bb7bfc44b6970f-900.webp"
+  },
+  "/assets/regulation-hydraulique.webp": {
+    "480": "/assets/fast/85665d575f4de2-480.webp",
+    "900": "/assets/fast/85665d575f4de2-900.webp"
+  },
+  "/assets/solaire.jpg": {
+    "480": "/assets/fast/c25dbc39106b09-480.webp"
+  },
+  "/assets/realisations/plancher-1.webp": {
+    "480": "/assets/fast/32e68dd70baa1d-480.webp"
+  },
+  "/assets/realisations/regulation-1.webp": {
+    "480": "/assets/fast/b1dc2c94e60a3f-480.webp",
+    "900": "/assets/fast/b1dc2c94e60a3f-900.webp"
+  },
+  "/assets/realisations/regulation-5.webp": {
+    "480": "/assets/fast/5196c7d494e642-480.webp"
+  },
+  "/assets/imported/236426903c2246.jpg": {
+    "480": "/assets/fast/c5e9d684dbdab0-480.webp"
+  },
+  "/assets/imported/ac0aab6d3036a2.jpg": {
+    "480": "/assets/fast/9dc53b028191f4-480.webp"
+  },
+  "/assets/imported/64e3750686b8bf.jpg": {
+    "480": "/assets/fast/9c45f478094069-480.webp"
+  },
+  "/assets/imported/dc9f985edbf93e.jpg": {
+    "480": "/assets/fast/fddea5fe81fe3d-480.webp"
+  },
+  "/assets/imported/0eeefd6cf118bb.jpg": {
+    "480": "/assets/fast/cf41bba9887436-480.webp"
+  },
+  "/assets/imported/av9-manufacturer.jpg": {
+    "480": "/assets/fast/0778a48f5fe824-480.webp"
+  },
+  "/assets/imported/634c122b2a4d7b.jpg": {
+    "480": "/assets/fast/1ca940e103086c-480.webp"
+  },
+  "/assets/imported/0c3e421b304748.jpg": {
+    "480": "/assets/fast/9c6301c9c08b92-480.webp"
+  },
+  "/assets/imported/dc941ddfcfa4ae.jpg": {
+    "480": "/assets/fast/4492c7cf93b493-480.webp"
+  },
+  "/assets/imported/9dcb1745da56bd.jpg": {
+    "480": "/assets/fast/5f296a42c10f0c-480.webp"
+  },
+  "/assets/imported/4e0d2a07664df8.jpg": {
+    "480": "/assets/fast/be55ab11ff8bbc-480.webp"
+  },
+  "/assets/imported/ef7d03fdd18abc.jpg": {
+    "480": "/assets/fast/6c53d4863c90d6-480.webp"
+  },
+  "/assets/imported/e472e2141c3d33.png": {
+    "480": "/assets/fast/2dd45a2d9d552a-480.webp"
+  },
+  "/assets/pettinaroli/TERMINATOR_G.jpg": {
+    "480": "/assets/fast/249494b1155160-480.webp",
+    "900": "/assets/fast/249494b1155160-900.webp"
+  },
+  "/assets/pettinaroli/SB1NA.jpg": {
+    "480": "/assets/fast/56279cad334db1-480.webp",
+    "900": "/assets/fast/56279cad334db1-900.webp"
+  },
+  "/assets/pettinaroli/BF3SEAL.png": {
+    "480": "/assets/fast/e10a15d99e465f-480.webp"
+  },
+  "/assets/pettinaroli/BF3SE-G.png": {
+    "480": "/assets/fast/317864fd610844-480.webp"
+  },
+  "/assets/imported/42f3542ce088c9.jpg": {
+    "480": "/assets/fast/1f76def982b0d3-480.webp"
+  },
+  "/assets/imported/765950594bc7bd.jpg": {
+    "480": "/assets/fast/5ace2fab96c08d-480.webp"
+  },
+  "/assets/imported/ac2d74d8909b73.jpg": {
+    "480": "/assets/fast/43e809d62f64e1-480.webp"
+  },
+  "/assets/imported/039fd3ce5044ea.jpg": {
+    "480": "/assets/fast/13621551a8c6a1-480.webp"
+  },
+  "/assets/imported/6779a974b0a91d.jpg": {
+    "480": "/assets/fast/9f10fbb83a91cb-480.webp"
+  },
+  "/assets/realisations/mesures-4.webp": {
+    "480": "/assets/fast/4edd355cd23432-480.webp",
+    "900": "/assets/fast/4edd355cd23432-900.webp"
+  },
+  "/assets/realisations/mesures-5.webp": {
+    "480": "/assets/fast/3a772fc512e7bf-480.webp",
+    "900": "/assets/fast/3a772fc512e7bf-900.webp"
+  },
+  "/assets/realisations/regulation-2.webp": {
+    "480": "/assets/fast/7ed4781b082c1a-480.webp"
+  },
+  "/assets/realisations/regulation-3.webp": {
+    "480": "/assets/fast/db45aa9d90bc5e-480.webp"
+  },
+  "/assets/realisations/regulation-4.webp": {
+    "480": "/assets/fast/5efb0fc4270c06-480.webp"
+  },
+  "/assets/realisations/regulation-6.webp": {
+    "480": "/assets/fast/8f810f8813a3c3-480.webp"
+  },
+  "/assets/realisations/regulation-7.webp": {
+    "480": "/assets/fast/07a9983f83d7cd-480.webp"
+  },
+  "/assets/realisations/chaufferie-1.webp": {
+    "480": "/assets/fast/5980103bf3ceb7-480.webp",
+    "900": "/assets/fast/5980103bf3ceb7-900.webp"
+  },
+  "/assets/realisations/chaufferie-2.webp": {
+    "480": "/assets/fast/ccc7bd84ee74de-480.webp",
+    "900": "/assets/fast/ccc7bd84ee74de-900.webp"
+  },
+  "/assets/realisations/chaufferie-3.webp": {
+    "480": "/assets/fast/31ffc54fa9e1ba-480.webp"
+  },
+  "/assets/realisations/chaufferie-4.webp": {
+    "480": "/assets/fast/3943628c833d66-480.webp",
+    "900": "/assets/fast/3943628c833d66-900.webp"
+  },
+  "/assets/realisations/chaufferie-5.webp": {
+    "480": "/assets/fast/bc3a7da43b816c-480.webp",
+    "900": "/assets/fast/bc3a7da43b816c-900.webp"
+  },
+  "/assets/realisations/chaufferie-6.webp": {
+    "480": "/assets/fast/d464b3ae0f3cab-480.webp"
+  },
+  "/assets/realisations/mesures-1.webp": {
+    "480": "/assets/fast/ff794500e98af8-480.webp",
+    "900": "/assets/fast/ff794500e98af8-900.webp"
+  },
+  "/assets/realisations/mesures-2.webp": {
+    "480": "/assets/fast/5c1312184f1c7a-480.webp",
+    "900": "/assets/fast/5c1312184f1c7a-900.webp"
+  },
+  "/assets/realisations/mesures-3.webp": {
+    "480": "/assets/fast/4c87cb8065e128-480.webp",
+    "900": "/assets/fast/4c87cb8065e128-900.webp"
+  },
+  "/assets/realisations/mesures-6.webp": {
+    "480": "/assets/fast/e8100640294fcb-480.webp",
+    "900": "/assets/fast/e8100640294fcb-900.webp"
+  },
+  "/assets/realisations/plancher-2.webp": {
+    "480": "/assets/fast/5451e4631e2517-480.webp",
+    "900": "/assets/fast/5451e4631e2517-900.webp"
+  },
+  "/assets/WhatsApp-Image-2022-12-22-at-13.06.16-435x326.jpeg": {
+    "480": "/assets/fast/8fc03c883a3e9d-480.webp"
+  },
+  "/assets/WhatsApp-Image-2022-12-22-at-13.18.18-435x326.jpeg": {
+    "480": "/assets/fast/8889da23feaf2f-480.webp"
+  },
+  "/assets/realisations/bancs-2.webp": {
+    "480": "/assets/fast/5cb28f23712d49-480.webp",
+    "900": "/assets/fast/5cb28f23712d49-900.webp"
+  },
+  "/assets/realisations/visites-1.webp": {
+    "480": "/assets/fast/0ec18388eaeaa4-480.webp",
+    "900": "/assets/fast/0ec18388eaeaa4-900.webp"
+  },
+  "/assets/realisations/visites-2.webp": {
+    "480": "/assets/fast/dcc7be269006dd-480.webp",
+    "900": "/assets/fast/dcc7be269006dd-900.webp"
+  },
+  "/assets/realisations/visites-3.webp": {
+    "480": "/assets/fast/5c90f3eae56429-480.webp",
+    "900": "/assets/fast/5c90f3eae56429-900.webp"
+  },
+  "/assets/realisations/visites-4.webp": {
+    "480": "/assets/fast/dd3d740ca28418-480.webp",
+    "900": "/assets/fast/dd3d740ca28418-900.webp"
+  },
+  "/assets/realisations/visites-5.webp": {
+    "480": "/assets/fast/88f24f4afedcf1-480.webp",
+    "900": "/assets/fast/88f24f4afedcf1-900.webp"
+  },
+  "/assets/realisations/visites-6.webp": {
+    "480": "/assets/fast/883c84e8cc5769-480.webp",
+    "900": "/assets/fast/883c84e8cc5769-900.webp"
+  },
+  "/assets/realisations/visites-7.webp": {
+    "480": "/assets/fast/c509b1449bc234-480.webp",
+    "900": "/assets/fast/c509b1449bc234-900.webp"
+  },
+  "/assets/realisations/visites-8.webp": {
+    "480": "/assets/fast/cb71d8756883e9-480.webp",
+    "900": "/assets/fast/cb71d8756883e9-900.webp"
+  },
+  "/assets/realisations/visites-9.webp": {
+    "480": "/assets/fast/4b6e374506a778-480.webp",
+    "900": "/assets/fast/4b6e374506a778-900.webp"
+  },
+  "/assets/realisations/visites-10.webp": {
+    "480": "/assets/fast/328d63ed1be175-480.webp",
+    "900": "/assets/fast/328d63ed1be175-900.webp"
+  },
+  "/assets/WhatsApp-Image-2022-12-22-at-13.09.04-435x326.jpeg": {
+    "480": "/assets/fast/3784238d457ddc-480.webp"
+  },
+  "/assets/WhatsApp-Image-2022-12-22-at-13.09.03-435x326.jpeg": {
+    "480": "/assets/fast/dd086c0fa208f6-480.webp"
+  },
+  "/assets/WhatsApp-Image-2022-12-22-at-13.09.05-435x326.jpeg": {
+    "480": "/assets/fast/a8d7de180ba026-480.webp"
+  },
+  "/assets/hero-equipe.webp": {
+    "480": "/assets/fast/ce68b4a7b57c8a-480.webp"
+  },
+  "/assets/1402152_2_frei-1024x973.jpg": {
+    "480": "/assets/fast/7b4f4ad32891a4-480.webp"
+  },
+  "/assets/Local-chaufferie2.jpg": {
+    "480": "/assets/fast/4262d9dbb3e161-480.webp",
+    "900": "/assets/fast/4262d9dbb3e161-900.webp"
+  },
+  "/assets/1402210_frei-1-1024x1024.jpg": {
+    "480": "/assets/fast/f98c93f36fa593-480.webp",
+    "900": "/assets/fast/f98c93f36fa593-900.webp"
+  },
+  "/assets/hero-heating.webp": {
+    "480": "/assets/fast/d77f000c638348-480.webp"
+  },
+  "/assets/hero-television.webp": {
+    "480": "/assets/fast/01f16719749f2f-480.webp",
+    "900": "/assets/fast/01f16719749f2f-900.webp"
+  },
+  "/assets/smart-home.jpg": {
+    "480": "/assets/fast/1696509d93fc12-480.webp",
+    "900": "/assets/fast/1696509d93fc12-900.webp"
+  },
+  "/assets/hero-confidentialite.webp": {
+    "480": "/assets/fast/0398c590258e1b-480.webp"
+  }
+}

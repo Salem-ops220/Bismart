@@ -1,18 +1,21 @@
+import { pageHero } from './page-hero.mjs';
 const WHATSAPP_NUM = '21692444736';
 const waHref = (text) => `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(text)}`;
-const waIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3a8.5 8.5 0 1 1 15.7-4.4Z"/><path d="M9.4 8.8c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.6.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.3 2.5 1 3 .8 3.5.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.4l-1.8-.9c-.3-.1-.5-.1-.7.2l-.7.9c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-.8-1.8Z"/></svg>';
+export const waIcon = '<svg class="wa-mark" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" stroke="none" aria-hidden="true"><path fill-rule="evenodd" d="M12.06.8a11.1 11.1 0 0 0-9.62 16.64L.85 23.25l5.96-1.56A11.1 11.1 0 1 0 12.06.8Zm0 1.95a9.15 9.15 0 1 1-4.64 17.04l-.34-.2-3.46.91.92-3.37-.22-.36a9.15 9.15 0 0 1 7.74-14.02Z"/><path d="M8.7 6.7c-.18-.42-.38-.44-.74-.44h-.59c-.33 0-.63.12-.89.41-.39.42-1.21 1.26-1.21 2.95 0 1.74 1.26 3.41 1.44 3.65.18.24 2.47 3.79 6.04 5.18 2.99 1.17 3.6.91 4.25.85.66-.06 2.1-.86 2.39-1.69.29-.82.29-1.53.2-1.68-.09-.15-.32-.24-.68-.41l-2.45-1.17c-.38-.18-.63-.27-.89.12l-1.12 1.39c-.2.23-.42.26-.77.08a9.59 9.59 0 0 1-2.88-1.78 10.69 10.69 0 0 1-2-2.49c-.19-.34-.01-.53.15-.72.42-.47.93-1.05 1.02-1.35.07-.19.03-.38-.06-.56Z" transform="translate(1.48 1.04) scale(.86)"/></svg>';
 
 const homePartnerData = [
   { name: 'Oventrop', country: 'Allemagne', flag: 'de', meta: 'Vannes & Régulation', logo: 'OV_Logo_Claim.jpg' },
-  { name: 'Pettinaroli', country: 'Italie', flag: 'it', meta: 'Équilibrage & PICV', logo: null },
+  { name: 'Pettinaroli', country: 'Italie', flag: 'it', meta: 'Équilibrage & PICV', logo: 'pettinaroli/logo.png' },
   { name: 'Cordivari', country: 'Italie', flag: 'it', meta: 'Ballons & Thermique', logo: 'cordivari-1024x202.png' },
   { name: 'Cosmosolar', country: 'Grèce', flag: 'gr', meta: 'Capteurs Solaires', logo: 'cosmosolarf.png' },
   { name: 'Viessmann', country: 'Allemagne', flag: 'de', meta: 'Systèmes Thermiques', logo: 'img-logo.jpeg' }
 ];
 
-export function renderSchematicSection({ products, icon, onlySystem = null }) {
+import { readFileSync } from 'node:fs';
+const explorerTemplate=readFileSync(new URL('./scripts/hydraulic-explorer.html',import.meta.url),'utf8');
+
+export function hydraulicCircuits(products) {
   const byId = new Map(products.map(p => [p.id, p]));
-  const imgSrc = (p) => String(p.imageFile).startsWith('/') ? p.imageFile : '/assets/' + encodeURIComponent(p.imageFile.split('/').pop());
   const allSystems = [
     {
       id: 'surface',
@@ -85,7 +88,7 @@ export function renderSchematicSection({ products, icon, onlySystem = null }) {
         { num: 1, x: 38, y: 31, id: 'regumat-s-130-stations-pour-circuits-de-chauffage-direct', short: 'Station Regumat S-130', role: 'Module hydraulique pré-assemblé pour alimenter un circuit de chauffage direct avec robinets d’isolement et thermomètres.' },
         { num: 2, x: 58, y: 31, id: 'regumat-m-130-stations-pour-circuits-de-chauffage-melange', short: 'Station Regumat M-130', role: 'Station avec vanne mélangeuse 3 voies pour réguler la température d’un circuit secondaire (plancher ou radiateurs).' },
         { num: 3, x: 48, y: 69, id: 'hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition', short: 'Collecteur HydroFixx', role: 'Combine bouteille de découplage hydraulique et bloc de répartition pour équilibrer le primaire et les départs multiples.' },
-        { num: 4, x: 78, y: 38, id: 'cocon-qtz', short: 'Vanne PICV Cocon QTZ', role: 'Vanne de régulation et d’équilibrage automatique indépendante de la pression pour garantir le débit exact sur chaque zone.' },
+        { num: 4, x: 78, y: 38, id: 'cocon-qtz', short: 'Vanne PICV Cocon QTZ', role: 'Vanne de régulation indépendante de la pression. Elle limite le débit de la branche à la valeur préréglée dans sa plage de fonctionnement.' },
         { num: 5, x: 18, y: 64, id: 'ballon-e-c-s', short: 'Ballon ECS Cordivari BOLLY® 1 ST', role: 'Ballon d’eau chaude sanitaire à échangeur performant pour stocker et distribuer l’ECS en résidentiel ou tertiaire.' }
       ],
       svg: `
@@ -131,111 +134,54 @@ export function renderSchematicSection({ products, icon, onlySystem = null }) {
         </svg>`
     }
   ];
-  const systems = onlySystem ? allSystems.filter(s => s.id === onlySystem) : allSystems;
+  return ['chaufferie','surface'].map(id=>{
+    const system=allSystems.find(s=>s.id===id);
+    const parts=system.hotspots.map(({id,short:title,role})=>{
+      const p=byId.get(id);
+      if(!p)throw Error('Missing circuit product: '+id);
+      const list=p.variants.filter(v=>v.status!=='needs-review');
+      const titles={materials:'Matière',dimensions:'Dimensions',connections:'Raccordement'};
+      const specs=Object.keys(Object.assign({},...list.map(v=>v.attributes))).map(key=>{
+        const vals=[...new Set(list.flatMap(v=>v.attributes?.[key]||[]))];
+        return [titles[key]||key,vals.slice(0,6).join(' · ')+(vals.length>6?' …':'')];
+      });
+      return {title,role,id,brand:p.brand,photo:p.imageFile,specs:specs.slice(0,3),refs:list.map(v=>v.reference),pdf:p.documents.find(d=>d.status==='family-matched')?.file};
+    });
+    return {svg:system.svg,parts};
+  });
+}
 
-  const panels = systems.map((sys, sysIdx) => {
-    const items = sys.hotspots.map((spot, idx) => {
-      const p = byId.get(spot.id);
-      if (!p) return null;
-      const validCount = p.variants.filter(v => v.status !== 'needs-review').length;
-      return { ...spot, p, validCount, img: imgSrc(p), active: idx === 0 };
-    }).filter(Boolean);
-
-    const pins = items.map(item => `
-      <button type="button" class="hm-hotspot${item.active ? ' is-active' : ''}" style="left:${item.x}%;top:${item.y}%" data-hotspot="${item.num}" aria-pressed="${item.active}" aria-label="${item.num}. ${item.short}">
-        <span>${item.num}</span>
-      </button>`).join('');
-
-    const cards = items.map(item => `
-      <div class="hm-inspector-card" data-inspector-panel="${item.num}"${item.active ? '' : ' hidden'}>
-        <div class="hm-inspector-top">
-          <div class="hm-inspector-photo"><img src="${item.img}" alt="${item.p.name}" width="120" height="100" loading="lazy"></div>
-          <div>
-            <span class="hm-inspector-kicker">Étape 0${item.num} · ${item.p.brand || 'Bismart'}</span>
-            <h3>${item.short}</h3>
-            <p class="hm-inspector-meta">${item.validCount} référence${item.validCount === 1 ? '' : 's'} au catalogue${item.p.datasheet ? ' · Fiche PDF fabricant' : ''}</p>
-          </div>
-        </div>
-        <p class="hm-inspector-role">${item.role}</p>
-        <div class="hm-inspector-actions">
-          <a class="btn small" href="/produits/${item.p.id}/">Voir la fiche produit</a>
-          ${item.p.datasheet ? `<a class="btn secondary small" href="${item.p.datasheet}" target="_blank" rel="noopener">${icon('file')}PDF</a>` : ''}
-          <button type="button" class="btn secondary small" data-add="${item.p.id}">${icon('plus')}Devis</button>
-        </div>
-      </div>`).join('');
-
-    const stepList = items.map(item => `
-      <button type="button" class="hm-step-pill${item.active ? ' is-active' : ''}" data-hotspot="${item.num}" aria-pressed="${item.active}">
-        <b>0${item.num}</b><span>${item.short}</span>
-      </button>`).join('');
-
-    return `
-      <div class="hm-schematic-panel" data-schematic-panel="${sys.id}"${sysIdx === 0 ? '' : ' hidden'}>
-        <div class="hm-schematic-grid">
-          <div class="hm-schematic-stage">
-            <div class="hm-schematic-bar">
-              <span class="hm-schematic-badge">${sys.badge}</span>
-              <span class="hm-schematic-legend"><i class="hot"></i>Départ chaud <i class="cold"></i>Retour</span>
-            </div>
-            <div class="hm-schematic-canvas">
-              ${sys.svg}
-              ${pins}
-            </div>
-            <p class="hm-schematic-tip">${sys.subtitle}</p>
-          </div>
-          <div class="hm-inspector">
-            ${cards}
-            <div class="hm-step-list" aria-label="Composants du schéma">${stepList}</div>
-          </div>
-        </div>
-      </div>`;
-  }).join('');
-
-  return `
-    <section class="hm-schematic-section st-bg-cad" id="schema-systeme" data-schematic data-reveal>
-      <div class="wrap">
-        <div class="hm-schematic-head">
-          <div>
-            <span class="st-eyebrow">Schéma interactif</span>
-            <h2>Visualisez chaque composant dans son circuit.</h2>
-            <span class="st-bar" aria-hidden="true"></span>
-          </div>
-          ${systems.length > 1 ? `<div class="hm-schematic-tabs" role="tablist" aria-label="Choisir un circuit thermique">
-            ${systems.map((s, i) => `<button type="button" role="tab" aria-selected="${i === 0}" data-schematic-tab="${s.id}">${s.label}</button>`).join('')}
-          </div>` : ''}
-        </div>
-        ${panels}
-      </div>
-    </section>`;
+export function renderSchematicSection({products,onlySystem='chaufferie'}) {
+  const circuits=JSON.stringify(hydraulicCircuits(products)).replaceAll('<','\\u003c');
+  return `<section id="schema-systeme" class="hydraulic-section" aria-label="Schémas interactifs">
+    <div class="wrap">
+      <bismart-explorer data-system="${onlySystem}">
+        <h2 slot="heading">Explorer les circuits<span>.</span></h2>
+        <template>${explorerTemplate}</template>
+        <script type="application/json" class="circuits">${circuits}</script>
+        <noscript>Activez JavaScript pour explorer les circuits ou <a href="/catalogue/">consultez le catalogue</a>.</noscript>
+      </bismart-explorer>
+    </div>
+  </section>`;
 }
 
 export function tradeHome({ cats, products, card, icon, partners, cta }) {
-  const variantCount = products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
-  const appPhotos = {
-    surface: 'underfloor.webp',
-    chaufferie: 'boiler-room.webp',
-    regulation: 'Regulation-et-Equilibrage1.jpg',
-    solaire: 'solaire.jpg'
-  };
-  const applications = Object.entries(cats).map(([id, category]) => {
-    const count = products.filter(p => p.category === id).length;
-    return `
-    <article class="hm-app-card">
-      <a class="hm-app-media" href="/solutions/${id}/" aria-label="Découvrir ${category.short}">
-        <img src="/assets/${appPhotos[id] || category.image}" alt="${category.short}" width="420" height="280" loading="lazy">
-        <span class="hm-app-count">${count} famille${count > 1 ? 's' : ''}</span>
-      </a>
-      <div class="hm-app-body">
-        <span class="hm-app-kicker">${category.kicker}</span>
-        <h3><a href="/solutions/${id}/">${category.short}</a></h3>
-        <p>${category.desc}</p>
-        <div class="hm-app-links">
-          <a class="text-link" href="/solutions/${id}/">Découvrir</a>
-          <a class="hm-app-cat" href="/catalogue/?categorie=${id}">Catalogue →</a>
-        </div>
-      </div>
-    </article>`;
-  }).join('');
+  const scenes = [
+    ['bismart-salon-1080p50.webp','Stand Bismart au salon — présentation des équipements de régulation et de chauffage'],
+    ['boiler-room.webp','Chaufferie avec collecteur de distribution'],
+    ['plancher-villa.webp','Pose des tubes de plancher chauffant']
+  ];
+  const applications = [
+    ['regulation','bis-vannes.webp'],
+    ['chaufferie','catalogue-chaufferie.webp'],
+    ['surface','plancher-villa.webp'],
+    ['solaire','bis-solaire.webp']
+  ].map(([id,photo]) => `
+    <a class="domain domain-${id}" href="/solutions/${id}/">
+      <img src="/assets/${photo}" alt="" loading="lazy">
+      <h3>${cats[id].short}</h3>
+      <span aria-hidden="true">↗</span>
+    </a>`).join('');
 
   const byId = new Map(products.map(p => [p.id, p]));
   const pickList = (ids, fallbackCat) => {
@@ -249,7 +195,7 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
     return picked.slice(0, 4);
   };
   const showcaseTabs = [
-    { id: 'phares', label: 'Phares', href: '/catalogue/', ctaLabel: `Catalogue complet (${products.length})`, items: pickList(['copert-et-copex-tubes-plastiques', 'regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'cocon-qtz', 'pettinaroli-91']) },
+    { id: 'phares', label: 'Phares', href: '/catalogue/', ctaLabel: `Catalogue complet (${products.length})`, items: pickList(['cocon-qtz', 'robinet-dequilibrage-hydrocontrol-vtr', 'regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'regufloor-stations-de-regulation-pour-surfaces-chauffantes']) },
     { id: 'surface', label: 'Surface chauffante', href: '/catalogue/?categorie=surface', ctaLabel: `Voir toute la surface chauffante (${products.filter(p => p.category === 'surface').length})`, items: pickList(['copert-et-copex-tubes-plastiques', 'cofloor-systeme-de-dalle-a-plots', 'regufloor-stations-de-regulation-pour-surfaces-chauffantes', 'unibox-e-rtl-regulation-de-la-temperature-de-retour'], 'surface') },
     { id: 'chaufferie', label: 'Local chaufferie', href: '/catalogue/?categorie=chaufferie', ctaLabel: `Voir tout le local chaufferie (${products.filter(p => p.category === 'chaufferie').length})`, items: pickList(['regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'regumat-m-130-stations-pour-circuits-de-chauffage-melange', 'hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition', 'regumat-blocs-de-repartition'], 'chaufferie') },
     { id: 'regulation', label: 'Régulation', href: '/catalogue/?categorie=regulation', ctaLabel: `Voir toute la régulation (${products.filter(p => p.category === 'regulation').length})`, items: pickList(['cocon-qtz', 'pettinaroli-91', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation') },
@@ -267,127 +213,102 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
       <span><span class="st-country-flag flag-${partner.flag}" aria-hidden="true"></span> ${partner.country} · ${partner.meta}</span>
       ${count ? `<b>${count} gammes au catalogue →</b>` : '<small>Sur consultation</small>'}`;
     return `<li${duplicate ? ' aria-hidden="true"' : ''}>${count
-      ? `<a class="st-partner-box" href="/catalogue/?marque=${encodeURIComponent(partner.name)}"${duplicate ? ' tabindex="-1"' : ''}>${inner}</a>`
-      : `<div class="st-partner-box">${inner}</div>`}</li>`;
+      ? `<a class="st-partner-box" href="/catalogue/?marque=${encodeURIComponent(partner.name)}" aria-label="Voir le catalogue ${partner.name}"${duplicate ? ' tabindex="-1"' : ''}>${inner}</a>`
+      : `<a class="st-partner-box" href="/contact/#quote-form" aria-label="${partner.name} — Demander un devis" title="${partner.name} sur consultation · Demander un devis">${inner}</a>`}</li>`;
   };
-  const verifiedIcon = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3Zm-1.1 13.5-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6Z" fill="currentColor"/></svg>';
 
   return `
-    <section class="trade-hero">
-      <img class="trade-photo" src="/assets/underfloor.webp" alt="Pose d’un circuit de chauffage sur une dalle à plots" width="800" height="445" fetchpriority="high">
-      <div class="st-hero-dots" aria-hidden="true"></div>
-      <svg class="trade-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 560" aria-hidden="true">
-        <defs>
-          <linearGradient id="hmHeroHot" x1="0%" x2="100%" y1="0%" y2="0%">
-            <stop offset="0%" stop-color="#e26921" stop-opacity="0"/>
-            <stop offset="30%" stop-color="#e26921" stop-opacity="0.85"/>
-            <stop offset="70%" stop-color="#ffae71" stop-opacity="0.95"/>
-            <stop offset="100%" stop-color="#e26921" stop-opacity="0.15"/>
-          </linearGradient>
-          <linearGradient id="hmHeroCold" x1="0%" x2="100%" y1="0%" y2="0%">
-            <stop offset="0%" stop-color="#0088cc" stop-opacity="0.1"/>
-            <stop offset="30%" stop-color="#0088cc" stop-opacity="0.85"/>
-            <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.85"/>
-            <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <path d="M-40,440 L480,440 L540,380 L1480,380" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="2"/>
-        <path d="M-40,462 L492,462 L552,402 L1480,402" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="2"/>
-        <path class="hydraulic-flow-hot" d="M-40,440 L480,440 L540,380 L1480,380" fill="none" stroke="url(#hmHeroHot)" stroke-width="2.5" stroke-linecap="round"/>
-        <path class="hydraulic-flow-cold" d="M-40,462 L492,462 L552,402 L1480,402" fill="none" stroke="url(#hmHeroCold)" stroke-width="2.5" stroke-linecap="round"/>
-      </svg>
-      <div class="wrap trade-hero-inner hm-hero-grid">
-        <div class="trade-copy">
-          <p class="st-status-chip"><span class="st-ping-dot"></span><span>Nouvelle Ariana · Tunisie</span></p>
-          <h1>Chauffage, régulation<br>et <em>hydraulique.</em></h1>
-          <p class="trade-lead">Retrouvez les équipements, références et fiches fabricant pour dimensionner, installer et équilibrer vos circuits en Tunisie.</p>
-          <form action="/catalogue/" role="search" class="trade-search">
-            <label for="quick-reference">Rechercher dans le catalogue technique</label>
-            <div>${icon('search')}<input id="quick-reference" name="recherche" type="search" placeholder="Produit, série ou référence (ex. Cocon QTZ, 1060208, DN 25)" autocomplete="off"><button type="submit">Rechercher</button></div>
-          </form>
-          <div class="trade-quick-chips" aria-label="Accès rapides professionnels">
-            <span>Accès pro :</span>
-            <a href="/catalogue/?marque=Oventrop">Oventrop</a>
-            <a href="/catalogue/?marque=Pettinaroli">Pettinaroli</a>
-            <a href="/catalogue/?marque=Cordivari">Cordivari</a>
-            <a href="/documentation/">Fiches PDF</a>
-            <a href="#schema-systeme">Schémas interactifs</a>
-          </div>
-          <div class="trade-hero-foot">
-            <a class="floor-entry" href="/solutions/surface/">Préparer mon projet de plancher chauffant →</a>
-            <a class="trade-wa-inline" href="${waHref('Bonjour Bismart, je souhaite un conseil technique ou un devis pour mon projet.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp direct</span></a>
+    <section class="intro-bis" aria-label="Solutions thermiques">
+      <div class="bis-photos">
+        ${scenes.map(([src,alt],i)=>`<img src="/assets/${src}" alt="${alt}" ${i?'hidden':'fetchpriority="high"'}>`).join('')}
+        <video class="bis-film" muted loop playsinline preload="none" aria-hidden="true">
+          <source src="/assets/bismart-loop-mobile.mp4" media="(max-width: 760px)" type="video/mp4">
+          <source src="/assets/bismart-loop-1440.mp4" media="(max-width: 1599px)" type="video/mp4">
+          <source src="/assets/bismart-loop-hd.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wrap bis-stage">
+        <div class="bis-copy">
+          <p class="bis-kicker">Génie thermique &nbsp;/&nbsp; Tunisie</p>
+          <h1>La maîtrise du débit.<br><em>La précision du confort.</em></h1>
+          <p>Régulation hydraulique, équilibrage et chauffage en Tunisie.</p>
+          <div class="bis-actions">
+            <a href="#expertises">Nos solutions <span aria-hidden="true">→</span></a>
+            <a href="/contact/#quote-form">Étudier mon projet</a>
           </div>
         </div>
-        <div class="st-hero-badge-wrap hm-hero-card-wrap">
-          <aside class="st-frosted-card" aria-label="Spécifications du catalogue Bismart">
-            <div class="st-frosted-top">
-              <span>Catalogue Technique</span>
-              <span class="st-verified">${verifiedIcon}</span>
-            </div>
-            <div class="st-frosted-stats">
-              <div><strong>${products.length}</strong><span>Gammes actives</span></div>
-              <div><strong class="accent">${variantCount}</strong><span>Références vérifiées</span></div>
-            </div>
-            <div class="st-flow-meter">
-              <div class="st-flow-labels">
-                <span class="hot"><i></i>Départ 45°C</span>
-                <span class="cold"><i></i>Retour 35°C</span>
-              </div>
-              <div class="st-flow-bar"><span class="hot"></span><span class="cold"></span></div>
-              <small>Filtres DN / PN · Fiches PDF fabricant</small>
-            </div>
-            <a class="hm-frosted-link" href="/catalogue/">Ouvrir le catalogue complet →</a>
-          </aside>
+        <div class="bis-gallery">
+          <span class="sr-only" aria-live="polite">${scenes[0][1]}</span>
+          <button type="button" class="bis-watch" aria-haspopup="dialog" aria-controls="bis-screen" aria-label="Voir le film avec le son en plein écran">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1.5 14 8 3 14.5Z"/></svg>
+            Voir le film <time datetime="PT41S">0:41</time>
+          </button>
+          <button type="button" class="bis-play" aria-label="Lire la vidéo d’arrière-plan" hidden></button>
+          <button type="button" aria-label="Photo précédente">‹</button>
+          <button type="button" aria-label="Photo suivante">›</button>
         </div>
       </div>
     </section>
-
-    <section class="application-section wrap" data-reveal>
+    <dialog id="bis-screen" aria-label="Qui est Bismart ?">
+      <video controls playsinline preload="none" data-src="/assets/bismart-film.mp4" aria-label="Qui est Bismart ?"></video>
+      <button type="button" aria-label="Fermer le film" autofocus>×</button>
+    </dialog>
+    <div class="bis-tools">
+      <form class="wrap bis-search" action="/catalogue/" role="search">
+        <label class="sr-only" for="quick-reference">Rechercher dans le catalogue</label>
+        <div>${icon('search')}<input id="quick-reference" type="search" name="recherche" placeholder="Produit, réf. ou DN" autocomplete="off"><button aria-label="Rechercher"><span>Rechercher</span><b aria-hidden="true">→</b></button></div>
+      </form>
+    </div>
+    <ul class="wrap bis-brands" aria-label="Nos marques">
+      ${homePartnerData.map(p => renderHomePartner(p, false)).join('')}
+    </ul>
+    <section class="application-section wrap" id="expertises">
       <div class="trade-heading">
+        <div><span class="st-eyebrow">Nos solutions</span><h2>Nos domaines d’expertise</h2></div>
+        <a class="text-link" href="/solutions/">Toutes les solutions ↗</a>
+      </div>
+      <div class="domains">${applications}</div>
+    </section>
+    <section class="circuit-band">
+      <div class="wrap circuit-inner">
         <div>
-          <span class="st-eyebrow">Quatre univers techniques</span>
-          <h2>Nos applications</h2>
-          <span class="st-bar" aria-hidden="true"></span>
+          <span class="st-eyebrow light">Schéma interactif</span>
+          <h2>Explorez le circuit hydraulique.</h2>
+          <a class="btn" href="#schema-systeme">Explorer le schéma ↗</a>
         </div>
-        <a class="text-link" href="/solutions/">Toutes les solutions</a>
+        <div class="circuit-map">
+          <svg viewBox="0 0 660 200" fill="none" stroke="#e3eaf0" stroke-width="2" aria-hidden="true">
+            <g stroke="#ffffff35" stroke-width="1" stroke-dasharray="4 5">
+              <circle cx="95" cy="105" r="87"/><circle cx="395" cy="100" r="90"/>
+              <path d="M0 88H660M0 153H660M94 4V198M395 0V200M575 0V200"/>
+            </g>
+            <path stroke="#ff694b" stroke-width="5" d="M143 88H556"/>
+            <path stroke="#36a8ed" stroke-width="5" d="M556 153H143"/>
+            <path stroke="#ff694b" stroke-width="4" d="m191 81 10 7-10 7m289-14 10 7-10 7"/>
+            <path stroke="#36a8ed" stroke-width="4" d="m310 146-10 7 10 7m160-14-10 7 10 7"/>
+            <g fill="#101820">
+              <rect x="46" y="34" width="97" height="143" rx="10"/>
+              <path d="M81 34V17h27v17M46 138h97M56 46h77v80H56zM78 177v10m32-10v10"/>
+              <circle cx="94" cy="157" r="6"/>
+              <path d="M94 68c3 13-14 14-12 28s25 15 25-1c0-9-6-19-13-27Z"/>
+              <circle cx="250" cy="88" r="19"/><path d="M241 74v28l24-14Z"/>
+              <path d="M370 74v28l50-28v28Z M395 88V60"/>
+              <rect x="375" y="31" width="40" height="29" rx="6"/>
+              <path d="M375 49h40M358 77v22m74-22v22M546 77v22m0 43v22"/>
+              ${Array.from({length:7},(_,i)=>`<rect x="${556+13*i}" y="64" width="12" height="110" rx="5"/>`).join('')}
+            </g>
+          </svg>
+          ${['Station de chauffage','Vanne de régulation','Circuit mélangé'].map((name,i)=>`<a href="#schema-systeme" data-part="${[1,4,2][i]}" aria-label="${name}" title="${name}">${i+1}</a>`).join('')}
+        </div>
       </div>
-      <div class="hm-apps-grid" data-reveal-stagger>${applications}</div>
     </section>
-
     ${renderSchematicSection({ products, icon })}
-
-    <section class="trade-about" data-reveal>
-      <div class="wrap trade-about-grid">
-        <div class="trade-about-media">
-          <img src="/assets/showroom-bismart.webp" alt="Façade et showroom Bismart au 32 Avenue Habib Bourguiba, Nouvelle Ariana" width="912" height="686" loading="lazy">
-          <div class="trade-showroom-badge">
-            ${icon('pin')}
-            <span><strong>Showroom Bismart</strong> · 32 Av. Habib Bourguiba, Nouvelle Ariana</span>
-          </div>
-        </div>
-        <div class="trade-about-copy">
-          <span class="st-eyebrow">Showroom &amp; expertise locale</span>
-          <h2>Des solutions complètes, un accompagnement de terrain en Tunisie.</h2>
-          <span class="st-bar" aria-hidden="true"></span>
-          <p>Depuis notre agence de <strong>Nouvelle Ariana</strong>, Bismart accompagne les installateurs, bureaux d’études et maîtres d’ouvrage dans le choix d’équipements européens fiables pour le chauffage, la régulation hydraulique et le solaire thermique.</p>
-          <ul class="st-checks">
-            <li><span class="chk hot">✓</span><span>Catalogue technique vérifié avec filtres DN, PN, matières et fiches PDF</span></li>
-            <li><span class="chk cold">✓</span><span>Devis préparé en ligne par e-mail ou envoyé directement sur WhatsApp</span></li>
-          </ul>
-          <div class="trade-about-actions">
-            <a class="st-pill-btn solid" href="/contact/"><span class="st-dash"></span><span>Demander un devis</span></a>
-            <a class="st-pill-btn whatsapp" href="${waHref('Bonjour Bismart, je souhaite échanger avec votre équipe technique.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp</span></a>
-            <a class="text-link" href="/a-propos/">Découvrir notre expertise</a>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <section class="featured-section" data-showcase data-reveal><div class="wrap">
       <div class="showcase-head">
         <div>
-          <span class="st-eyebrow">Gammes phares par univers</span>
-          <h2>Sélection de produits</h2>
+          
+          <h2>Produits phares</h2>
           <span class="st-bar" aria-hidden="true"></span>
         </div>
         <a class="text-link showcase-all-link" href="/catalogue/" data-showcase-cta>Catalogue complet (${products.length})</a>
@@ -426,27 +347,34 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
       </div>
     </section>
 
+    <section class="trade-about" data-reveal>
+      <div class="wrap trade-about-grid">
+        <div class="trade-about-media">
+          <img src="/assets/showroom-bismart.webp" alt="Façade et showroom Bismart au 32 Avenue Habib Bourguiba, Nouvelle Ariana" width="912" height="686" loading="lazy">
+          <div class="trade-showroom-badge">
+            ${icon('pin')}
+            <span><strong>Showroom Bismart</strong> · 32 Av. Habib Bourguiba, Nouvelle Ariana</span>
+          </div>
+        </div>
+        <div class="trade-about-copy">
+          <span class="st-eyebrow">Showroom &amp; expertise locale</span>
+          <h2>Un conseil technique pour équilibrer vos réseaux de chauffage.</h2>
+          <span class="st-bar" aria-hidden="true"></span>
+          <p>Depuis notre agence de <strong>Nouvelle Ariana</strong>, Bismart accompagne les installateurs, bureaux d’études et maîtres d’ouvrage dans le choix d’équipements européens fiables pour le chauffage, la régulation hydraulique et le solaire thermique.</p>
+          <ul class="st-checks">
+            <li><span class="chk hot">✓</span><span>Catalogue technique vérifié avec filtres DN, PN, matières et fiches PDF</span></li>
+            <li><span class="chk cold">✓</span><span>Devis préparé en ligne par e-mail ou envoyé directement sur WhatsApp</span></li>
+          </ul>
+          <div class="trade-about-actions">
+            <a class="st-pill-btn solid" href="/contact/#quote-form"><span class="st-dash"></span><span>Demander un devis</span></a>
+            <a class="st-pill-btn whatsapp" href="${waHref('Bonjour Bismart, je souhaite échanger avec votre équipe technique.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp</span></a>
+            <a class="text-link" href="/a-propos/">Découvrir notre expertise</a>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="hm-partners-section" data-reveal>
       <div class="wrap">
-        <div class="trade-heading">
-          <div>
-            <span class="st-eyebrow">Garantie européenne</span>
-            <h2>Nos partenaires industriels</h2>
-            <span class="st-bar" aria-hidden="true"></span>
-          </div>
-          <a class="text-link" href="/catalogue/">Explorer par marque</a>
-        </div>
-        <div class="st-carousel st-partners-carousel" data-carousel role="region" aria-label="Marques partenaires">
-          <button class="st-carousel-btn prev" type="button" aria-label="Marques précédentes" data-carousel-prev>‹</button>
-          <div class="st-marquee-wrap" data-carousel-viewport>
-            <ul class="st-marquee-track" data-carousel-track>
-              ${homePartnerData.map(p => renderHomePartner(p, false)).join('')}
-              ${homePartnerData.map(p => renderHomePartner(p, true)).join('')}
-            </ul>
-          </div>
-          <button class="st-carousel-btn next" type="button" aria-label="Marques suivantes" data-carousel-next>›</button>
-        </div>
-
         <div class="st-cta-card hm-cta-card">
           <div class="st-cta-dots" aria-hidden="true"></div>
           <svg class="st-cta-rings" viewBox="0 0 200 200" aria-hidden="true">
@@ -460,7 +388,7 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
               <p>Une référence à vérifier, un circuit à dimensionner ou un devis rapide ? Échangez directement avec notre équipe par formulaire, téléphone ou WhatsApp.</p>
             </div>
             <div class="st-cta-btns">
-              <a class="st-pill-btn solid" href="/contact/"><span class="st-dash"></span><span>Demander un devis</span></a>
+              <a class="st-pill-btn solid" href="/contact/#quote-form"><span class="st-dash"></span><span>Demander un devis</span></a>
               <a class="st-pill-btn whatsapp" href="${waHref('Bonjour Bismart, je souhaite un conseil ou un devis pour mon projet.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp direct</span></a>
               <a class="st-pill-btn dark-outline" href="tel:+21671718323">${icon('phone')}<span>+216 71 718 323</span></a>
             </div>
@@ -532,47 +460,15 @@ const BISMART_MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${BIS
 const BISMART_MAPS_EMBED = `https://maps.google.com/maps?q=${BISMART_LAT},${BISMART_LNG}&z=16&hl=fr&output=embed`;
 
 export function contactPage({ icon, breadcrumb, faq }) {
-  const verifiedIcon = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3Zm-1.1 13.5-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6Z" fill="currentColor"/></svg>';
   return `
-    <section class="sol-hero ct-hero">
-      <img class="sol-hero-photo" src="/assets/showroom-bismart.webp" alt="Showroom Bismart au 32 Avenue Habib Bourguiba, Nouvelle Ariana" width="912" height="686" fetchpriority="high">
-      <div class="sol-hero-scrim" aria-hidden="true"></div>
-      <div class="st-hero-dots" aria-hidden="true"></div>
-      <svg class="trade-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 460" aria-hidden="true">
-        <defs>
-          <linearGradient id="ctHot" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#e26921" stop-opacity="0"/><stop offset="40%" stop-color="#ec772e" stop-opacity=".85"/><stop offset="100%" stop-color="#ffae71" stop-opacity=".15"/></linearGradient>
-          <linearGradient id="ctCold" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0088cc" stop-opacity=".1"/><stop offset="50%" stop-color="#38bdf8" stop-opacity=".8"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path class="hydraulic-flow-hot" d="M-40,360 L460,360 L520,300 L1480,300" fill="none" stroke="url(#ctHot)" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="hydraulic-flow-cold" d="M-40,382 L472,382 L532,322 L1480,322" fill="none" stroke="url(#ctCold)" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-      <div class="wrap sol-hero-grid">
-        <div class="sol-hero-copy">
-          ${breadcrumb([['Contact & devis']])}
-          <p class="st-status-chip"><span class="st-ping-dot"></span><span>Showroom &amp; Agence Technique · Nouvelle Ariana</span></p>
-          <h1>Parlons de votre <span>projet.</span></h1>
-          <p class="trade-lead">Une référence à confirmer, un devis à chiffrer ou un plan à étudier ? Préparez votre sélection ci-dessous ou contactez-nous directement par WhatsApp, téléphone ou e-mail.</p>
-          <div class="sol-hero-actions">
+    ${pageHero('contact', breadcrumb([['Contact & devis']]),
+      'Parlons de votre<br><span>projet.</span>',
+      'Une référence à confirmer ou un devis à préparer ? Contactez notre équipe à Nouvelle Ariana.',
+      `<div class="sol-hero-actions">
             <a class="st-pill-btn solid" href="#quote-form"><span class="st-dash"></span><span>Préparer mon devis</span></a>
             <a class="st-pill-btn whatsapp" href="${waHref('Bonjour Bismart, je souhaite un conseil technique ou un devis pour mon projet.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp direct</span></a>
             <a class="st-pill-btn ghost" href="#localisation-bismart"><span class="st-dash"></span><span>Voir la carte</span></a>
-          </div>
-        </div>
-        <aside class="st-frosted-card sol-hero-card" aria-label="Coordonnées directes Bismart">
-          <div class="st-frosted-top">
-            <span>Agence Nouvelle Ariana</span>
-            <span class="st-verified">${verifiedIcon}</span>
-          </div>
-          <div class="ct-frosted-lines">
-            <div><small>Téléphone</small><strong>+216 71 718 323 · 92 444 736</strong></div>
-            <div><small>Devis &amp; Technique</small><strong>commercial@bismart.tn</strong></div>
-            <div><small>Adresse</small><strong>32 Av. Habib Bourguiba, Ariana 2080</strong></div>
-            <div><small>Disponibilité</small><strong>Réponse rapide · Devis &amp; conseil technique</strong></div>
-          </div>
-          <a class="hm-frosted-link" href="${BISMART_MAPS_LINK}" target="_blank" rel="noopener">Ouvrir l’itinéraire Google Maps ↗</a>
-        </aside>
-      </div>
-    </section>
+          </div><div class="field-count"><a href="${BISMART_MAPS_LINK}" target="_blank" rel="noopener">32 av. Habib Bourguiba · Itinéraire ↗</a></div>`)}
 
     <section class="ct-channels-strip">
       <div class="wrap ct-channels-grid">
@@ -607,41 +503,36 @@ export function contactPage({ icon, breadcrumb, faq }) {
       <div class="wrap ct-focus-wrap">
         <form class="quote-form ct-quote-card" id="quote-form">
           <div class="ct-form-head">
-            <span class="st-eyebrow">Devis &amp; conseil technique</span>
-            <h2>Préparer ma demande de devis</h2>
-            <span class="st-bar" aria-hidden="true"></span>
-            <p class="form-intro">Composez votre liste d’équipements avec quantités, indiquez votre téléphone ou e-mail, puis envoyez le récapitulatif en un clic sur WhatsApp ou par e-mail.</p>
-            <div class="ct-trust-row"><span>✓ Réponse rapide de notre équipe</span><span>✓ Téléphone ou e-mail au choix</span><span>✓ Devis sans engagement</span></div>
+            <h2>Demander un devis</h2>
+            <p class="form-intro">Ajoutez un produit ou décrivez votre projet, puis choisissez comment nous contacter.</p>
           </div>
-
           <div class="selection-box ct-selection-box">
             <div class="selection-box-head">
-              <h3><span class="ct-step-badge">1</span> Les produits de ma demande</h3>
-              <div class="ct-sel-actions" id="selection-export-actions" hidden>
-                <button type="button" class="btn secondary small" id="print-quote-btn" data-quote-print>${icon('file')}<span>Imprimer / PDF</span></button>
-                <button type="button" class="btn secondary small" id="export-csv-btn" data-quote-csv>Export CSV</button>
-                <a class="btn btn-whatsapp small" id="send-whatsapp-selection" href="${waHref('Bonjour Bismart, je souhaite un devis.')}" target="_blank" rel="noopener" hidden>${waIcon}<span>WhatsApp</span></a>
-              </div>
+              <h3>Mes produits</h3>
             </div>
 
             <div class="ct-quick-add">
               <label for="contact-quick-add" class="sr-only">Ajouter rapidement un produit ou une référence</label>
               ${icon('search')}
-              <input id="contact-quick-add" type="search" placeholder="Ajouter rapidement un produit ou une référence (ex. Cocon QTZ, 1060208)…" autocomplete="off">
+              <input id="contact-quick-add" type="search" placeholder="Rechercher un produit ou une référence…" autocomplete="off">
               <div class="ct-quick-results" id="contact-quick-results" hidden role="listbox" aria-label="Suggestions catalogue"></div>
             </div>
 
             <ul class="selected-list ct-selected-list" id="selected-products"></ul>
-            <p class="empty-selection">Aucun produit sélectionné pour le moment. Utilisez la barre ci-dessus, décrivez votre besoin ci-dessous ou <a class="text-link" href="/catalogue/">explorez le catalogue complet</a>.</p>
+            <p class="empty-selection" hidden></p>
           </div>
-
-          <div class="ct-step-heading"><span class="ct-step-badge">2</span> Votre profil et votre besoin</div>
-
-          <div class="ct-chip-group">
+          <div class="field full">
+            <label for="message">Votre projet <span id="message-hint"></span></label>
+            <textarea id="message" name="message" rows="2" maxlength="5000" aria-describedby="message-error" placeholder="Ex. Je souhaite équiper une villa de 120 m² à Ariana en plancher chauffant."></textarea>
+            <p class="ct-field-error" id="message-error" role="alert" hidden>Ajoutez un produit ou indiquez ce dont vous avez besoin.</p>
+          </div>
+          <details class="quote-extras">
+            <summary>Coordonnées et précisions <span>(facultatif)</span></summary>
+            <div class="ct-chip-group">
             <span class="ct-chip-label">Vous êtes</span>
-            <input type="hidden" id="profile" name="profile" value="Installateur / Plombier">
+            <input type="hidden" id="profile" name="profile" value="">
             <div class="ct-pills" role="group" aria-label="Votre profil professionnel">
-              <button type="button" data-profile-chip="Installateur / Plombier" aria-pressed="true">Installateur / Plombier</button>
+              <button type="button" data-profile-chip="Installateur / Plombier" aria-pressed="false">Installateur / Plombier</button>
               <button type="button" data-profile-chip="Bureau d’études / Architecte" aria-pressed="false">Bureau d’études / Architecte</button>
               <button type="button" data-profile-chip="Promoteur immobilier" aria-pressed="false">Promoteur immobilier</button>
               <button type="button" data-profile-chip="Particulier / Maître d’ouvrage" aria-pressed="false">Particulier</button>
@@ -649,7 +540,7 @@ export function contactPage({ icon, breadcrumb, faq }) {
           </div>
 
           <div class="ct-chip-group" id="need-group">
-            <span class="ct-chip-label">Solution recherchée *</span>
+            <span class="ct-chip-label">Solution recherchée</span>
             <select id="need" name="need" class="sr-only" tabindex="-1" aria-hidden="true"><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Régulation & équilibrage</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select>
             <div class="ct-pills" role="group" aria-label="Choisir une solution">
               <button type="button" data-need-chip="surface" aria-pressed="false">Surface chauffante</button>
@@ -661,38 +552,59 @@ export function contactPage({ icon, breadcrumb, faq }) {
             <p class="ct-field-error" id="need-error" role="alert" hidden>Veuillez sélectionner une solution recherchée.</p>
           </div>
 
-          <div class="ct-step-heading"><span class="ct-step-badge">3</span> Vos coordonnées et détails du projet</div>
+          
 
           <div class="form-grid">
-            <div class="field"><label for="name">Nom et prénom *</label><input id="name" name="name" autocomplete="name" required maxlength="120" placeholder="Ex. Ahmed Ben Ali"></div>
+            <div class="field"><label for="name">Nom et prénom</label><input id="name" name="name" autocomplete="name" maxlength="120" placeholder="Ex. Ahmed Ben Ali"></div>
             <div class="field"><label for="company">Entreprise / Cabinet <span>(facultatif)</span></label><input id="company" name="company" autocomplete="organization" maxlength="160" placeholder="Nom de votre société ou bureau d’études"></div>
-            <div class="field"><label for="phone">Téléphone / WhatsApp <span>(ou e-mail)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+216 …"></div>
-            <div class="field"><label for="email">Adresse e-mail <span>(ou téléphone)</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="180" placeholder="nom@entreprise.tn"></div>
-            <p class="ct-field-error field full" id="contact-way-error" role="alert" hidden>Indiquez au moins un numéro de téléphone/WhatsApp ou une adresse e-mail pour que nous puissions vous répondre.</p>
+            <div class="field"><label for="phone">Téléphone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+216 …"></div>
+            <div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="180" placeholder="nom@entreprise.tn"></div>
+            
             <div class="field full"><label for="location">Ville / Gouvernorat <span>(facultatif)</span></label><input id="location" name="location" autocomplete="address-level2" maxlength="120" placeholder="Ex. Tunis, Ariana, Sousse, Sfax…"></div>
-            <div class="field full"><label for="message" id="message-label">Décrivez votre projet <span id="message-hint">*</span></label><textarea id="message" name="message" maxlength="5000" placeholder="Type de bâtiment, surface approximative, équipements existants, références ou délais souhaités…"></textarea><p class="ct-field-error" id="message-error" role="alert" hidden>Décrivez brièvement votre projet (ou sélectionnez au moins un produit à l’étape 1).</p></div>
+            
+            </div>
+          </details>
+          <div class="quote-send">
+            <button type="submit" value="whatsapp" class="st-pill-btn whatsapp">${waIcon}<span>Continuer sur WhatsApp</span></button>
+            <button type="submit" value="email" class="st-pill-btn solid">${icon('mail')}<span>Continuer par e-mail</span></button>
           </div>
-
-          <div class="form-footer">
-            <button class="st-pill-btn solid" type="submit"><span class="st-dash"></span><span>Préparer ma demande</span></button>
-            <p class="form-privacy">Les champs marqués * sont obligatoires. Vos informations restent dans cette page jusqu’à l’ouverture de votre messagerie ou de WhatsApp. <a href="/confidentialite/">En savoir plus</a>.</p>
-          </div>
-
+          <p class="quote-confirm">Vous pourrez vérifier votre message avant de confirmer l’envoi. <a href="/confidentialite/">Confidentialité</a></p>
+          <button class="quote-review" type="submit" value="preview">Aperçu, copie et export PDF ou CSV</button>
           <div class="ct-estimator-hint">
             <span>Projet de plancher chauffant ?</span>
             <a class="text-link" href="/solutions/surface/#estimateur-plancher">Estimer rapidement vos longueurs de tube et boucles →</a>
           </div>
 
           <section class="email-preview ct-preview" id="email-preview" hidden tabindex="-1" aria-labelledby="email-preview-heading">
-            <h3 id="email-preview-heading">Votre demande est prête à être envoyée.</h3>
-            <p>Destinataire : <strong>WhatsApp +216 92 444 736</strong> ou <strong>commercial@bismart.tn</strong>. Vérifiez le récapitulatif puis choisissez votre canal.</p>
+            <h3 id="email-preview-heading">Aperçu de votre demande</h3>
+            <p>À <strong>commercial@bismart.tn</strong></p>
+            <p id="quote-help" role="status"></p>
+            <div class="quote-mail-options" role="group" aria-label="Choisir une messagerie">
+              <a id="quote-gmail" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path fill="#4285f4" d="M1 7v12a2 2 0 0 0 2 2h3V10z"/>
+                  <path fill="#34a853" d="M23 7v12a2 2 0 0 1-2 2h-3V10z"/>
+                  <path fill="#ea4335" d="M6 5.5 12 10l6-4.5v6L12 16l-6-4.5z"/>
+                  <path fill="#c5221f" d="M1 7.75V6a2.6 2.6 0 0 1 4.16-2.08L6 4.55v6.95z"/>
+                  <path fill="#fbbc04" d="M23 7.75V6a2.6 2.6 0 0 0-4.16-2.08L18 4.55v6.95z"/>
+                </svg>Gmail ↗</a>
+              <a id="quote-outlook" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="6" y="2" width="15" height="18" rx="1.5" fill="#147ad6"/>
+                  <path fill="#50c5fd" d="M13 6h8v9h-8z"/>
+                  <path fill="#064a99" d="M5 10h18v10H5z"/>
+                  <path fill="#2199ed" d="m23 10-9 6-9-6v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/>
+                  <rect x="1" y="6" width="13" height="13" rx="1.5" fill="#075abd"/>
+                  <ellipse cx="7.5" cy="12.5" rx="3" ry="3.65" fill="none" stroke="white" stroke-width="1.7"/>
+                </svg>Outlook.com ↗</a>
+              <a id="open-email" href="mailto:commercial@bismart.tn">${icon('mail')}Application e-mail</a>
+              <button id="copy-email" type="button">${icon('copy')}Copier le message</button>
+            </div>
             <pre id="email-body"></pre>
             <div class="actions">
               <a class="st-pill-btn whatsapp" id="open-whatsapp" href="${waHref('Bonjour Bismart')}" target="_blank" rel="noopener">${waIcon}<span>Envoyer sur WhatsApp</span></a>
-              <a class="st-pill-btn solid" id="open-email" href="mailto:commercial@bismart.tn"><span class="st-dash"></span><span>Ouvrir ma messagerie</span></a>
               <button class="btn secondary small" type="button" data-quote-print>Imprimer / PDF</button>
               <button class="btn secondary small" type="button" data-quote-csv>Export CSV</button>
-              <button class="btn secondary small" id="copy-email" type="button">Copier</button>
               <button class="btn secondary small" id="download-email" type="button">Télécharger (.txt)</button>
             </div>
           </section>
@@ -753,45 +665,13 @@ export function contactPage({ icon, breadcrumb, faq }) {
 export function bismartTvPage({ icon, breadcrumb, cta }) {
   const ytIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31.3 31.3 0 0 0 .5 12a31.3 31.3 0 0 0 .5 4.5 3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1 31.3 31.3 0 0 0 .5-4.5 31.3 31.3 0 0 0-.5-4.5ZM9.7 15.1V8.9l5.5 3.1-5.5 3.1Z"/></svg>';
   return `
-    <section class="sol-hero tv-hero">
-      <img class="sol-hero-photo" src="/assets/tv-apogee.webp" alt="Bismart TV — Témoignages et chantiers en vidéo" width="960" height="540" fetchpriority="high">
-      <div class="sol-hero-scrim" aria-hidden="true"></div>
-      <div class="st-hero-dots" aria-hidden="true"></div>
-      <svg class="trade-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 460" aria-hidden="true">
-        <defs>
-          <linearGradient id="tvHot" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#e26921" stop-opacity="0"/><stop offset="40%" stop-color="#ec772e" stop-opacity=".85"/><stop offset="100%" stop-color="#ffae71" stop-opacity=".15"/></linearGradient>
-          <linearGradient id="tvCold" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0088cc" stop-opacity=".1"/><stop offset="50%" stop-color="#38bdf8" stop-opacity=".8"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path class="hydraulic-flow-hot" d="M-40,360 L460,360 L520,300 L1480,300" fill="none" stroke="url(#tvHot)" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="hydraulic-flow-cold" d="M-40,382 L472,382 L532,322 L1480,322" fill="none" stroke="url(#tvCold)" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-      <div class="wrap sol-hero-grid">
-        <div class="sol-hero-copy">
-          ${breadcrumb([['Réalisations', '/realisations/'], ['Bismart TV']])}
-          <p class="st-status-chip"><span class="st-ping-dot"></span><span>Chaîne Officielle · @bismarttn</span></p>
-          <h1>Bismart <span>TV</span></h1>
-          <p class="trade-lead">Retrouvez nos chantiers sur le terrain et les retours d’expérience de promoteurs immobiliers et d’architectes en Tunisie.</p>
-          <div class="sol-hero-actions">
+    ${pageHero('tv', breadcrumb([['Réalisations','/realisations/'],['Bismart TV']]),
+      'Bismart <span>TV.</span>',
+      'Visitez nos chantiers et écoutez les témoignages des architectes et promoteurs en Tunisie.',
+      `<div class="sol-hero-actions">
             <a class="st-pill-btn tv-yt-btn" href="https://www.youtube.com/@bismarttn" target="_blank" rel="noopener">${ytIcon}<span>Voir la chaîne YouTube</span></a>
             <a class="st-pill-btn ghost" href="/realisations/"><span class="st-dash"></span><span>Galerie photos</span></a>
-          </div>
-        </div>
-        <aside class="st-frosted-card sol-hero-card" aria-label="Chaîne Bismart TV">
-          <div class="st-frosted-top">
-            <span>Bismart TV · YouTube</span>
-            <span class="st-verified">${ytIcon}</span>
-          </div>
-          <div class="st-frosted-stats">
-            <div><strong>${bismartVideos.length}</strong><span>Vidéos publiées</span></div>
-            <div><strong class="accent">100%</strong><span>Terrain Tunisie</span></div>
-          </div>
-          <div class="doc-hero-brands">
-            <span>Promoteurs · Architectes · Installations de plancher chauffant</span>
-          </div>
-          <a class="hm-frosted-link" href="https://www.youtube.com/@bismarttn" target="_blank" rel="noopener">S’abonner sur @bismarttn ↗</a>
-        </aside>
-      </div>
-    </section>
+          </div>`)}
 
     <section class="section tv-page-section" data-reveal>
       <div class="wrap">
@@ -813,71 +693,35 @@ export function bismartTvPage({ icon, breadcrumb, cta }) {
 }
 
 export function solutionHero({ id, category, products, breadcrumb, icon, extraCta = '' }) {
-  const photos = {
-    surface: '/assets/underfloor.webp',
-    chaufferie: '/assets/boiler-room.webp',
-    regulation: '/assets/Regulation-et-Equilibrage1.jpg',
-    solaire: '/assets/solaire.jpg'
+  const titles = {
+    regulation:'Régulation<br><span>hydraulique.</span>',
+    surface:'Plancher<br><span>chauffant.</span>',
+    chaufferie:'Local de<br><span>chaufferie.</span>',
+    solaire:'Solaire<br><span>thermique.</span>'
   };
-  const verifiedIcon = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3Zm-1.1 13.5-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6Z" fill="currentColor"/></svg>';
   const famCount = products.length;
   const refCount = products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
   const pdfCount = new Set(products.flatMap(p => (p.documents || []).filter(d => d.status === 'family-matched').map(d => d.file))).size;
-  const brands = [...new Set(products.map(p => p.brand).filter(Boolean))];
-  const photo = photos[id] || '/assets/' + category.image;
+
 
   return `
-    <section class="sol-hero sol-sub-hero">
-      <img class="sol-hero-photo" src="${photo}" alt="${category.short}" width="1280" height="720" fetchpriority="high">
-      <div class="sol-hero-scrim" aria-hidden="true"></div>
-      <div class="st-hero-dots" aria-hidden="true"></div>
-      <svg class="trade-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 460" aria-hidden="true">
-        <defs>
-          <linearGradient id="solHot-${id}" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#e26921" stop-opacity="0"/><stop offset="40%" stop-color="#ec772e" stop-opacity=".85"/><stop offset="100%" stop-color="#ffae71" stop-opacity=".15"/></linearGradient>
-          <linearGradient id="solCold-${id}" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0088cc" stop-opacity=".1"/><stop offset="50%" stop-color="#38bdf8" stop-opacity=".8"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path class="hydraulic-flow-hot" d="M-40,360 L460,360 L520,300 L1480,300" fill="none" stroke="url(#solHot-${id})" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="hydraulic-flow-cold" d="M-40,382 L472,382 L532,322 L1480,322" fill="none" stroke="url(#solCold-${id})" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-      <div class="wrap sol-hero-grid">
-        <div class="sol-hero-copy">
-          ${breadcrumb([['Nos solutions', '/solutions/'], [category.short]])}
-          <p class="st-status-chip"><span class="st-ping-dot"></span><span>${category.kicker}</span></p>
-          <h1>${category.title}</h1>
-          <p class="trade-lead">${category.desc}</p>
-          <div class="sol-hero-actions">
+    ${pageHero(id, breadcrumb([['Nos solutions','/solutions/'],[category.short]]),
+      titles[id],
+      category.desc,
+      `<div class="sol-hero-actions">
             ${extraCta}
             <a class="st-pill-btn solid" href="/catalogue/?categorie=${id}"><span class="st-dash"></span><span>Voir les ${famCount} familles</span></a>
             <a class="st-pill-btn whatsapp" href="${waHref(`Bonjour Bismart, je souhaite un conseil technique pour un projet en ${category.short}.`)}" target="_blank" rel="noopener">${waIcon}<span>Conseil WhatsApp</span></a>
-          </div>
-        </div>
-        <aside class="st-frosted-card sol-hero-card" aria-label="Chiffres de la solution ${category.short}">
-          <div class="st-frosted-top">
-            <span>Univers · ${category.short}</span>
-            <span class="st-verified">${verifiedIcon}</span>
-          </div>
-          <div class="st-frosted-stats">
-            <div><strong>${famCount}</strong><span>Familles produits</span></div>
-            <div><strong class="accent">${refCount || pdfCount}</strong><span>${refCount ? 'Références catalogue' : 'Fiches PDF'}</span></div>
-          </div>
-          <div class="doc-hero-brands">
-            <span>${pdfCount} fiche${pdfCount > 1 ? 's' : ''} PDF fabricant${brands.length ? ' · ' + brands.join(' · ') : ''}</span>
-          </div>
-          <a class="hm-frosted-link" href="/documentation/?categorie=${id}">Consulter les PDF de cette solution →</a>
-        </aside>
-      </div>
-    </section>`;
+          </div><div class="field-count">${refCount} références <span></span> <a href="/documentation/?categorie=${id}">${pdfCount} fiches PDF ↗</a></div>`)}`;
 }
 
 export function solutionsHubPage({ cats, products, breadcrumb, icon, approach, cta }) {
   const photos = {
-    surface: '/assets/underfloor.webp',
+    surface: '/assets/plancher-villa.webp',
     chaufferie: '/assets/boiler-room.webp',
-    regulation: '/assets/Regulation-et-Equilibrage1.jpg',
+    regulation: '/assets/regulation-hydraulique.webp',
     solaire: '/assets/solaire.jpg'
   };
-  const verifiedIcon = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3Zm-1.1 13.5-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6Z" fill="currentColor"/></svg>';
-  const totalRefs = products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
 
   const cards = Object.entries(cats).map(([id, c], idx) => {
     const items = products.filter(p => p.category === id);
@@ -912,45 +756,13 @@ export function solutionsHubPage({ cats, products, breadcrumb, icon, approach, c
   }).join('');
 
   return `
-    <section class="sol-hero">
-      <img class="sol-hero-photo" src="/assets/boiler-room.webp" alt="Installations thermiques et hydrauliques Bismart" width="1280" height="720" fetchpriority="high">
-      <div class="sol-hero-scrim" aria-hidden="true"></div>
-      <div class="st-hero-dots" aria-hidden="true"></div>
-      <svg class="trade-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 480" aria-hidden="true">
-        <defs>
-          <linearGradient id="solHubHot" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#e26921" stop-opacity="0"/><stop offset="40%" stop-color="#ec772e" stop-opacity=".85"/><stop offset="100%" stop-color="#ffae71" stop-opacity=".15"/></linearGradient>
-          <linearGradient id="solHubCold" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0088cc" stop-opacity=".1"/><stop offset="50%" stop-color="#38bdf8" stop-opacity=".8"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path class="hydraulic-flow-hot" d="M-40,380 L460,380 L520,320 L1480,320" fill="none" stroke="url(#solHubHot)" stroke-width="2.4" stroke-linecap="round"/>
-        <path class="hydraulic-flow-cold" d="M-40,402 L472,402 L532,342 L1480,342" fill="none" stroke="url(#solHubCold)" stroke-width="2.4" stroke-linecap="round"/>
-      </svg>
-      <div class="wrap sol-hero-grid">
-        <div class="sol-hero-copy">
-          ${breadcrumb([['Nos solutions']])}
-          <p class="st-status-chip"><span class="st-ping-dot"></span><span>Ingénierie &amp; Distribution · Tunisie</span></p>
-          <h1>Applications <span>thermiques</span></h1>
-          <p class="trade-lead">Une installation performante commence par des équipements cohérents. Explorez nos quatre univers : chauffage de surface, local chaufferie, régulation hydraulique et solaire thermique.</p>
-          <div class="trade-quick-chips" aria-label="Accès rapide aux univers">
-            <span>Univers :</span>
+    ${pageHero('solutions', breadcrumb([['Nos solutions']]),
+      'Nos solutions<br><span>thermiques.</span>',
+      'Régulation hydraulique, plancher chauffant, chaufferie et solaire thermique pour vos installations.',
+      `<div class="trade-quick-chips" aria-label="Accès rapide aux univers">
+            
             ${Object.entries(cats).map(([id, c]) => `<a href="/solutions/${id}/">${c.short}</a>`).join('')}
-          </div>
-        </div>
-        <aside class="st-frosted-card sol-hero-card" aria-label="Vue d’ensemble des solutions Bismart">
-          <div class="st-frosted-top">
-            <span>4 Univers Complets</span>
-            <span class="st-verified">${verifiedIcon}</span>
-          </div>
-          <div class="st-frosted-stats">
-            <div><strong>${products.length}</strong><span>Gammes actives</span></div>
-            <div><strong class="accent">${totalRefs}</strong><span>Références vérifiées</span></div>
-          </div>
-          <div class="doc-hero-brands">
-            <span>Oventrop · Pettinaroli · Cordivari · Cosmosolar</span>
-          </div>
-          <a class="hm-frosted-link" href="/solutions/surface/#estimateur-plancher">Estimer mon plancher chauffant →</a>
-        </aside>
-      </div>
-    </section>
+          </div><div class="field-count"><a href="/solutions/surface/#estimateur-plancher">Estimer mon plancher chauffant →</a></div>`)}
 
     <section class="section sol-hub-section" data-reveal>
       <div class="wrap">
@@ -980,7 +792,6 @@ export function technicalLibrary({ products, cats, escape, files, breadcrumb, ic
   const imgSrc = (p) => String(p.imageFile).startsWith('/') ? p.imageFile : '/assets/' + encodeURIComponent(p.imageFile.split('/').pop());
   const externalIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h5v5M10 14 19 5M19 14v5H5V5h5"/></svg>';
   const dlIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 19h16"/></svg>';
-  const verifiedIcon = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3Zm-1.1 13.5-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6Z" fill="currentColor"/></svg>';
 
   // Collect all unique family-matched PDFs per category (preserving primary datasheet order first)
   const allUniqueFiles = new Map();
@@ -1002,7 +813,6 @@ export function technicalLibrary({ products, cats, escape, files, breadcrumb, ic
   }
 
   const totalDocs = allUniqueFiles.size;
-  const totalPages = [...allUniqueFiles.values()].reduce((n, x) => n + (Number(x.doc.pages) || 0), 0);
   const brandCounts = new Map();
   for (const info of allUniqueFiles.values()) {
     for (const b of info.brands) brandCounts.set(b, (brandCounts.get(b) || 0) + 1);
@@ -1066,49 +876,20 @@ export function technicalLibrary({ products, cats, escape, files, breadcrumb, ic
   }).join('');
 
   return `
-    <section class="doc-hero">
-      <div class="st-hero-dots" aria-hidden="true"></div>
-      <svg class="trade-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 420" aria-hidden="true">
-        <defs>
-          <linearGradient id="docHot" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#e26921" stop-opacity="0"/><stop offset="40%" stop-color="#ec772e" stop-opacity=".85"/><stop offset="100%" stop-color="#ffae71" stop-opacity=".15"/></linearGradient>
-          <linearGradient id="docCold" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0088cc" stop-opacity=".1"/><stop offset="50%" stop-color="#38bdf8" stop-opacity=".8"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path class="hydraulic-flow-hot" d="M-40,330 L460,330 L520,270 L1480,270" fill="none" stroke="url(#docHot)" stroke-width="2.2" stroke-linecap="round"/>
-        <path class="hydraulic-flow-cold" d="M-40,350 L472,350 L532,290 L1480,290" fill="none" stroke="url(#docCold)" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-      <div class="wrap doc-hero-grid">
-        <div class="doc-hero-copy">
-          ${breadcrumb([['Documentation']])}
-          <p class="st-status-chip"><span class="st-ping-dot"></span><span>Bibliothèque Fabricant Vérifiée</span></p>
-          <h1>Documentation <span>technique</span></h1>
-          <p class="trade-lead">Consultez et téléchargez les fiches techniques et extraits catalogues par marque, application, diamètre ou référence produit.</p>
-          <div class="doc-search-box">
+    ${pageHero('documentation', breadcrumb([['Documentation']]),
+      'Documentation<br><span>technique.</span>',
+      'Recherchez une fiche fabricant par produit, marque, diamètre ou référence.',
+      `<div class="doc-search-box">
             <label for="doc-search" class="sr-only">Rechercher une fiche technique</label>
             ${icon('search')}
-            <input id="doc-search" type="search" placeholder="Produit, marque, référence ou DN (ex. Cocon QTZ, 1060208, DN 25…)" autocomplete="off">
+            <input id="doc-search" type="search" placeholder="Produit, marque, référence ou DN…" autocomplete="off">
             <button type="button" id="doc-search-clear" class="doc-search-clear" hidden aria-label="Effacer la recherche">×</button>
           </div>
           <div class="doc-examples" aria-label="Exemples de recherche">
             <span>Exemples :</span>
             ${['Cocon QTZ', 'Regumat', 'Cofloor', 'EvoPICV 91', 'Cordivari', '1060208'].map(ex => `<button type="button" data-doc-example="${ex}">${ex}</button>`).join('')}
           </div>
-        </div>
-        <aside class="st-frosted-card doc-hero-card" aria-label="Chiffres de la bibliothèque PDF">
-          <div class="st-frosted-top">
-            <span>Fiches Fabricant PDF</span>
-            <span class="st-verified">${verifiedIcon}</span>
-          </div>
-          <div class="st-frosted-stats">
-            <div><strong>${totalDocs}</strong><span>Fiches PDF</span></div>
-            <div><strong class="accent">${totalPages}</strong><span>Pages techniques</span></div>
-          </div>
-          <div class="doc-hero-brands">
-            <span>${brands.length} marques documentées : ${brands.map(([b]) => escape(b)).join(' · ')}</span>
-          </div>
-          <a class="hm-frosted-link" href="/catalogue/">Filtrer dans le catalogue produit →</a>
-        </aside>
-      </div>
-    </section>
+        <div class="field-count">${totalDocs} fiches PDF <span></span> <a href="/catalogue/">Voir le catalogue ↗</a></div>`)}
 
     <section class="wrap doc-workspace">
       <div class="doc-brand-bar" role="group" aria-label="Filtrer par marque">
@@ -1154,7 +935,7 @@ export function technicalLibrary({ products, cats, escape, files, breadcrumb, ic
     ${cta()}`;
 }
 
-export function aboutPage({ cats, icon, products }) {
+export function aboutPage({ cats, icon, products, breadcrumb }) {
   const stIcons = {
     verified: '<path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3Zm-1.1 13.5-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4-6 6Z" fill="currentColor" stroke="none"/>',
     south: '<path d="M12 4v16m0 0-5-5m5 5 5-5"/>',
@@ -1180,9 +961,9 @@ export function aboutPage({ cats, icon, products }) {
   const stSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${stIcons[k]}</svg>`;
 
   const marqueeCards = [
-    { href: '/solutions/surface/', img: 'underfloor.webp', ic: 'grid', tag: 'Diffusion douce', title: 'Surface chauffante', desc: 'Planchers chauffants basse température et confort thermique invisible.' },
+    { href: '/solutions/surface/', img: 'plancher-villa.webp', ic: 'grid', tag: 'Diffusion douce', title: 'Surface chauffante', desc: 'Planchers chauffants basse température et confort thermique invisible.' },
     { href: '/solutions/chaufferie/', img: 'boiler-room.webp', ic: 'pump', tag: 'Production collective', title: 'Local chaufferie', desc: 'Groupes de pompage, collecteurs acier inox et bouteilles de découplage.' },
-    { href: '/solutions/regulation/', img: 'Regulation-et-Equilibrage1.jpg', ic: 'tune', tag: 'Hydraulique fine', title: 'Régulation & équilibrage', desc: 'Vannes thermostatiques motorisées et équilibrage dynamique Oventrop.' },
+    { href: '/solutions/regulation/', img: 'regulation-hydraulique.webp', ic: 'tune', tag: 'Hydraulique fine', title: 'Régulation & équilibrage', desc: 'Vannes thermostatiques motorisées et équilibrage dynamique Oventrop.' },
     { href: '/solutions/solaire/', img: 'solaire.jpg', ic: 'solar', tag: 'Énergie renouvelable', title: 'Solaire thermique', desc: 'Capteurs sélectifs haute efficacité et ballons tampons Cordivari.' },
     { href: '/produits/copert-et-copex-tubes-plastiques/', img: '1402152_2_frei-1024x973.jpg', ic: 'pipe', tag: 'Distribution réseau', title: 'Tubes PE-RT & PEX', desc: 'Tuyauteries avec barrière anti-oxygène EVOH certifiée DIN 4726.' },
     { href: '/produits/regumat-s-130-stations-pour-circuits-de-chauffage-direct/', img: 'Local-chaufferie2.jpg', ic: 'gear', tag: 'Génie climatique', title: 'Stations Regumat', desc: 'Groupes hydrauliques Oventrop pré-montés et isolés pour chaufferies.' },
@@ -1202,10 +983,10 @@ export function aboutPage({ cats, icon, products }) {
     </a>`;
 
   const values = [
-    { ic: 'thermo', img: 'underfloor.webp', title: 'Votre confort', text: 'Température homogène, acoustique silencieuse et régulation millimétrée au quotidien pour les occupants.' },
+    { ic: 'thermo', img: 'plancher-villa.webp', title: 'Votre confort', text: 'Température homogène, acoustique silencieuse et régulation millimétrée au quotidien pour les occupants.' },
     { ic: 'shield', img: 'hero-heating.webp', title: 'Fiabilité', text: 'Composants européens certifiés aux normes les plus rigoureuses (DIN, EN, CE) pour une longévité éprouvée.' },
     { ic: 'leaf', img: 'solaire.jpg', title: 'Impact vert', text: 'Maîtrise rigoureuse des consommations énergétiques et valorisation maximale des apports solaires.' },
-    { ic: 'trend', img: 'Regulation-et-Equilibrage1.jpg', title: 'Efficacité', text: 'Rendements hydrauliques optimaux, équilibrage précis et pertes de charge maîtrisées sur chaque circuit.' },
+    { ic: 'trend', img: 'regulation-hydraulique.webp', title: 'Efficacité', text: 'Rendements hydrauliques optimaux, équilibrage précis et pertes de charge maîtrisées sur chaque circuit.' },
     { ic: 'support', img: 'boiler-room.webp', title: 'Orientation client', text: 'Accompagnement de l’étude thermique initiale jusqu’à la mise en service et au suivi sur chantier.' }
   ];
 
@@ -1218,7 +999,6 @@ export function aboutPage({ cats, icon, products }) {
   ];
 
   const partnerCards = homePartnerData;
-  const totalVariants = products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
 
   const renderPartner = (partner, duplicate) => {
     const { name, country, flag, meta, logo } = partner;
@@ -1237,86 +1017,17 @@ export function aboutPage({ cats, icon, products }) {
 
   return `
     <div class="st-about">
-      <!-- 1. HERO WITH ANIMATED HYDRAULIC FLOW PULSES -->
-      <section class="st-hero">
-        <div class="st-hero-bg">
-          <img src="/assets/underfloor.webp" alt="Système de plancher chauffant et collecteurs hydrauliques Bismart" width="1440" height="620" fetchpriority="high">
-          <div class="st-hero-scrim"></div>
-          <div class="st-hero-dots"></div>
-          <svg class="st-hero-pipes" preserveAspectRatio="none" viewBox="0 0 1440 600" aria-hidden="true">
-            <defs>
-              <linearGradient id="heroHotGrad" x1="0%" x2="100%" y1="0%" y2="0%">
-                <stop offset="0%" stop-color="#e26921" stop-opacity="0"/>
-                <stop offset="30%" stop-color="#e26921" stop-opacity="0.85"/>
-                <stop offset="70%" stop-color="#ffae71" stop-opacity="0.95"/>
-                <stop offset="100%" stop-color="#e26921" stop-opacity="0.1"/>
-              </linearGradient>
-              <linearGradient id="heroColdGrad" x1="0%" x2="100%" y1="0%" y2="0%">
-                <stop offset="0%" stop-color="#0088cc" stop-opacity="0.1"/>
-                <stop offset="30%" stop-color="#0088cc" stop-opacity="0.85"/>
-                <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.85"/>
-                <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-            <path d="M-50,220 L380,220 L440,280 L1100,280 L1180,360 L1500,360" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
-            <path d="M-50,240 L370,240 L430,300 L1090,300 L1170,380 L1500,380" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
-            <path class="hydraulic-flow-hot" d="M-50,220 L380,220 L440,280 L1100,280 L1180,360 L1500,360" fill="none" stroke="url(#heroHotGrad)" stroke-linecap="round" stroke-width="2.5"/>
-            <path class="hydraulic-flow-cold" d="M-50,240 L370,240 L430,300 L1090,300 L1170,380 L1500,380" fill="none" stroke="url(#heroColdGrad)" stroke-linecap="round" stroke-width="2.5"/>
-          </svg>
-        </div>
-
-        <div class="wrap st-hero-grid">
-          <div class="st-hero-copy">
-            <div class="st-status-chip">
-              <span class="st-ping-dot"></span>
-              <span>Nouvelle Ariana · Tunisie</span>
-            </div>
-            <h1>À propos de Bismart</h1>
-            <p class="st-hero-lead">Des solutions complètes et optimisées pour le chauffage, le rafraîchissement de surface, la régulation hydraulique et le solaire thermique.</p>
-            <div class="st-hero-actions">
-              <a class="st-pill-btn ghost" href="#qui-sommes-nous"><span class="st-dash"></span><span>En savoir plus</span></a>
-            </div>
-          </div>
-
-          <div class="st-hero-badge-wrap">
-            <aside class="st-frosted-card" aria-label="Spécifications catalogue Bismart">
-              <div class="st-frosted-top">
-                <span>Spécifications Catalogue</span>
-                <span class="st-verified">${stSvg('verified')}</span>
-              </div>
-              <div class="st-frosted-stats">
-                <div><strong>${products.length}</strong><span>Gammes catalogue</span></div>
-                <div><strong class="accent">${totalVariants}</strong><span>Références vérifiées</span></div>
-              </div>
-              <div class="st-flow-meter">
-                <div class="st-flow-labels">
-                  <span class="hot"><i></i>Départ 45°C</span>
-                  <span class="cold"><i></i>Retour 35°C</span>
-                </div>
-                <div class="st-flow-bar"><span class="hot"></span><span class="cold"></span></div>
-                <small>Conformité DIN EN 1264 &amp; CE</small>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
+      
+      ${pageHero('equipe', breadcrumb([['À propos']]),
+      'À propos de<br><span>Bismart.</span>',
+      'Depuis Nouvelle Ariana, notre équipe accompagne les professionnels du chauffage et de la régulation hydraulique en Tunisie.',
+      `<div class="sol-hero-actions"><a class="st-pill-btn ghost" href="#qui-sommes-nous">En savoir plus ↓</a></div>`)}
 
       <!-- 2. QUI SOMMES-NOUS -->
       <section class="st-section st-bg-fade" id="qui-sommes-nous">
         <div class="wrap st-grid-12">
-          <div class="st-col-6 st-collage">
-            <div class="st-collage-back">
-              <img src="/assets/showroom-bismart.webp" alt="Façade et showroom Bismart à Nouvelle Ariana" width="912" height="686" loading="lazy">
-            </div>
-            <div class="st-collage-front">
-              <div class="st-collage-front-img">
-                <img src="/assets/hero-heating.webp" alt="Collecteur en acier inoxydable et régulation de plancher chauffant" width="460" height="345" loading="lazy">
-              </div>
-              <div class="st-collage-caption">
-                <span class="st-collage-caption-left">${stSvg('arch')}<strong>${products.length} gammes · ${totalVariants} références</strong></span>
-                <span class="st-dot-orange"></span>
-              </div>
-            </div>
+          <div class="st-col-6 st-collage-back">
+            <img src="/assets/showroom-bismart.webp" alt="Façade et showroom Bismart à Nouvelle Ariana" width="912" height="686" loading="lazy">
           </div>
 
           <div class="st-col-6 st-copy-stack">
@@ -1368,10 +1079,10 @@ export function aboutPage({ cats, icon, products }) {
                   <span class="pill">ISO · DIN · EN</span>
                 </div>
                 <div class="st-blueprint-photo">
-                  <img src="/assets/hero-heating.webp" alt="Collecteurs et modules de distribution hydraulique Bismart" width="680" height="382" loading="lazy">
+                  <img src="/assets/realisations/regulation-6.webp" alt="Modules de circulation et thermomètres sur les départs des circuits de chauffage" width="680" height="382" loading="lazy">
                   <div class="st-blueprint-photo-bar">
                     <span>MODULES DE DISTRIBUTION HYDRAULIQUE</span>
-                    <span class="accent">SÉLECTION VÉRIFIÉE</span>
+                    <span class="accent">SUR SITE</span>
                   </div>
                 </div>
                 <div class="st-blueprint-stats">
@@ -1537,7 +1248,7 @@ export function aboutPage({ cats, icon, products }) {
                 <p>Échangez avec notre équipe technique autour de vos plans, sélectionnez les références adaptées dans notre catalogue ou préparez directement votre demande de devis.</p>
               </div>
               <div class="st-cta-btns">
-                <a class="st-pill-btn solid" href="/contact/"><span class="st-dash"></span><span>Demander un devis</span></a>
+                <a class="st-pill-btn solid" href="/contact/#quote-form"><span class="st-dash"></span><span>Demander un devis</span></a>
                 <a class="st-pill-btn whatsapp" href="${waHref('Bonjour Bismart, je souhaite un conseil technique ou un devis pour mon projet.')}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp direct</span></a>
                 <a class="st-pill-btn dark-outline" href="tel:+21671718323">${icon('phone')}<span>+216 71 718 323</span></a>
               </div>

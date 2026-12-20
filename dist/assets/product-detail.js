@@ -1,7 +1,40 @@
 import {normalize,parseQuery} from './catalogue-search.js';
-const search=document.querySelector('#variant-search'),rows=[...document.querySelectorAll('[data-reference]')],status=document.querySelector('#variant-status');
-const params=new URLSearchParams(location.search),ref=params.get('reference'),query=params.get('recherche');
-if(search){search.value=ref||query||'';function filter(){const parsed=parseQuery(search.value),words=parsed.words.filter((w,i,a)=>!(['dn','pn'].includes(w)||((a[i-1]==='dn'||a[i-1]==='pn')&&/^\d+$/.test(w))));let count=0;for(const row of rows){const text=normalize(row.textContent),compact=text.replace(/\s/g,'');const attrs=JSON.parse(row.dataset.attributes||'{}');row.hidden=Boolean((parsed.dn&&!attrs.DN?.includes(parsed.dn))||(parsed.pn&&!attrs.PN?.includes(parsed.pn)))||!words.every(w=>text.includes(w)||compact.includes(w));if(!row.hidden)count++;row.classList.toggle('reference-highlight',Boolean(ref&&row.dataset.reference===ref));}status.textContent=`${count} référence${count===1?'':'s'} affichée${count===1?'':'s'}`;}search.addEventListener('input',filter);filter();}
+const search=document.querySelector('#variant-search');
+if(search){
+ const controls=[...document.querySelectorAll('[data-spec]')];
+ const rows=[...document.querySelectorAll('[data-reference]')].map(row=>({
+   row,attrs:JSON.parse(row.dataset.attributes),text:normalize(row.textContent)
+ }));
+ const params=new URLSearchParams(location.search);
+ search.value=params.get('reference')||params.get('recherche')||'';
+ const family=normalize(document.querySelector('.detail-copy h1').textContent+' '+document.querySelector('.detail-copy .product-meta').textContent);
+ const status=document.querySelector('#variant-status');
+ function filter(){
+   const parsed=parseQuery(search.value);
+   const words=normalize(search.value).replace(/\b(?:dn|pn)\s*\d+\b/g,' ').split(/\s+/).filter(Boolean);
+   let count=0,review=0;
+   for(const {row,attrs,text} of rows){
+     const matches=(!parsed.dn||attrs.DN?.includes(parsed.dn))&&(!parsed.pn||attrs.PN?.includes(parsed.pn))
+       &&controls.every(c=>!c.value||attrs[c.dataset.spec]?.includes(c.value))
+       &&words.every(w=>family.includes(w)||text.includes(w)||text.replace(/\s/g,'').includes(w));
+     row.hidden=!matches;
+     row.classList.toggle('reference-highlight',Boolean(parsed.compact&&normalize(row.dataset.reference).replace(/\s/g,'')===parsed.compact));
+     if(matches)row.classList.contains('reference-review')?review++:count++;
+   }
+   status.textContent=(count?count+' référence'+(count>1?'s':''):'Aucune référence')+(review?' · '+review+' à confirmer':'');
+   document.querySelector('.variant-table-scroll').hidden=!count&&!review;
+ }
+ search.addEventListener('input',filter);
+ controls.forEach(c=>c.addEventListener('change',filter));
+ document.querySelector('#reset-specs').onclick=()=>{
+   search.value='';
+   controls.forEach(c=>c.value='');
+   filter();
+   search.focus();
+ };
+ filter();
+}
+
 
 const preview = document.querySelector('.product-image-preview');
 if (preview) {
@@ -33,23 +66,53 @@ if (preview) {
  toggle.type = 'button';
  toggle.className = 'photo-zoom-toggle';
  dialog.querySelector('.close-lightbox').before(toggle);
- function setZoom(enlarged) {
-  if (enlarged) {
-   const width = photo.getBoundingClientRect().width;
-   if (!width) return;
-   viewport.style.width = width + 'px';
-   viewport.style.setProperty('--enlarged-width', width * 2 + 'px');
-  } else {
-   viewport.style.removeProperty('width');
+ let scale=1;
+ function setZoom(n){
+  scale=n;
+  viewport.classList.remove('is-enlarged');
+  viewport.style.removeProperty('width');
+  if(n>1){
+   const width=photo.getBoundingClientRect().width;
+   if(!width){scale=1;return}
+   viewport.style.width=width+'px';
+   viewport.style.setProperty('--enlarged-width',width*n+'px');
+   viewport.classList.add('is-enlarged');
+   viewport.scrollLeft=(viewport.scrollWidth-viewport.clientWidth)/2;
+   viewport.scrollTop=(viewport.scrollHeight-viewport.clientHeight)/2;
   }
-  viewport.classList.toggle('is-enlarged', enlarged);
-  toggle.textContent = enlarged ? 'Réduire' : 'Zoom ×2';
-  toggle.setAttribute('aria-pressed', String(enlarged));
-  viewport.scrollLeft = enlarged ? (viewport.scrollWidth - viewport.clientWidth) / 2 : 0;
-  viewport.scrollTop = enlarged ? (viewport.scrollHeight - viewport.clientHeight) / 2 : 0;
-  if (enlarged) viewport.focus();
+  toggle.textContent=n===3?'Réduire':'Zoom ×'+(n+1);
  }
- toggle.addEventListener('click', () => setZoom(!viewport.classList.contains('is-enlarged')));
- dialog.addEventListener('close', () => setZoom(false));
- setZoom(false);
+ toggle.onclick=()=>setZoom(scale===3?1:scale+1);
+ let drag=null;
+ viewport.onpointerdown=e=>{
+  if(scale===1||e.pointerType==='touch')return;
+  e.preventDefault();
+  viewport.setPointerCapture(e.pointerId);
+  drag=[e.clientX+viewport.scrollLeft,e.clientY+viewport.scrollTop];
+ };
+ viewport.onpointermove=e=>{
+  if(!drag)return;
+  viewport.scrollTo(drag[0]-e.clientX,drag[1]-e.clientY);
+ };
+ viewport.onlostpointercapture=()=>{drag=null};
+ dialog.addEventListener('close',()=>setZoom(1));
+ setZoom(1);
+}
+const choices=[...document.querySelectorAll('[data-preview]')];
+const caption=document.querySelector('.product-image-caption');
+if(preview&&choices.length){
+ const img=preview.querySelector('img'), original=caption.textContent;
+ for(const choice of choices) choice.onclick=()=>{
+  choices.forEach(el=>el.setAttribute('aria-pressed',String(el===choice)));
+  img.src=preview.dataset.image=choice.dataset.preview;
+  img.alt=preview.dataset.title=document.querySelector('.detail-copy h1').textContent+' · '+choice.textContent;
+  caption.textContent=original;
+  if(choice.dataset.source){
+   const source=document.createElement('a');
+   source.href=choice.dataset.source;
+   source.target='_blank';source.rel='noopener';
+   source.textContent='Ouvrir cette page dans la fiche fabricant ↗';
+   caption.replaceChildren(source);
+  }
+ };
 }

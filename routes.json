@@ -1,11 +1,15 @@
 [
   {
     "url": "/",
-    "title": "Chauffage, régulation et hydraulique en Tunisie"
+    "title": "Régulation hydraulique et chauffage en Tunisie"
   },
   {
     "url": "/documentation/",
     "title": "Documentation technique"
+  },
+  {
+    "url": "/schemas-interactifs/",
+    "title": "Schémas interactifs"
   },
   {
     "url": "/solutions/",

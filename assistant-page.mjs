@@ -1,3 +1,4 @@
+import { pageHero } from './page-hero.mjs';
 export function assistantPage({ data, icon }) {
   const totalVariants = data.products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
   const starters = [
@@ -75,15 +76,7 @@ export function assistantPage({ data, icon }) {
 
       <div class="ai-thread" id="ai-thread" aria-live="polite">
         <div class="ai-welcome" id="ai-welcome">
-          <div class="ai-welcome-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/>
-              <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/>
-            </svg>
-            <span>Assistant Bismart · IA Technique</span>
-          </div>
-          <h1>Comment puis-je vous aider ?</h1>
-          <p class="ai-welcome-sub">Posez vos questions sur nos gammes Oventrop, Pettinaroli, Cordivari, Cosmosolar et Viessmann : recherche par référence, choix DN/PN, équilibrage, chaufferie ou plancher chauffant.</p>
+          ${pageHero('assistant', '', 'Assistant<br><span>technique.</span>', 'Posez votre question sur une référence, une vanne ou un circuit de chauffage.')}
           <div class="ai-starter-grid">
             ${starters.map(s => `
               <button type="button" class="ai-starter-card" data-ai-prompt="${s.prompt.replace(/"/g, '&quot;')}">
