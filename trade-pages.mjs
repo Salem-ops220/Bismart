@@ -11,171 +11,17 @@ const homePartnerData = [
   { name: 'Viessmann', country: 'Allemagne', flag: 'de', meta: 'Systèmes Thermiques', logo: 'img-logo.jpeg' }
 ];
 
-import { readFileSync } from 'node:fs';
-const explorerTemplate=readFileSync(new URL('./scripts/hydraulic-explorer.html',import.meta.url),'utf8');
-
-export function hydraulicCircuits(products) {
-  const byId = new Map(products.map(p => [p.id, p]));
-  const allSystems = [
-    {
-      id: 'surface',
-      label: 'Plancher chauffant',
-      badge: 'Basse température · 35–45 °C',
-      subtitle: 'Cliquez sur un numéro du schéma pour inspecter le composant, accéder à sa fiche produit ou l’ajouter directement au devis.',
-      hotspots: [
-        { num: 1, x: 22, y: 76, id: 'cofloor-systeme-de-dalle-a-plots', short: 'Dalle à plots Cofloor', role: 'Support isolant à plots qui fixe le pas de pose du tube et protège l’isolation thermique avant le coulage de la chape.' },
-        { num: 2, x: 52, y: 72, id: 'copert-et-copex-tubes-plastiques', short: 'Tubes PE-RT / PEX Copert', role: 'Boucles de circulation d’eau basse température à barrière anti-oxygène pour une diffusion douce et homogène dans toute la pièce.' },
-        { num: 3, x: 74, y: 42, id: 'multidis-sf-sfb', short: 'Collecteur Multidis SF/SFB', role: 'Répartit et équilibre les débits hydrauliques entre chaque boucle de plancher chauffant avec régulation de pression différentielle.' },
-        { num: 4, x: 46, y: 31, id: 'regufloor-stations-de-regulation-pour-surfaces-chauffantes', short: 'Station Regufloor', role: 'Maintient une température de départ basse constante pour le circuit de surface à partir du réseau primaire.' },
-        { num: 5, x: 21, y: 34, id: 'unibox-e-rtl-regulation-de-la-temperature-de-retour', short: 'Régulation Unibox E-RTL', role: 'Limiteur de température de retour et régulation encastrée pièce par pièce pour un confort précis.' }
-      ],
-      svg: `
-        <svg viewBox="0 0 640 360" class="hm-schematic-svg" role="img" aria-label="Schéma hydraulique d’un plancher chauffant Bismart">
-          <defs>
-            <linearGradient id="schHot" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e26921"/><stop offset="100%" stop-color="#ffae71"/></linearGradient>
-            <linearGradient id="schCold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0088cc"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
-          </defs>
-          <!-- Room & Wall background -->
-          <rect x="28" y="34" width="584" height="178" rx="10" fill="rgba(255,255,255,.03)" stroke="rgba(215,228,241,.14)"/>
-          <!-- Wall thermostat box (5) -->
-          <rect x="108" y="96" width="52" height="54" rx="8" fill="#2c3a46" stroke="#ffae71" stroke-width="1.6"/>
-          <circle cx="134" cy="123" r="14" fill="none" stroke="#ffae71" stroke-width="1.6"/>
-          <text x="134" y="166" fill="#bdc8d2" font-size="10.5" font-weight="700" text-anchor="middle">UNIBOX</text>
-          <!-- Mixing station Regufloor (4) -->
-          <rect x="256" y="78" width="76" height="68" rx="10" fill="#2c3a46" stroke="#ec772e" stroke-width="1.8"/>
-          <circle cx="294" cy="112" r="16" fill="#222c34" stroke="#ffae71" stroke-width="2"/>
-          <path d="M287 112 L299 105 L299 119 Z" fill="#ffae71"/>
-          <text x="294" y="162" fill="#bdc8d2" font-size="10.5" font-weight="700" text-anchor="middle">REGUFLOOR</text>
-          <!-- Manifold Multidis (3) -->
-          <rect x="404" y="106" width="144" height="20" rx="5" fill="#c25204" opacity=".9"/>
-          <rect x="404" y="142" width="144" height="20" rx="5" fill="#0077b6" opacity=".9"/>
-          <line x1="426" y1="126" x2="426" y2="212" stroke="#ec772e" stroke-width="2.5"/>
-          <line x1="454" y1="126" x2="454" y2="212" stroke="#ec772e" stroke-width="2.5"/>
-          <line x1="482" y1="126" x2="482" y2="212" stroke="#ec772e" stroke-width="2.5"/>
-          <line x1="510" y1="162" x2="510" y2="212" stroke="#38bdf8" stroke-width="2.5"/>
-          <line x1="534" y1="162" x2="534" y2="212" stroke="#38bdf8" stroke-width="2.5"/>
-          <text x="476" y="96" fill="#bdc8d2" font-size="10.5" font-weight="700" text-anchor="middle">COLLECTEUR MULTIDIS</text>
-          <!-- Supply / Return links between Regufloor and Manifold -->
-          <path d="M332 100 H404" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="5"/>
-          <path class="hydraulic-flow-hot" d="M332 100 H404" fill="none" stroke="url(#schHot)" stroke-width="3.2" stroke-linecap="round"/>
-          <path d="M404 152 H356 V132 H332" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="5"/>
-          <path class="hydraulic-flow-cold" d="M404 152 H356 V132 H332" fill="none" stroke="url(#schCold)" stroke-width="3.2" stroke-linecap="round"/>
-          <!-- Signal dashed line from Unibox to manifold -->
-          <path d="M160 116 H256" fill="none" stroke="#ffae71" stroke-width="1.5" stroke-dasharray="5 5" opacity=".7"/>
-          <!-- Floor Slab Layers (Cofloor + Tubes Copert) -->
-          <rect x="28" y="212" width="584" height="114" rx="10" fill="#18222a" stroke="rgba(215,228,241,.22)"/>
-          <!-- Screed / chape -->
-          <rect x="38" y="220" width="564" height="32" rx="4" fill="rgba(215,228,241,.08)"/>
-          <text x="588" y="240" fill="#9fb2c1" font-size="10" font-weight="700" text-anchor="end">CHAPE FLUIDE</text>
-          <!-- Cofloor studded panel (1) -->
-          <rect x="38" y="256" width="564" height="58" rx="4" fill="rgba(236,119,46,.08)" stroke="rgba(236,119,46,.3)" stroke-dasharray="4 4"/>
-          <g fill="#2e3d49" stroke="rgba(255,255,255,.2)">
-            <rect x="64" y="274" width="18" height="22" rx="4"/><rect x="114" y="274" width="18" height="22" rx="4"/><rect x="164" y="274" width="18" height="22" rx="4"/><rect x="214" y="274" width="18" height="22" rx="4"/><rect x="264" y="274" width="18" height="22" rx="4"/><rect x="314" y="274" width="18" height="22" rx="4"/><rect x="364" y="274" width="18" height="22" rx="4"/><rect x="414" y="274" width="18" height="22" rx="4"/><rect x="464" y="274" width="18" height="22" rx="4"/><rect x="514" y="274" width="18" height="22" rx="4"/>
-          </g>
-          <!-- Animated Floor Heating Serpentine Loop (2) -->
-          <path d="M426 212 V264 H92 C78 264 78 286 92 286 H538 C552 286 552 304 538 304 H126" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="7" stroke-linecap="round"/>
-          <path class="hydraulic-flow-hot" d="M426 212 V264 H92 C78 264 78 286 92 286 H330" fill="none" stroke="url(#schHot)" stroke-width="4" stroke-linecap="round"/>
-          <path class="hydraulic-flow-cold" d="M330 286 H538 C552 286 552 304 538 304 H126" fill="none" stroke="url(#schCold)" stroke-width="4" stroke-linecap="round"/>
-          <text x="588" y="308" fill="#ffae71" font-size="10" font-weight="700" text-anchor="end">DALLE COFLOOR + TUBES COPERT</text>
-        </svg>`
-    },
-    {
-      id: 'chaufferie',
-      label: 'Local chaufferie',
-      badge: 'Production, distribution & ECS',
-      subtitle: 'Explorez l’architecture type d’une chaufferie équipée en stations Regumat, découplage HydroFixx, équilibrage PICV et ballon Cordivari.',
-      hotspots: [
-        { num: 1, x: 38, y: 31, id: 'regumat-s-130-stations-pour-circuits-de-chauffage-direct', short: 'Station Regumat S-130', role: 'Module hydraulique pré-assemblé pour alimenter un circuit de chauffage direct avec robinets d’isolement et thermomètres.' },
-        { num: 2, x: 58, y: 31, id: 'regumat-m-130-stations-pour-circuits-de-chauffage-melange', short: 'Station Regumat M-130', role: 'Station avec vanne mélangeuse 3 voies pour réguler la température d’un circuit secondaire (plancher ou radiateurs).' },
-        { num: 3, x: 48, y: 69, id: 'hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition', short: 'Collecteur HydroFixx', role: 'Combine bouteille de découplage hydraulique et bloc de répartition pour équilibrer le primaire et les départs multiples.' },
-        { num: 4, x: 78, y: 38, id: 'cocon-qtz', short: 'Vanne PICV Cocon QTZ', role: 'Vanne de régulation indépendante de la pression. Elle limite le débit de la branche à la valeur préréglée dans sa plage de fonctionnement.' },
-        { num: 5, x: 18, y: 64, id: 'ballon-e-c-s', short: 'Ballon ECS Cordivari BOLLY® 1 ST', role: 'Ballon d’eau chaude sanitaire à échangeur performant pour stocker et distribuer l’ECS en résidentiel ou tertiaire.' }
-      ],
-      svg: `
-        <svg viewBox="0 0 640 360" class="hm-schematic-svg" role="img" aria-label="Schéma hydraulique d’un local chaufferie Bismart">
-          <defs>
-            <linearGradient id="chHot" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e26921"/><stop offset="100%" stop-color="#ffae71"/></linearGradient>
-            <linearGradient id="chCold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0088cc"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
-          </defs>
-          <rect x="28" y="34" width="584" height="292" rx="10" fill="rgba(255,255,255,.03)" stroke="rgba(215,228,241,.14)"/>
-          <!-- Cordivari Tank (5) -->
-          <rect x="74" y="138" width="82" height="154" rx="34" fill="#2c3a46" stroke="#ffae71" stroke-width="2"/>
-          <path d="M94 234 C124 224 124 214 94 204 C124 194 124 184 94 174" fill="none" stroke="#ec772e" stroke-width="2.5" stroke-linecap="round"/>
-          <text x="115" y="312" fill="#bdc8d2" font-size="10.5" font-weight="700" text-anchor="middle">BALLON ECS</text>
-          <!-- HydroFixx Manifold / Separator (3) -->
-          <rect x="218" y="218" width="194" height="50" rx="8" fill="#1f2a33" stroke="#ec772e" stroke-width="2"/>
-          <line x1="228" y1="234" x2="402" y2="234" stroke="#ec772e" stroke-width="3"/>
-          <line x1="228" y1="252" x2="402" y2="252" stroke="#38bdf8" stroke-width="3"/>
-          <text x="315" y="288" fill="#bdc8d2" font-size="10.5" font-weight="700" text-anchor="middle">COLLECTEUR HYDROFIXX</text>
-          <!-- Regumat S-130 (1) -->
-          <rect x="212" y="84" width="66" height="82" rx="8" fill="#2c3a46" stroke="rgba(215,228,241,.35)" stroke-width="1.6"/>
-          <circle cx="232" cy="112" r="9" fill="#c25204"/><circle cx="258" cy="112" r="9" fill="#0077b6"/>
-          <text x="245" y="72" fill="#bdc8d2" font-size="10" font-weight="700" text-anchor="middle">REGUMAT S</text>
-          <!-- Regumat M-130 (2) -->
-          <rect x="336" y="84" width="66" height="82" rx="8" fill="#2c3a46" stroke="rgba(215,228,241,.35)" stroke-width="1.6"/>
-          <circle cx="356" cy="112" r="9" fill="#c25204"/><circle cx="382" cy="112" r="9" fill="#0077b6"/>
-          <rect x="358" y="136" width="22" height="18" rx="3" fill="#ffae71"/>
-          <text x="369" y="72" fill="#bdc8d2" font-size="10" font-weight="700" text-anchor="middle">REGUMAT M</text>
-          <!-- PICV Cocon QTZ (4) -->
-          <g transform="translate(494 128)">
-            <polygon points="-24,-14 0,0 -24,14" fill="#c25204" stroke="#ffae71" stroke-width="1.4"/>
-            <polygon points="24,-14 0,0 24,14" fill="#c25204" stroke="#ffae71" stroke-width="1.4"/>
-            <rect x="-12" y="-36" width="24" height="22" rx="4" fill="#2c3a46" stroke="#38bdf8" stroke-width="1.6"/>
-            <line x1="0" y1="-14" x2="0" y2="0" stroke="#fff" stroke-width="2"/>
-          </g>
-          <text x="494" y="168" fill="#bdc8d2" font-size="10.5" font-weight="700" text-anchor="middle">COCON QTZ (PICV)</text>
-          <!-- Animated pipes connecting Tank -> HydroFixx -> Regumat S/M -> PICV -->
-          <path class="hydraulic-flow-hot" d="M156 184 H192 V234 H218" fill="none" stroke="url(#chHot)" stroke-width="3.2" stroke-linecap="round"/>
-          <path class="hydraulic-flow-cold" d="M218 252 H182 V222 H156" fill="none" stroke="url(#chCold)" stroke-width="3.2" stroke-linecap="round"/>
-          <path class="hydraulic-flow-hot" d="M232 218 V166 M232 84 V56 H494 V114" fill="none" stroke="url(#chHot)" stroke-width="3" stroke-linecap="round"/>
-          <path class="hydraulic-flow-cold" d="M258 166 V218 M382 166 V218" fill="none" stroke="url(#chCold)" stroke-width="3" stroke-linecap="round"/>
-          <path class="hydraulic-flow-hot" d="M356 218 V166 M356 84 V56" fill="none" stroke="url(#chHot)" stroke-width="3" stroke-linecap="round"/>
-          <path class="hydraulic-flow-cold" d="M518 128 H566 V252 H412" fill="none" stroke="url(#chCold)" stroke-width="3" stroke-linecap="round"/>
-        </svg>`
-    }
-  ];
-  return ['chaufferie','surface'].map(id=>{
-    const system=allSystems.find(s=>s.id===id);
-    const parts=system.hotspots.map(({id,short:title,role})=>{
-      const p=byId.get(id);
-      if(!p)throw Error('Missing circuit product: '+id);
-      const list=p.variants.filter(v=>v.status!=='needs-review');
-      const titles={materials:'Matière',dimensions:'Dimensions',connections:'Raccordement'};
-      const specs=Object.keys(Object.assign({},...list.map(v=>v.attributes))).map(key=>{
-        const vals=[...new Set(list.flatMap(v=>v.attributes?.[key]||[]))];
-        return [titles[key]||key,vals.slice(0,6).join(' · ')+(vals.length>6?' …':'')];
-      });
-      return {title,role,id,brand:p.brand,photo:p.imageFile,specs:specs.slice(0,3),refs:list.map(v=>v.reference),pdf:p.documents.find(d=>d.status==='family-matched')?.file};
-    });
-    return {svg:system.svg,parts};
-  });
-}
-
-export function renderSchematicSection({products,onlySystem='chaufferie'}) {
-  const circuits=JSON.stringify(hydraulicCircuits(products)).replaceAll('<','\\u003c');
-  return `<section id="schema-systeme" class="hydraulic-section" aria-label="Schémas interactifs">
-    <div class="wrap">
-      <bismart-explorer data-system="${onlySystem}">
-        <h2 slot="heading">Explorer les circuits<span>.</span></h2>
-        <template>${explorerTemplate}</template>
-        <script type="application/json" class="circuits">${circuits}</script>
-        <noscript>Activez JavaScript pour explorer les circuits ou <a href="/catalogue/">consultez le catalogue</a>.</noscript>
-      </bismart-explorer>
-    </div>
-  </section>`;
-}
-
 export function tradeHome({ cats, products, card, icon, partners, cta }) {
   const scenes = [
     ['bismart-salon-1080p50.webp','Stand Bismart au salon — présentation des équipements de régulation et de chauffage'],
-    ['boiler-room.webp','Chaufferie avec collecteur de distribution'],
-    ['plancher-villa.webp','Pose des tubes de plancher chauffant']
+    ['chaufferie-pompes.webp','Chaufferie avec collecteur de distribution'],
+    ['plancher-chantier.webp','Pose des tubes de plancher chauffant']
   ];
   const applications = [
-    ['regulation','bis-vannes.webp'],
-    ['chaufferie','catalogue-chaufferie.webp'],
-    ['surface','plancher-villa.webp'],
-    ['solaire','bis-solaire.webp']
+    ['regulation','vanne-equilibrage-mesure.webp'],
+    ['chaufferie','chaufferie-pompes.webp'],
+    ['surface','plancher-chantier.webp'],
+    ['solaire','solaire-cosmosolar.webp']
   ].map(([id,photo]) => `
     <a class="domain domain-${id}" href="/solutions/${id}/">
       <img src="/assets/${photo}" alt="" loading="lazy">
@@ -195,10 +41,10 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
     return picked.slice(0, 4);
   };
   const showcaseTabs = [
+    { id: 'regulation', label: 'Équilibrage thermique', href: '/catalogue/?categorie=regulation', ctaLabel: `Voir toute la régulation (${products.filter(p => p.category === 'regulation').length})`, items: pickList(['cocon-qtz', 'pettinaroli-91', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation') },
     { id: 'phares', label: 'Phares', href: '/catalogue/', ctaLabel: `Catalogue complet (${products.length})`, items: pickList(['cocon-qtz', 'robinet-dequilibrage-hydrocontrol-vtr', 'regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'regufloor-stations-de-regulation-pour-surfaces-chauffantes']) },
     { id: 'surface', label: 'Surface chauffante', href: '/catalogue/?categorie=surface', ctaLabel: `Voir toute la surface chauffante (${products.filter(p => p.category === 'surface').length})`, items: pickList(['copert-et-copex-tubes-plastiques', 'cofloor-systeme-de-dalle-a-plots', 'regufloor-stations-de-regulation-pour-surfaces-chauffantes', 'unibox-e-rtl-regulation-de-la-temperature-de-retour'], 'surface') },
     { id: 'chaufferie', label: 'Local chaufferie', href: '/catalogue/?categorie=chaufferie', ctaLabel: `Voir tout le local chaufferie (${products.filter(p => p.category === 'chaufferie').length})`, items: pickList(['regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'regumat-m-130-stations-pour-circuits-de-chauffage-melange', 'hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition', 'regumat-blocs-de-repartition'], 'chaufferie') },
-    { id: 'regulation', label: 'Régulation', href: '/catalogue/?categorie=regulation', ctaLabel: `Voir toute la régulation (${products.filter(p => p.category === 'regulation').length})`, items: pickList(['cocon-qtz', 'pettinaroli-91', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation') },
     { id: 'solaire', label: 'Solaire thermique', href: '/catalogue/?categorie=solaire', ctaLabel: `Voir tout le solaire thermique (${products.filter(p => p.category === 'solaire').length})`, items: pickList(['ballon-e-c-s', 'capteur-solaire', 'regusol', 'hydrocontrol-str'], 'solaire') }
   ];
 
@@ -230,10 +76,10 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
       <div class="wrap bis-stage">
         <div class="bis-copy">
           <p class="bis-kicker">Génie thermique &nbsp;/&nbsp; Tunisie</p>
-          <h1>La maîtrise du débit.<br><em>La précision du confort.</em></h1>
-          <p>Régulation hydraulique, équilibrage et chauffage en Tunisie.</p>
+          <h1>Équilibrage thermique.<br><em>Notre spécialité.</em></h1>
+          <p>Robinetterie d’équilibrage, régulation et chauffage en Tunisie.</p>
           <div class="bis-actions">
-            <a href="#expertises">Nos solutions <span aria-hidden="true">→</span></a>
+            <a href="/solutions/regulation/">Équilibrage thermique <span aria-hidden="true">→</span></a>
             <a href="/contact/#quote-form">Étudier mon projet</a>
           </div>
         </div>
@@ -262,6 +108,14 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
     <ul class="wrap bis-brands" aria-label="Nos marques">
       ${homePartnerData.map(p => renderHomePartner(p, false)).join('')}
     </ul>
+    <section class="application-section wrap" id="specialite">
+      <div class="trade-heading">
+        <div><span class="st-eyebrow">Notre spécialité</span><h2>Équilibrage thermique</h2><p>La bonne température, au bon endroit : robinets et solutions d’équilibrage choisis pour votre installation.</p></div>
+        <a class="text-link" href="/catalogue/?categorie=regulation">Toute la gamme (${products.filter(p => p.category === 'regulation').length}) ↗</a>
+      </div>
+      <div class="featured-products featured-four">${pickList(['robinet-de-bouclage-thermique-aquastrom-tv', 'cocon-qtz', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation').map(p => card(p)).join('')}</div>
+      <div class="specialty-actions"><a class="st-pill-btn solid" href="/contact/#quote-form"><span class="st-dash"></span><span>Demander un devis équilibrage</span></a><a class="st-pill-btn dark-outline" href="/solutions/regulation/"><span>Découvrir notre spécialité →</span></a></div>
+    </section>
     <section class="application-section wrap" id="expertises">
       <div class="trade-heading">
         <div><span class="st-eyebrow">Nos solutions</span><h2>Nos domaines d’expertise</h2></div>
@@ -269,41 +123,6 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
       </div>
       <div class="domains">${applications}</div>
     </section>
-    <section class="circuit-band">
-      <div class="wrap circuit-inner">
-        <div>
-          <span class="st-eyebrow light">Schéma interactif</span>
-          <h2>Explorez le circuit hydraulique.</h2>
-          <a class="btn" href="#schema-systeme">Explorer le schéma ↗</a>
-        </div>
-        <div class="circuit-map">
-          <svg viewBox="0 0 660 200" fill="none" stroke="#e3eaf0" stroke-width="2" aria-hidden="true">
-            <g stroke="#ffffff35" stroke-width="1" stroke-dasharray="4 5">
-              <circle cx="95" cy="105" r="87"/><circle cx="395" cy="100" r="90"/>
-              <path d="M0 88H660M0 153H660M94 4V198M395 0V200M575 0V200"/>
-            </g>
-            <path stroke="#ff694b" stroke-width="5" d="M143 88H556"/>
-            <path stroke="#36a8ed" stroke-width="5" d="M556 153H143"/>
-            <path stroke="#ff694b" stroke-width="4" d="m191 81 10 7-10 7m289-14 10 7-10 7"/>
-            <path stroke="#36a8ed" stroke-width="4" d="m310 146-10 7 10 7m160-14-10 7 10 7"/>
-            <g fill="#101820">
-              <rect x="46" y="34" width="97" height="143" rx="10"/>
-              <path d="M81 34V17h27v17M46 138h97M56 46h77v80H56zM78 177v10m32-10v10"/>
-              <circle cx="94" cy="157" r="6"/>
-              <path d="M94 68c3 13-14 14-12 28s25 15 25-1c0-9-6-19-13-27Z"/>
-              <circle cx="250" cy="88" r="19"/><path d="M241 74v28l24-14Z"/>
-              <path d="M370 74v28l50-28v28Z M395 88V60"/>
-              <rect x="375" y="31" width="40" height="29" rx="6"/>
-              <path d="M375 49h40M358 77v22m74-22v22M546 77v22m0 43v22"/>
-              ${Array.from({length:7},(_,i)=>`<rect x="${556+13*i}" y="64" width="12" height="110" rx="5"/>`).join('')}
-            </g>
-          </svg>
-          ${['Station de chauffage','Vanne de régulation','Circuit mélangé'].map((name,i)=>`<a href="#schema-systeme" data-part="${[1,4,2][i]}" aria-label="${name}" title="${name}">${i+1}</a>`).join('')}
-        </div>
-      </div>
-    </section>
-    ${renderSchematicSection({ products, icon })}
-
     <section class="featured-section" data-showcase data-reveal><div class="wrap">
       <div class="showcase-head">
         <div>
@@ -311,7 +130,7 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
           <h2>Produits phares</h2>
           <span class="st-bar" aria-hidden="true"></span>
         </div>
-        <a class="text-link showcase-all-link" href="/catalogue/" data-showcase-cta>Catalogue complet (${products.length})</a>
+        <a class="text-link showcase-all-link" href="${showcaseTabs[0].href}" data-showcase-cta>${showcaseTabs[0].ctaLabel}</a>
       </div>
       <div class="showcase-tabs" role="tablist" aria-label="Filtrer la sélection par univers">
         ${showcaseTabs.map((t, i) => `<button type="button" role="tab" aria-selected="${i === 0}" data-showcase-tab="${t.id}" data-showcase-href="${t.href}" data-showcase-label="${t.ctaLabel}">${t.label}</button>`).join('')}
@@ -541,11 +360,11 @@ export function contactPage({ icon, breadcrumb, faq }) {
 
           <div class="ct-chip-group" id="need-group">
             <span class="ct-chip-label">Solution recherchée</span>
-            <select id="need" name="need" class="sr-only" tabindex="-1" aria-hidden="true"><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Régulation & équilibrage</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select>
+            <select id="need" name="need" class="sr-only" tabindex="-1" aria-hidden="true"><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Équilibrage thermique</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select>
             <div class="ct-pills" role="group" aria-label="Choisir une solution">
               <button type="button" data-need-chip="surface" aria-pressed="false">Surface chauffante</button>
               <button type="button" data-need-chip="chaufferie" aria-pressed="false">Local chaufferie</button>
-              <button type="button" data-need-chip="regulation" aria-pressed="false">Régulation &amp; équilibrage</button>
+              <button type="button" data-need-chip="regulation" aria-pressed="false">Équilibrage thermique</button>
               <button type="button" data-need-chip="solaire" aria-pressed="false">Solaire thermique</button>
               <button type="button" data-need-chip="autre" aria-pressed="false">Projet global / autre</button>
             </div>
@@ -694,7 +513,7 @@ export function bismartTvPage({ icon, breadcrumb, cta }) {
 
 export function solutionHero({ id, category, products, breadcrumb, icon, extraCta = '' }) {
   const titles = {
-    regulation:'Régulation<br><span>hydraulique.</span>',
+    regulation:'Équilibrage<br><span>thermique.</span>',
     surface:'Plancher<br><span>chauffant.</span>',
     chaufferie:'Local de<br><span>chaufferie.</span>',
     solaire:'Solaire<br><span>thermique.</span>'
@@ -717,10 +536,10 @@ export function solutionHero({ id, category, products, breadcrumb, icon, extraCt
 
 export function solutionsHubPage({ cats, products, breadcrumb, icon, approach, cta }) {
   const photos = {
-    surface: '/assets/plancher-villa.webp',
-    chaufferie: '/assets/boiler-room.webp',
-    regulation: '/assets/regulation-hydraulique.webp',
-    solaire: '/assets/solaire.jpg'
+    surface: '/assets/plancher-chantier.webp',
+    chaufferie: '/assets/chaufferie-pompes.webp',
+    regulation: '/assets/cocon-qtz-mesure.webp',
+    solaire: '/assets/solaire-cosmosolar.webp'
   };
 
   const cards = Object.entries(cats).map(([id, c], idx) => {
@@ -758,7 +577,7 @@ export function solutionsHubPage({ cats, products, breadcrumb, icon, approach, c
   return `
     ${pageHero('solutions', breadcrumb([['Nos solutions']]),
       'Nos solutions<br><span>thermiques.</span>',
-      'Régulation hydraulique, plancher chauffant, chaufferie et solaire thermique pour vos installations.',
+      'Équilibrage thermique, plancher chauffant, chaufferie et solaire thermique pour vos installations.',
       `<div class="trade-quick-chips" aria-label="Accès rapide aux univers">
             
             ${Object.entries(cats).map(([id, c]) => `<a href="/solutions/${id}/">${c.short}</a>`).join('')}
@@ -778,7 +597,6 @@ export function solutionsHubPage({ cats, products, breadcrumb, icon, approach, c
       </div>
     </section>
 
-    ${renderSchematicSection({ products, icon })}
     ${approach()}
     ${cta()}`;
 }
@@ -961,10 +779,10 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
   const stSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${stIcons[k]}</svg>`;
 
   const marqueeCards = [
-    { href: '/solutions/surface/', img: 'plancher-villa.webp', ic: 'grid', tag: 'Diffusion douce', title: 'Surface chauffante', desc: 'Planchers chauffants basse température et confort thermique invisible.' },
-    { href: '/solutions/chaufferie/', img: 'boiler-room.webp', ic: 'pump', tag: 'Production collective', title: 'Local chaufferie', desc: 'Groupes de pompage, collecteurs acier inox et bouteilles de découplage.' },
-    { href: '/solutions/regulation/', img: 'regulation-hydraulique.webp', ic: 'tune', tag: 'Hydraulique fine', title: 'Régulation & équilibrage', desc: 'Vannes thermostatiques motorisées et équilibrage dynamique Oventrop.' },
-    { href: '/solutions/solaire/', img: 'solaire.jpg', ic: 'solar', tag: 'Énergie renouvelable', title: 'Solaire thermique', desc: 'Capteurs sélectifs haute efficacité et ballons tampons Cordivari.' },
+    { href: '/solutions/surface/', img: 'plancher-chantier.webp', ic: 'grid', tag: 'Diffusion douce', title: 'Surface chauffante', desc: 'Planchers chauffants basse température et confort thermique invisible.' },
+    { href: '/solutions/chaufferie/', img: 'chaufferie-pompes.webp', ic: 'pump', tag: 'Production collective', title: 'Local chaufferie', desc: 'Groupes de pompage, collecteurs acier inox et bouteilles de découplage.' },
+    { href: '/solutions/regulation/', img: 'vanne-equilibrage-mesure.webp', ic: 'tune', tag: 'Notre spécialité', title: 'Équilibrage thermique', desc: 'Vannes thermostatiques motorisées et équilibrage dynamique Oventrop.' },
+    { href: '/solutions/solaire/', img: 'solaire-cosmosolar.webp', ic: 'solar', tag: 'Énergie renouvelable', title: 'Solaire thermique', desc: 'Capteurs sélectifs haute efficacité et ballons tampons Cordivari.' },
     { href: '/produits/copert-et-copex-tubes-plastiques/', img: '1402152_2_frei-1024x973.jpg', ic: 'pipe', tag: 'Distribution réseau', title: 'Tubes PE-RT & PEX', desc: 'Tuyauteries avec barrière anti-oxygène EVOH certifiée DIN 4726.' },
     { href: '/produits/regumat-s-130-stations-pour-circuits-de-chauffage-direct/', img: 'Local-chaufferie2.jpg', ic: 'gear', tag: 'Génie climatique', title: 'Stations Regumat', desc: 'Groupes hydrauliques Oventrop pré-montés et isolés pour chaufferies.' },
     { href: '/produits/cofloor-systeme-de-dalle-a-plots/', img: '1402210_frei-1-1024x1024.jpg', ic: 'grid', tag: 'Isolation & pose', title: 'Système Cofloor', desc: 'Dalles à plots isolantes pour une pose rapide et régulière des tubes.' }
@@ -983,11 +801,11 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
     </a>`;
 
   const values = [
-    { ic: 'thermo', img: 'plancher-villa.webp', title: 'Votre confort', text: 'Température homogène, acoustique silencieuse et régulation millimétrée au quotidien pour les occupants.' },
-    { ic: 'shield', img: 'hero-heating.webp', title: 'Fiabilité', text: 'Composants européens certifiés aux normes les plus rigoureuses (DIN, EN, CE) pour une longévité éprouvée.' },
-    { ic: 'leaf', img: 'solaire.jpg', title: 'Impact vert', text: 'Maîtrise rigoureuse des consommations énergétiques et valorisation maximale des apports solaires.' },
-    { ic: 'trend', img: 'regulation-hydraulique.webp', title: 'Efficacité', text: 'Rendements hydrauliques optimaux, équilibrage précis et pertes de charge maîtrisées sur chaque circuit.' },
-    { ic: 'support', img: 'boiler-room.webp', title: 'Orientation client', text: 'Accompagnement de l’étude thermique initiale jusqu’à la mise en service et au suivi sur chantier.' }
+    { ic: 'thermo', img: 'plancher-chantier.webp', title: 'Votre confort', text: 'Température homogène, acoustique silencieuse et régulation millimétrée au quotidien pour les occupants.' },
+    { ic: 'shield', img: 'plancher-chantier.webp', title: 'Fiabilité', text: 'Composants européens certifiés aux normes les plus rigoureuses (DIN, EN, CE) pour une longévité éprouvée.' },
+    { ic: 'leaf', img: 'solaire-cosmosolar.webp', title: 'Impact vert', text: 'Maîtrise rigoureuse des consommations énergétiques et valorisation maximale des apports solaires.' },
+    { ic: 'trend', img: 'vanne-equilibrage-mesure.webp', title: 'Efficacité', text: 'Rendements hydrauliques optimaux, équilibrage précis et pertes de charge maîtrisées sur chaque circuit.' },
+    { ic: 'support', img: 'chaufferie-pompes.webp', title: 'Orientation client', text: 'Accompagnement de l’étude thermique initiale jusqu’à la mise en service et au suivi sur chantier.' }
   ];
 
   const steps = [
@@ -1020,7 +838,7 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
       
       ${pageHero('equipe', breadcrumb([['À propos']]),
       'À propos de<br><span>Bismart.</span>',
-      'Depuis Nouvelle Ariana, notre équipe accompagne les professionnels du chauffage et de la régulation hydraulique en Tunisie.',
+      'Depuis Nouvelle Ariana, notre équipe accompagne les professionnels du chauffage et de l’équilibrage thermique en Tunisie.',
       `<div class="sol-hero-actions"><a class="st-pill-btn ghost" href="#qui-sommes-nous">En savoir plus ↓</a></div>`)}
 
       <!-- 2. QUI SOMMES-NOUS -->

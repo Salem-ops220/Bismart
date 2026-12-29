@@ -12,7 +12,7 @@
     },
     {
       "id": "regulation",
-      "name": "Régulation et équilibrage",
+      "name": "Équilibrage thermique",
       "sourceUrl": "https://www.bismart.tn/regulation-et-equilibrage/"
     }
   ],
@@ -11624,6 +11624,946 @@
         "url": "https://www.bismart.tn/cocon-qtz/"
       },
       "verification": "source-listed-with-issues"
+    },
+    {
+      "id": "robinet-de-bouclage-thermique-aquastrom-tv",
+      "name": "Aquastrom TV · Robinets de bouclage thermiques",
+      "model": "Aquastrom TV",
+      "series": "Aquastrom TV",
+      "brand": "Oventrop",
+      "equipment": "tbv",
+      "category": "regulation",
+      "description": "Robinet de bouclage thermique pour l’équilibrage thermique des boucles d’eau chaude sanitaire. Il régule automatiquement le débit selon la température, soutient la désinfection thermique et permet de limiter le débit maximal. Corps en bronze au silicium, DN 15 et DN 20, PN 16.",
+      "summary": "Robinet de bouclage thermique pour l’équilibrage thermique des boucles d’eau chaude sanitaire.",
+      "specs": [],
+      "imageFile": "/assets/imported/b3a34955426532.jpg",
+      "imagePath": "/assets/imported/b3a34955426532.jpg",
+      "imageUrl": "https://www.oventrop.com/",
+      "gallery": [
+        {
+          "file": "/assets/imported/b3a34955426532.jpg",
+          "sourceUrl": "https://www.oventrop.com/",
+          "sourcePage": "https://www.oventrop.com/",
+          "sha256": "40973551d0fab54776130a3ccd3f6e95c957b186ca79368d3eba1d112c4c0569",
+          "status": "manufacturer-verified"
+        }
+      ],
+      "sourceUrl": "https://www.oventrop.com/",
+      "brandEvidence": {
+        "type": "pdf",
+        "file": "/assets/imported/bf8154115af7d3.pdf",
+        "page": 1
+      },
+      "variants": [
+        {
+          "reference": "4202504",
+          "description": "Aquastrom TV DN 15, filetage femelle Rp ½, avec accessoires, Kvs 1,24, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "15"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage femelle"
+            ],
+            "dimensions": [
+              "Rp ½"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "1,24"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202553",
+          "description": "Aquastrom TV DN 15, filetage femelle Rp ½, version F, Kvs 1,24, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "15"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage femelle"
+            ],
+            "dimensions": [
+              "Rp ½"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "1,24"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202506",
+          "description": "Aquastrom TV DN 20, filetage femelle Rp ¾, avec accessoires, Kvs 2,21, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "20"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage femelle"
+            ],
+            "dimensions": [
+              "Rp ¾"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "2,21"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202554",
+          "description": "Aquastrom TV DN 20, filetage femelle Rp ¾, version F, Kvs 2,21, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "20"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage femelle"
+            ],
+            "dimensions": [
+              "Rp ¾"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "2,21"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202704",
+          "description": "Aquastrom TV DN 15, filetage mâle G ¾ à joint plat, avec accessoires, Kvs 1,24, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "15"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage mâle"
+            ],
+            "dimensions": [
+              "G ¾"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "1,24"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202753",
+          "description": "Aquastrom TV DN 15, filetage mâle G ¾ à joint plat, version F, Kvs 1,24, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "15"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage mâle"
+            ],
+            "dimensions": [
+              "G ¾"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "1,24"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202706",
+          "description": "Aquastrom TV DN 20, filetage mâle G 1 à joint plat, avec accessoires, Kvs 2,21, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "20"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage mâle"
+            ],
+            "dimensions": [
+              "G 1"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "2,21"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202754",
+          "description": "Aquastrom TV DN 20, filetage mâle G 1 à joint plat, version F, Kvs 2,21, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "20"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage mâle"
+            ],
+            "dimensions": [
+              "G 1"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "2,21"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202604",
+          "description": "Aquastrom TV DN 15, filetage femelle Rp ½, sans accessoires, Kvs 1,24, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "15"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage femelle"
+            ],
+            "dimensions": [
+              "Rp ½"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "1,24"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202606",
+          "description": "Aquastrom TV DN 20, filetage femelle Rp ¾, sans accessoires, Kvs 2,21, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "20"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage femelle"
+            ],
+            "dimensions": [
+              "Rp ¾"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "2,21"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202804",
+          "description": "Aquastrom TV DN 15, filetage mâle G ¾ à joint plat, sans accessoires, Kvs 1,24, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "15"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage mâle"
+            ],
+            "dimensions": [
+              "G ¾"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "1,24"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        },
+        {
+          "reference": "4202806",
+          "description": "Aquastrom TV DN 20, filetage mâle G 1 à joint plat, sans accessoires, Kvs 2,21, PN 16, bronze au silicium",
+          "sources": [
+            {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          ],
+          "status": "source-listed",
+          "origin": "manufacturer-table",
+          "pdfEvidence": [
+            {
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5,
+              "method": "embedded-text"
+            }
+          ],
+          "attributes": {
+            "DN": [
+              "20"
+            ],
+            "PN": [
+              "16"
+            ],
+            "connections": [
+              "filetage mâle"
+            ],
+            "dimensions": [
+              "G 1"
+            ],
+            "materials": [
+              "bronze"
+            ],
+            "Kvs": [
+              "2,21"
+            ]
+          },
+          "attributeSources": {
+            "DN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "PN": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "connections": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "dimensions": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            },
+            "materials": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 1
+            },
+            "Kvs": {
+              "type": "pdf",
+              "file": "/assets/imported/bf8154115af7d3.pdf",
+              "page": 5
+            }
+          },
+          "referenceStatus": "present-in-manufacturer-pdf"
+        }
+      ],
+      "datasheet": "/assets/imported/bf8154115af7d3.pdf",
+      "documents": [
+        {
+          "file": "/assets/imported/bf8154115af7d3.pdf",
+          "sourceUrl": "https://www.oventrop.com/",
+          "name": "Oventrop Aquastrom TV - Fiche technique.pdf",
+          "sha256": "bf8154115af7d3573764c956a90ed52e7a234b870c4594e8b4f0f3fbabc9707a",
+          "status": "family-matched",
+          "referenceMatches": [
+            "4202504",
+            "4202553",
+            "4202506",
+            "4202554",
+            "4202704",
+            "4202753",
+            "4202706",
+            "4202754",
+            "4202604",
+            "4202606",
+            "4202804",
+            "4202806"
+          ]
+        }
+      ],
+      "issues": [],
+      "provenance": {
+        "publisher": "Oventrop",
+        "page": "https://www.oventrop.com/",
+        "snapshot": "/assets/imported/bf8154115af7d3.pdf",
+        "checkedAt": "2026-12-26T00:00:00+00:00"
+      },
+      "verification": "manufacturer-verified"
     },
     {
       "id": "multiblock-t-raccords-avec-robinet-thermostatique",

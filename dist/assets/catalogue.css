@@ -44,7 +44,7 @@ section.catalogue-intro {
   inset:0 0 0 35%;
   z-index:-1;
   background:linear-gradient(90deg,var(--hero) 0%,rgba(8,17,25,.73) 21%,rgba(8,17,25,.08) 65%),
-             url('/assets/catalogue-chaufferie.webp') center 52% / cover no-repeat;
+             url('/assets/chaufferie-pompes.webp') center 52% / cover no-repeat;
 }
 .catalogue-intro>.wrap {display:block;padding-top:24px;padding-bottom:22px}
 .catalogue-intro .catalogue-hero-copy {max-width:min(610px,56%)}
@@ -64,7 +64,7 @@ section.catalogue-intro {
 .catalogue-hero-stats strong span {color:#e2e8e7;margin:0;font-size:.8rem}
 .catalogue-hero-stats>a {margin:0;max-width:none;color:white;font-size:.83rem;flex-basis:auto}
 @media(max-width:760px){
- .catalogue-intro::before {inset:0;background-position:center,75% 45%;background-image:linear-gradient(90deg,rgba(8,17,25,.96),rgba(8,17,25,.84) 65%,rgba(8,17,25,.72)),url('/assets/catalogue-chaufferie.webp')}
+ .catalogue-intro::before {inset:0;background-position:center,75% 45%;background-image:linear-gradient(90deg,rgba(8,17,25,.96),rgba(8,17,25,.84) 65%,rgba(8,17,25,.72)),url('/assets/chaufferie-pompes.webp')}
  .catalogue-intro .catalogue-hero-copy {max-width:100%}
  .catalogue-intro .breadcrumb {margin-bottom:17px}
  .catalogue-intro>.wrap {padding-block:18px}

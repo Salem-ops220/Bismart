@@ -5,7 +5,7 @@ import { searchCatalogue } from '../dist/assets/catalogue-search.js';
 const CAT_LABELS = {
   surface: 'Surface chauffante',
   chaufferie: 'Local chaufferie',
-  regulation: 'Régulation & équilibrage',
+  regulation: 'Équilibrage thermique',
   solaire: 'Solaire thermique'
 };
 
@@ -84,7 +84,7 @@ function buildSystemPrompt(matches) {
       ].filter(Boolean).join('\n')).join('\n\n')
     : 'Aucun produit spécifique trouvé pour cette requête exacte. Orientez l’utilisateur vers /catalogue/ ou notre équipe technique.';
 
-  return `Tu es « Assistant Bismart », l’ingénieur-conseil IA officiel de Bismart Tunisie — spécialiste des systèmes de chauffage, rafraîchissement de surface, local chaufferie, régulation & équilibrage hydraulique et solaire thermique.
+  return `Tu es « Assistant Bismart », l’ingénieur-conseil IA officiel de Bismart Tunisie — spécialiste des systèmes de chauffage, rafraîchissement de surface, local chaufferie, équilibrage thermique et solaire thermique.
 
 Identité & coordonnées Bismart :
 - Showroom & agence technique : 32 Avenue Habib Bourguiba, Nouvelle Ariana 2080, Tunisie

@@ -354,3 +354,20 @@ main .page-intro.field-assistant p.lead{margin-top:12px;font-size:15px}
  .field-hero .sol-hero-actions:has(a:nth-child(3)){grid-template-columns:1fr}
  .field-catalogue .field-count:before{display:none}
 }
+/* Portrait site photo: keep the floor tubes in frame when cropped. */
+img[src*="plancher-chantier"]{object-position:50% 72%!important}
+/* The valve photo is shown whole: no cropping and no shading over it. */
+.field-regulation .field-photo img{object-fit:contain;object-position:right center}
+.field-regulation .field-photo:after{display:none}
+@media(min-width:761px){main .page-intro.field-regulation{padding-block:28px}.field-regulation .field-photo{top:14px;bottom:14px}.field-regulation .field-copy{position:relative}}
+@media(min-width:761px) and (max-width:1300px){.field-regulation .field-copy{width:44%}}
+@media(max-width:760px){.field-regulation .field-photo{height:200px;margin-top:14px}.field-regulation .field-photo img{object-position:center}}
+
+.sol-overview-img[src*="pettinaroli-gamme"]{height:auto!important;min-height:0!important;aspect-ratio:7/5;object-fit:contain!important;align-self:center}
+
+img[src*="solaire-cosmosolar"]{object-position:50% 18%!important}
+
+.specialty-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+.editorial{overflow-wrap:anywhere}
+.editorial{min-width:0}

@@ -1,4 +1,6 @@
 {
+  "/assets/imported/b3a34955426532.jpg": {"480": "/assets/fast/a0905859ce9814-480.webp"},
+  "/assets/plancher-chantier.webp": {"480": "/assets/fast/3e42cb07d0b02a-480.webp", "900": "/assets/fast/cd6935c632201f-900.webp"},
   "/assets/bismart-salon-1080p50.webp": {
     "480": "/assets/fast/c272fe6b0603b3-480.webp",
     "900": "/assets/fast/c272fe6b0603b3-900.webp"
@@ -354,18 +356,6 @@
   "/assets/realisations/visites-7.webp": {
     "480": "/assets/fast/c509b1449bc234-480.webp",
     "900": "/assets/fast/c509b1449bc234-900.webp"
-  },
-  "/assets/realisations/visites-8.webp": {
-    "480": "/assets/fast/cb71d8756883e9-480.webp",
-    "900": "/assets/fast/cb71d8756883e9-900.webp"
-  },
-  "/assets/realisations/visites-9.webp": {
-    "480": "/assets/fast/4b6e374506a778-480.webp",
-    "900": "/assets/fast/4b6e374506a778-900.webp"
-  },
-  "/assets/realisations/visites-10.webp": {
-    "480": "/assets/fast/328d63ed1be175-480.webp",
-    "900": "/assets/fast/328d63ed1be175-900.webp"
   },
   "/assets/WhatsApp-Image-2022-12-22-at-13.09.04-435x326.jpeg": {
     "480": "/assets/fast/3784238d457ddc-480.webp"

@@ -1,5 +1,10 @@
 [
   {
+    "from": "/schemas-interactifs/",
+    "to": "/solutions/",
+    "status": 301
+  },
+  {
     "from": "/surface-chauffante/",
     "to": "/solutions/surface/",
     "status": 301

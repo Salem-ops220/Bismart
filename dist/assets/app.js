@@ -178,7 +178,7 @@ if(form){
  });
  $('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(emailBody);notify('Demande copiée. Collez-la dans un e-mail à commercial@bismart.tn.');}catch{const selection=window.getSelection(),range=document.createRange();range.selectNodeContents($('#email-body'));selection.removeAllRanges();selection.addRange(range);notify('Texte sélectionné. Utilisez la commande Copier de votre appareil.');}});
  $('#download-email').addEventListener('click',()=>{const blob=new Blob(['Destinataire : commercial@bismart.tn\n\n'+emailBody],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='demande-devis-bismart.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});}
-const catNames={surface:'Surface chauffante',chaufferie:'Local chaufferie',regulation:'Régulation & équilibrage',solaire:'Solaire thermique'};
+const catNames={surface:'Surface chauffante',chaufferie:'Local chaufferie',regulation:'Équilibrage thermique',solaire:'Solaire thermique'};
 async function ensureCatalogue(){
  if(catalogue.length)return catalogue;
  try{const r=await fetch(verUrl('/assets/catalogue.json'),{cache:'force-cache'});if(r.ok)catalogue=await r.json();}catch{}
@@ -475,39 +475,6 @@ if(reveals.length&&'IntersectionObserver'in window&&!matchMedia('(prefers-reduce
  const gallery=document.querySelector('.bis-gallery');
  if(!gallery)return;
  const photos=document.querySelectorAll('.bis-photos img');
- const schematic=document.querySelector('.circuit-band + #schema-systeme');
- if(schematic){
-   const trigger=document.querySelector('.circuit-inner .btn');
-   trigger.setAttribute('aria-controls',schematic.id);
-   const expand=(open)=>{
-     schematic.hidden=!open;
-     trigger.setAttribute('aria-expanded',String(open));
-     trigger.textContent=open?'Masquer le schéma ↑':'Explorer le schéma ↗';
-   };
-   expand(location.hash==='#schema-systeme');
-   window.addEventListener('hashchange',()=>{
-     if(location.hash==='#schema-systeme'){
-       expand(true);
-       schematic.scrollIntoView();
-     }
-   });
-   document.querySelectorAll('a[href="#schema-systeme"],a[href="/#schema-systeme"]').forEach(link=>{
-     link.addEventListener('click',e=>{
-       if(link===trigger&&!schematic.hidden){
-         e.preventDefault();
-         expand(false);
-         if(location.hash==='#schema-systeme')history.replaceState(null,'',location.pathname+location.search);
-         return;
-       }
-       expand(true);
-       if(link.dataset.part){
-         const explorer=schematic.querySelector('bismart-explorer');
-         explorer.dataset.part=link.dataset.part;
-         explorer.dispatchEvent(new Event('select-part'));
-       }
-     });
-   });
- }
  let index=0;
  const film=document.querySelector('.bis-film');
  const toggle=gallery.querySelector('.bis-play');

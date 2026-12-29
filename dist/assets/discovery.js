@@ -208,7 +208,7 @@ function renderComparison(){
    };
    return select;
  });
- line('Application',({p})=>({surface:'Surface chauffante',regulation:'Régulation et équilibrage',chaufferie:'Chaufferie',solaire:'Solaire thermique'})[p.category]);
+ line('Application',({p})=>({surface:'Surface chauffante',regulation:'Équilibrage thermique',chaufferie:'Chaufferie',solaire:'Solaire thermique'})[p.category]);
  const keys=new Set(columns.flatMap(c=>c.values.flatMap(v=>Object.keys(v.attributes||{}))));
  const labels={materials:'Matière',dimensions:'Dimensions',connections:'Raccordement'};
  for(const k of keys)line(labels[k]||k,({values})=>[...new Set(values.flatMap(v=>v.attributes?.[k]||[]))].sort((a,b)=>String(a).localeCompare(String(b),'fr',{numeric:true})).join(' · '));

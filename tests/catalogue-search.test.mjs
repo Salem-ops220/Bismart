@@ -107,3 +107,23 @@ test('spelling corrections preserve DN and PN constraints',()=>{
  assert.ok(correct.length);
  assert.deepEqual(matches('Coccon DN 25 PN 25'),correct);
 });
+
+const ids=query=>searchCatalogue(products,{query}).map(r=>r.product.id);
+const manifolds=['regumat-blocs-de-repartition','hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition'];
+test('trade words find the equipment first, not a PDF that only mentions it',()=>{
+ for(const query of ['collecteur','collecteurs','Collecteur','colecteur','collecteru','nourrice','bloc de répartition'])
+  assert.deepEqual(manifolds.filter(id=>!ids(query).slice(0,3).includes(id)),[],query);
+ assert.match(ids('séparateur hydraulique')[0],/hydrofixx/);
+ assert.match(ids('moteur')[0],/aktor|moteur/);
+ assert.match(ids('chauffe-eau')[0],/ballon/);
+});
+test('plurals, linking words and typos give the same products',()=>{
+ assert.deepEqual(ids('ballons'),ids('ballon'));
+ assert.deepEqual(ids('robinets thermostatiques').sort(),ids('robinet thermostatique').sort());
+ assert.deepEqual(ids('station de régulation'),ids('station régulation'));
+ assert.deepEqual(ids('termostatique'),ids('thermostatique'));
+ assert.deepEqual(ids('qzxwvk'),[]);
+});
+test('every product is found by its own name, listed in the first results',()=>{
+ for(const p of products)assert.ok(ids(p.name).slice(0,3).includes(p.id),p.name+' → '+ids(p.name).slice(0,3));
+});

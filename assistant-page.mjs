@@ -3,7 +3,7 @@ export function assistantPage({ data, icon }) {
   const totalVariants = data.products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
   const starters = [
     {
-      tag: 'Équilibrage hydraulique',
+      tag: 'Équilibrage thermique',
       title: 'Quelle vanne d’équilibrage en DN 25 ?',
       prompt: 'Quelle vanne d’équilibrage en DN 25 me conseillez-vous chez Bismart (statique vs PICV) ?'
     },

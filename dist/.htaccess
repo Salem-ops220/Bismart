@@ -1,4 +1,5 @@
 <IfModule mod_alias.c>
+RedirectMatch 301 ^/schemas-interactifs/$ /solutions/
 RedirectMatch 301 ^/surface-chauffante/$ /solutions/surface/
 RedirectMatch 301 ^/local-chaufferie/$ /solutions/chaufferie/
 RedirectMatch 301 ^/regulation-et-equilibrage/$ /solutions/regulation/

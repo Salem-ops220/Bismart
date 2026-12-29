@@ -1,15 +1,11 @@
 [
   {
     "url": "/",
-    "title": "Régulation hydraulique et chauffage en Tunisie"
+    "title": "Équilibrage thermique et chauffage en Tunisie"
   },
   {
     "url": "/documentation/",
     "title": "Documentation technique"
-  },
-  {
-    "url": "/schemas-interactifs/",
-    "title": "Schémas interactifs"
   },
   {
     "url": "/solutions/",
@@ -25,7 +21,7 @@
   },
   {
     "url": "/solutions/regulation/",
-    "title": "Régulation et équilibrage"
+    "title": "Équilibrage thermique"
   },
   {
     "url": "/solutions/solaire/",
@@ -166,6 +162,10 @@
   {
     "url": "/produits/cocon-qtz/",
     "title": "Cocon QTZ"
+  },
+  {
+    "url": "/produits/robinet-de-bouclage-thermique-aquastrom-tv/",
+    "title": "Aquastrom TV · Robinets de bouclage thermiques"
   },
   {
     "url": "/produits/multiblock-t-raccords-avec-robinet-thermostatique/",

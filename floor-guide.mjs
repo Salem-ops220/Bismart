@@ -1,4 +1,4 @@
-export function floorGuide({ hero, icon, schematic, featuredCards = '', cta }) {
+export function floorGuide({ hero, icon, featuredCards = '', cta }) {
   const parts = [
     ['01 · Support de pose', 'La dalle à plots Cofloor fixe précisément le pas de pose du tube et protège l’isolation thermique avant le coulage de la chape.', 'cofloor-systeme-de-dalle-a-plots', 'Dalles à plots Cofloor'],
     ['02 · Tubes dans le sol', 'Les tubes PE-RT Copert ou PEX Copex à barrière anti-oxygène font circuler l’eau basse température de manière homogène.', 'copert-et-copex-tubes-plastiques', 'Tubes Copert et Copex'],
@@ -66,8 +66,6 @@ export function floorGuide({ hero, icon, schematic, featuredCards = '', cta }) {
         </div>
       </div>
     </section>
-
-    ${schematic}
 
     <section class="section"><div class="wrap floor-layout">
       <figure class="floor-photo"><img src="/assets/realisations/plancher-1.webp" width="590" height="440" alt="Pose du tube de chauffage entre les plots de la dalle" loading="lazy"><figcaption>Illustration de principe · Tubes de chauffage posés sur une dalle à plots.</figcaption></figure>

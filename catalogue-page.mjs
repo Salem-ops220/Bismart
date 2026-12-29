@@ -19,7 +19,7 @@ export function cataloguePage({data,cats,esc,imgFile,icon,breadcrumb}){
  <section class="catalogue-workspace wrap" aria-label="Catalogue technique"><div class="catalogue-brands" role="group" aria-label="Marque"><h2>Nos marques</h2><div class="catalogue-brand-list">${['',...new Set(data.products.map(p=>p.brand).filter(Boolean))].map((b,i)=>`<button type="button" data-brand-filter="${esc(b)}" aria-pressed="${!i}">${brandLabel(b,esc)}</button>`).join('')}</div></div><div class="catalogue-tools">
  <button type="button" id="guide-start">${icon('sliders')} Guide de choix</button>
  <div class="catalogue-applications" role="group" aria-label="Filtrer par application">
- ${['regulation','chaufferie','surface','solaire'].map((id,i)=>`<button type="button" data-app="${id}" aria-pressed="false"><img alt="" src="/assets/${['regulation-hydraulique.webp','boiler-room.webp','plancher-villa.webp','bis-solaire.webp'][i]}"><span>${['Régulation','Chaufferie','Plancher chauffant','Solaire'][i]}</span></button>`).join('')}
+ ${['regulation','chaufferie','surface','solaire'].map((id,i)=>`<button type="button" data-app="${id}" aria-pressed="false"><img alt="" src="/assets/${['vanne-equilibrage-mesure.webp','chaufferie-pompes.webp','plancher-chantier.webp','solaire-cosmosolar.webp'][i]}"><span>${['Équilibrage thermique','Chaufferie','Plancher chauffant','Solaire'][i]}</span></button>`).join('')}
  </div></div>
 <dialog class="catalogue-panel" id="product-peek" aria-labelledby="peek-title">
  <header><strong>Aperçu du produit</strong><button type="button" data-dismiss aria-label="Fermer">×</button></header>
