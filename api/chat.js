@@ -5,7 +5,7 @@ import { searchCatalogue } from '../dist/assets/catalogue-search.js';
 const CAT_LABELS = {
   surface: 'Surface chauffante',
   chaufferie: 'Local chaufferie',
-  regulation: 'Équilibrage thermique',
+  regulation: 'Équilibrage hydraulique',
   solaire: 'Solaire thermique'
 };
 
@@ -16,7 +16,7 @@ function loadProducts() {
   const litePath = path.join(process.cwd(), 'dist', 'assets', 'catalogue-lite.json');
   const raw = JSON.parse(fs.readFileSync(litePath, 'utf8'));
   cachedProducts = raw.products || [];
-  // Build compact category directory so the model always knows Bismart's full 62-family scope
+  // Build compact category directory so the model always knows Bismart's full product scope
   const byCat = new Map();
   for (const p of cachedProducts) {
     const label = CAT_LABELS[p.category] || p.category;
@@ -38,7 +38,7 @@ function summarizeMatches(products, query) {
     const tokens = cleaned
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
       .split(/[^a-z0-9]+/).filter(t => t.length >= 3 || /^\d{2,}$/.test(t))
-      .filter(t => !['pour', 'avec', 'dans', 'quel', 'quelle', 'quels', 'quelles', 'comment', 'besoin', 'prix', 'devis', 'bonjour', 'salut', 'merci', 'vous', 'avez', 'bismart', 'tunisie'].includes(t));
+      .filter(t => !['pour', 'avec', 'dans', 'quel', 'quelle', 'quels', 'quelles', 'comment', 'besoin', 'prix', 'devis', 'bonjour', 'salut', 'merci', 'vous', 'avez', 'bismart', 'tunisie', 'est', 'sont', 'etre', 'votre', 'vos', 'notre', 'nos', 'une', 'des', 'les', 'sur', 'par', 'que', 'qui', 'quoi', 'adresse', 'showroom', 'localisation', 'contact', 'telephone', 'whatsapp', 'email', 'mail', 'horaires', 'agence', 'visite', 'maps'].includes(t));
     const scoreMap = new Map();
     for (const tok of tokens.slice(0, 6)) {
       for (const h of searchCatalogue(products, { query: tok }).slice(0, 8)) {
@@ -84,7 +84,7 @@ function buildSystemPrompt(matches) {
       ].filter(Boolean).join('\n')).join('\n\n')
     : 'Aucun produit spécifique trouvé pour cette requête exacte. Orientez l’utilisateur vers /catalogue/ ou notre équipe technique.';
 
-  return `Tu es « Assistant Bismart », l’ingénieur-conseil IA officiel de Bismart Tunisie — spécialiste des systèmes de chauffage, rafraîchissement de surface, local chaufferie, équilibrage thermique et solaire thermique.
+  return `Tu es « Assistant Bismart », l’ingénieur-conseil IA officiel de Bismart Tunisie — spécialiste des systèmes de chauffage, rafraîchissement de surface, local chaufferie, équilibrage hydraulique et solaire thermique.
 
 Identité & coordonnées Bismart :
 - Showroom & agence technique : 32 Avenue Habib Bourguiba, Nouvelle Ariana 2080, Tunisie
@@ -93,7 +93,7 @@ Identité & coordonnées Bismart :
 - Partenaires industriels : Oventrop (Allemagne), Pettinaroli (Italie), Cordivari (Italie), Cosmosolar (Grèce), Viessmann (Allemagne).
 - Outils en ligne : Catalogue filtrable (/catalogue/), Bibliothèque PDF (/documentation/), Estimateur plancher chauffant (/solutions/surface/#estimateur-plancher), Demande de devis (/contact/).
 
-Catalogue complet Bismart (62 familles) :
+Catalogue complet Bismart (${cachedProducts?.length || 0} familles) :
 ${cachedCatalogueOverview}
 
 Règles de comportement strictes :
@@ -111,6 +111,7 @@ async function callGroq(systemPrompt, messages, apiKey) {
   const model = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
   const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
+    signal: AbortSignal.timeout(20000),
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Bearer ${apiKey}`
@@ -143,6 +144,7 @@ async function callGemini(systemPrompt, messages, apiKey) {
   }));
   const res = await fetch(url, {
     method: 'POST',
+    signal: AbortSignal.timeout(20000),
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       system_instruction: { parts: [{ text: systemPrompt }] },
@@ -162,6 +164,7 @@ async function callOpenAI(systemPrompt, messages, apiKey) {
   const model = process.env.OPENAI_MODEL || 'gpt-4o-mini';
   const res = await fetch('https://api.openai.com/v1/chat/completions', {
     method: 'POST',
+    signal: AbortSignal.timeout(20000),
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Bearer ${apiKey}`
@@ -237,8 +240,25 @@ function fallbackReply(matches, userText) {
   return `Je n’ai pas trouvé de référence exacte pour « ${userText.slice(0, 80)} » dans notre catalogue en ligne. Essayez un nom de gamme (ex. Cocon QTZ, Hydrocontrol, Cofloor, Ballon ECS), un diamètre (DN 25) ou contactez notre équipe technique au +216 71 718 323 / WhatsApp +216 92 444 736.`;
 }
 
+function isAllowedOrigin(req) {
+  const origin = String(req.headers?.origin || '').trim();
+  if (!origin) return true;
+  try {
+    const originHost = new URL(origin).hostname.toLowerCase();
+    const serverHost = String(req.headers?.host || '').replace(/:\d+$/, '').toLowerCase();
+    if (serverHost && originHost === serverHost) return true;
+    if (['bismart.tn', 'www.bismart.tn', 'localhost', '127.0.0.1'].includes(originHost)) return true;
+    if (originHost.endsWith('.bismart.tn') || originHost.endsWith('.hosting.ovh.net')) return true;
+    return false;
+  } catch {
+    return false;
+  }
+}
+
 export default async function handler(req, res) {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-store');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
   if (req.method === 'OPTIONS') {
     res.statusCode = 204;
     res.end();
@@ -247,6 +267,11 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.statusCode = 405;
     res.end(JSON.stringify({ error: 'Method not allowed' }));
+    return;
+  }
+  if (!isAllowedOrigin(req)) {
+    res.statusCode = 403;
+    res.end(JSON.stringify({ error: 'Origin not allowed' }));
     return;
   }
 
@@ -293,23 +318,27 @@ export default async function handler(req, res) {
   const geminiKey = (process.env.GEMINI_API_KEY || '').trim();
   const openaiKey = (process.env.OPENAI_API_KEY || '').trim();
 
+  const providers = [
+    groqKey ? ['groq', () => callGroq(systemPrompt, messages, groqKey)] : null,
+    geminiKey ? ['gemini', () => callGemini(systemPrompt, messages, geminiKey)] : null,
+    openaiKey ? ['openai', () => callOpenAI(systemPrompt, messages, openaiKey)] : null
+  ].filter(Boolean);
+
   let reply = '';
   let provider = 'catalogue-fallback';
-  try {
-    if (groqKey) {
-      reply = await callGroq(systemPrompt, messages, groqKey);
-      provider = 'groq';
-    } else if (geminiKey) {
-      reply = await callGemini(systemPrompt, messages, geminiKey);
-      provider = 'gemini';
-    } else if (openaiKey) {
-      reply = await callOpenAI(systemPrompt, messages, openaiKey);
-      provider = 'openai';
-    } else {
-      reply = fallbackReply(matches, lastUser.content);
+  for (const [name, invoke] of providers) {
+    try {
+      const candidate = await invoke();
+      if (candidate) {
+        reply = candidate;
+        provider = name;
+        break;
+      }
+    } catch (err) {
+      console.error(`[api/chat] ${name} error:`, err?.message || err);
     }
-  } catch (err) {
-    console.error('[api/chat] LLM error:', err?.message || err);
+  }
+  if (!reply) {
     reply = fallbackReply(matches, lastUser.content);
     provider = 'catalogue-fallback';
   }

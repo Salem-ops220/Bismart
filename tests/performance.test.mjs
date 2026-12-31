@@ -36,3 +36,16 @@ test('all responsive sources exist and priority images stay eager',()=>{
   }
  }
 });
+test('pages load at most two minified CSS bundles and local raster images have explicit dimensions',()=>{
+ for(const {url} of JSON.parse(fs.readFileSync('routes.json'))){
+  const html=fs.readFileSync('dist'+url+'index.html','utf8');
+  const sheets=[...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"?]+)/g)].map(m=>m[1]);
+  assert.ok(sheets.length>0&&sheets.length<=2,`${url}: expected <=2 stylesheets, got ${sheets.length}`);
+  for(const sheet of sheets)assert.ok(sheet.endsWith('.min.css')&&fs.existsSync('dist'+sheet),`${url}: ${sheet}`);
+  for(const [tag] of html.matchAll(/<img\b[^>]*>/g)){
+   const src=tag.match(/\s(?:src|data-slide-src)="(\/assets\/[^"]+\.(?:webp|png|jpe?g))"/i)?.[1];
+   if(!src)continue;
+   assert.ok(tag.includes('width=')&&tag.includes('height='),`${url}: missing width/height on ${src}`);
+  }
+ }
+});

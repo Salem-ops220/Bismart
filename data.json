@@ -12,7 +12,7 @@
     },
     {
       "id": "regulation",
-      "name": "Équilibrage thermique",
+      "name": "Équilibrage hydraulique",
       "sourceUrl": "https://www.bismart.tn/regulation-et-equilibrage/"
     }
   ],
@@ -14762,7 +14762,7 @@
           "referenceStatus": "source-listed-only"
         }
       ],
-      "imageFile": "/assets/imported/av9-manufacturer.jpg",
+      "imageFile": "/assets/imported/av9-manufacturer.webp",
       "datasheet": null,
       "issues": [
         "Le visuel de la page source est celui du Hydrocontrol VTR ; association rejetée.",
@@ -14782,7 +14782,7 @@
       ],
       "gallery": [
         {
-          "file": "/assets/imported/av9-manufacturer.jpg",
+          "file": "/assets/imported/av9-manufacturer.webp",
           "sourceUrl": "https://www.oventrop.com.cn/Pools/pimimages/7b5d03fce4d766a40e95c04081e2d5ee/org/1183704_frei.jpg",
           "sourcePage": "https://www.oventrop.com.cn/zh-CN/产品和系统/文章细节/1183703",
           "sha256": "0778a48f5fe8241cf450441a5777daf27f44fdafbf679965c78fa333d1b46eea",

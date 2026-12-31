@@ -1,3 +1,5 @@
 User-agent: *
-Disallow: /
-# Private redesign preview. Enable indexing only after production cutover.
+Allow: /
+Disallow: /api/
+Disallow: /rapport-import/
+Sitemap: https://www.bismart.tn/sitemap.xml

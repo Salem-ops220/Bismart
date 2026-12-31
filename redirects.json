@@ -20,6 +20,11 @@
     "status": 301
   },
   {
+    "from": "/solaire-forcee/",
+    "to": "/solutions/solaire/",
+    "status": 301
+  },
+  {
     "from": "/tv/",
     "to": "/bismart-tv/",
     "status": 301
@@ -257,21 +262,6 @@
   {
     "from": "/hydrocontrol-str/",
     "to": "/produits/hydrocontrol-str/",
-    "status": 301
-  },
-  {
-    "from": "/solaire-forcee/",
-    "to": "/produits/regusol-ph/",
-    "status": 301
-  },
-  {
-    "from": "/solaire-forcee/",
-    "to": "/produits/ballon-double-echangeur/",
-    "status": 301
-  },
-  {
-    "from": "/local-chaufferie/",
-    "to": "/produits/regtronic-rm/",
     "status": 301
   }
 ]

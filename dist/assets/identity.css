@@ -369,5 +369,55 @@ img[src*="solaire-cosmosolar"]{object-position:50% 18%!important}
 
 .specialty-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
+/* Site-wide slide-over quote drawer & product technical support card */
+dialog.product-basket{margin:0 0 0 auto;inset:0;width:min(460px,100vw);height:100dvh;max-width:100%;max-height:100dvh;border:none;padding:0;color:var(--ink);background:#fff;box-shadow:-16px 0 44px rgba(8,17,25,.24)}
+.product-basket[open]{display:flex;flex-direction:column}
+.product-basket::backdrop{background:#08111999}
+body:has(.product-basket[open]){overflow:hidden}
+.product-basket header,.product-basket footer{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;background:var(--light);flex-wrap:wrap}
+.product-basket header{border-bottom:1px solid var(--line)}
+.product-basket footer{border-top:1px solid var(--line);font-size:14px;font-weight:800}
+.product-basket h2{font-size:26px;letter-spacing:-.04em;margin:0}
+.product-basket button{cursor:pointer}
+.product-basket header button{background:#fff;border:1px solid var(--line);border-radius:50%;width:42px;height:42px;font-size:24px;display:grid;place-items:center;color:var(--ink)}
+.product-basket header button:hover{border-color:var(--ink)}
+.basket-items{padding:0 24px;overflow:auto;flex:1;overscroll-behavior:contain}
+.basket-empty{color:var(--muted);font-size:.92rem;line-height:1.6;padding:28px 0}
+.basket-items article{padding:18px 0;border-bottom:1px solid var(--line)}
+.basket-items article>a{display:block;font-weight:800;margin:4px 0 14px;color:var(--ink)}
+.basket-items article>a:hover{color:var(--orange-dark)}
+.basket-items small{font-size:12px;color:var(--orange-dark);font-weight:800}
+.basket-items article>div{display:flex;align-items:center}
+.basket-items input,.basket-items button{height:40px;text-align:center;border:1px solid var(--line);background:#fff;font-size:18px;width:40px;color:var(--ink)}
+.basket-items input{width:58px;appearance:textfield;border-inline:0;font-size:16px}
+.basket-items input::-webkit-inner-spin-button{appearance:none}
+.basket-items button:last-child{margin-left:auto;background:none;width:auto;border:0;font-size:13.5px;color:var(--orange-dark);font-weight:700;padding:0 4px}
+.product-basket footer p,.product-basket footer .btn{width:100%;margin:0}
+.basket-foot-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;flex-wrap:wrap}
+.basket-foot-tools button,.basket-foot-tools a{background:none;border:0;padding:4px 0;font-size:13.5px;font-weight:700;color:var(--orange-dark);text-decoration:underline;text-underline-offset:3px}
+.basket-foot-tools button:disabled{opacity:.4;cursor:default;text-decoration:none}
+
+.product-support-card{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;background:var(--light);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:var(--radius);padding:28px 30px}
+.product-support-copy{flex:1 1 360px;min-width:0}
+.product-support-copy h2{font-size:clamp(1.35rem,2.2vw,1.8rem);margin:8px 0 10px}
+.product-support-copy p{color:var(--muted);margin:0;line-height:1.65;max-width:62ch}
+.product-support-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){
+ .product-support-card{padding:20px;gap:18px}
+ .product-support-actions{width:100%}
+ .product-support-actions .st-pill-btn{flex:1;justify-content:center}
+}
+
+/* Honeypot & direct quote submission confirmation */
+.ct-hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+.quote-success{margin-top:22px;padding:24px;border-radius:var(--radius);background:#f2faf5;border:1px solid #b5dfc3;border-left:4px solid #128c4b}
+.quote-success:focus{outline:2px solid #128c4b;outline-offset:3px}
+.quote-success-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.quote-success-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:9999px;background:#128c4b;color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.03em}
+.quote-success code{font-size:.82rem;font-weight:800;color:var(--ink);background:#fff;border:1px solid #c6e2cf;border-radius:6px;padding:3px 9px}
+.quote-success h3{font-size:1.25rem;margin:0 0 8px;color:var(--ink)}
+.quote-success p{font-size:.92rem;color:#274234;margin:0 0 18px;line-height:1.6}
+.quote-success .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
 .editorial{overflow-wrap:anywhere}
 .editorial{min-width:0}

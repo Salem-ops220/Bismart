@@ -75,7 +75,7 @@ main .product-detail-grid{gap:clamp(28px,4vw,72px);align-items:start;margin-top:
 .product-detail .tech-links{gap:8px 18px}
 .product-detail .tech-help{color:#536371}
 .product-detail .product-section-nav{position:sticky;top:var(--header-height);z-index:5;background:var(--ink);color:white;align-items:center;gap:20px;padding:10px 16px;border-top:1px solid var(--line);margin:28px 0 40px}
-.product-detail :is(#documents,#references,#sources){scroll-margin-top:calc(var(--header-height) + 88px)}
+.product-detail :is(#documents,#references,#support-technique){scroll-margin-top:calc(var(--header-height) + 88px)}
 .open-basket{margin-left:auto;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:8px;padding:9px 15px;background:var(--ink);color:white;font:800 14px var(--font-body)}
 .open-basket b{background:var(--orange);color:var(--ink);border-radius:20px;min-width:24px;line-height:24px}
 .product-detail .variant-table-scroll{border:1px solid var(--line);border-radius:12px;overflow:auto}
@@ -107,7 +107,7 @@ body:has(.product-basket[open]){overflow:hidden}
 .product-basket footer p,.product-basket footer .btn{width:100%;margin:0}
 .product-basket footer button{margin-left:0;padding:0}
 @media(max-width:920px){
- .product-section-nav a[href="#sources"]{display:none}
+ .product-section-nav a[href="#support-technique"]{display:none}
  .product-detail .product-section-nav{gap:12px;font-size:13px}
 }
 @media(max-width:760px){

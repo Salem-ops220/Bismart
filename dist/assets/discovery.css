@@ -33,14 +33,16 @@
 .product-detail .variant-quote{white-space:nowrap;border-radius:7px}
 .catalogue-product .compare-pick{margin-top:8px;font-size:13px;padding:6px 10px;min-height:38px}
 .catalogue-results-heading{flex-wrap:wrap}
-.smart-options{position:fixed;z-index:1100;overflow:auto;overscroll-behavior:contain;background:white;color:var(--ink);box-shadow:0 18px 40px #14253433;border-radius:12px;border:1px solid var(--line);text-align:left}
-.smart-options [role=option]{display:flex;padding:10px 14px;align-items:center;gap:14px;cursor:pointer;border-bottom:1px solid #edf1f4}
-.smart-options [role=option]:hover,.smart-options [aria-selected=true]{background:#fff1e5}
-.smart-options img{width:48px;height:48px;object-fit:contain;flex:none;border-radius:5px;background:white}
+.smart-options{position:fixed;z-index:1100;overflow:auto;overscroll-behavior:contain;background:white;color:var(--ink);box-shadow:0 20px 44px #10182036;border-radius:12px;border:1px solid var(--line);text-align:left}
+.smart-options [role=option]{display:flex;padding:11px 15px;align-items:center;gap:14px;cursor:pointer;border-bottom:1px solid #edf1f4;transition:background .12s}
+.smart-options [role=option]:hover,.smart-options [aria-selected=true]{background:#fff3e8}
+.smart-options img{width:46px;height:46px;object-fit:contain;flex:none;border-radius:7px;background:#f7f9fa;border:1px solid #e7edf1;padding:3px}
 .smart-options span{min-width:0}
 .smart-options strong,.smart-options small{display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;font-size:14px}
-.smart-options small{color:var(--muted);font-size:13px;margin-top:3px}
+.smart-options small{color:var(--muted);font-size:12.5px;margin-top:3px}
 .smart-options p{padding:16px;font-size:14px}
+.smart-all-link{display:block;padding:12px 15px;font-size:13.5px;font-weight:800;color:var(--orange-dark);background:#f8fafb;text-align:center;border-top:1px solid #e6ecef}
+.smart-all-link:hover{background:#fff3e8;text-decoration:underline;text-underline-offset:3px}
 body:has(.compare-dialog[open]){overflow:hidden}
 dialog.compare-dialog{width:min(1120px,95vw);max-width:95vw;max-height:92dvh;border:none;border-radius:18px;padding:24px;margin:auto;color:var(--ink);background:white}
 .compare-dialog[open]:has(.smart-options:not([hidden])){min-height:min(570px,92dvh)}

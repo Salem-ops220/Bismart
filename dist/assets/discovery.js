@@ -67,8 +67,10 @@ function suggestions(input,choose){
      if(choose&&selected.some(x=>x.id===p.id))continue;
      const prefix=normalize(query).replace(/\s/g,'');
      const refs=hit.variants.filter(v=>normalize(v.reference).replace(/\s/g,'').startsWith(prefix));
-     if(refs.length)for(const v of refs.slice(0,3))items.push({p,ref:v.reference,info:v.description});
-     else items.push({p,technical,ref:'',info:[p.brand,hit.variants.length?hit.variants.length+' réf.':'Sur consultation'].filter(Boolean).join(' · ')});
+     const dns=[...new Set(hit.variants.flatMap(v=>v.attributes?.DN||[]))].sort((a,b)=>Number(a)-Number(b));
+     const dnTag=dns.length>1?`DN ${dns[0]}–${dns[dns.length-1]}`:dns.length===1?`DN ${dns[0]}`:'';
+     if(refs.length)for(const v of refs.slice(0,3))items.push({p,ref:v.reference,info:[p.brand,v.description].filter(Boolean).join(' · ')});
+     else items.push({p,technical,ref:'',info:[p.brand,dnTag,hit.variants.length?hit.variants.length+' réf.':'Sur consultation'].filter(Boolean).join(' · ')});
      if(items.length>=5)break;
    }
    items=items.slice(0,5);
@@ -83,6 +85,12 @@ function suggestions(input,choose){
      option.onclick=()=>select(i);
      list.append(option);
    });
+   if(!choose&&input.id==='quick-reference'&&items.length){
+     const allLink=el('a',`Voir tous les résultats pour « ${query} » →`,'smart-all-link');
+     allLink.href='/catalogue/?recherche='+encodeURIComponent(query);
+     allLink.onmousedown=e=>e.preventDefault();
+     list.append(allLink);
+   }
    if(!items.length)list.append(el('p',choose?'Aucun autre produit trouvé.':'Aucun produit suggéré. Lancez la recherche dans les fiches PDF.'));
    list.hidden=false;
    position();
@@ -208,7 +216,7 @@ function renderComparison(){
    };
    return select;
  });
- line('Application',({p})=>({surface:'Surface chauffante',regulation:'Équilibrage thermique',chaufferie:'Chaufferie',solaire:'Solaire thermique'})[p.category]);
+ line('Application',({p})=>({surface:'Surface chauffante',regulation:'Équilibrage hydraulique',chaufferie:'Chaufferie',solaire:'Solaire thermique'})[p.category]);
  const keys=new Set(columns.flatMap(c=>c.values.flatMap(v=>Object.keys(v.attributes||{}))));
  const labels={materials:'Matière',dimensions:'Dimensions',connections:'Raccordement'};
  for(const k of keys)line(labels[k]||k,({values})=>[...new Set(values.flatMap(v=>v.attributes?.[k]||[]))].sort((a,b)=>String(a).localeCompare(String(b),'fr',{numeric:true})).join(' · '));

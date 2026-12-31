@@ -1,5 +1,8 @@
 node_modules/
 .sites-runtime/
+ovh-upload/
 *.log
 .env
 .env.local
+.bismart.env
+.bismart-env.php

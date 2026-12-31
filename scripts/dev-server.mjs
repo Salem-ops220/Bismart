@@ -79,6 +79,38 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+  if (url.pathname === '/api/quote') {
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.setHeader('Cache-Control', 'no-store');
+    if (req.method === 'OPTIONS') { res.statusCode = 204; res.end(); return; }
+    if (req.method !== 'POST') { res.statusCode = 405; res.end(JSON.stringify({ ok: false, error: 'method_not_allowed', message: 'Méthode non autorisée.' })); return; }
+    try {
+      const data = JSON.parse((await readBody(req)) || '{}');
+      const items = Array.isArray(data.items) ? data.items : [];
+      const message = String(data.message || '').trim();
+      const phone = String(data.phone || '').replace(/\D+/g, '');
+      const email = String(data.email || '').trim();
+      if (!items.length && message.length < 3) {
+        res.statusCode = 400;
+        res.end(JSON.stringify({ ok: false, error: 'validation', field: 'message', message: 'Ajoutez au moins un produit ou décrivez votre besoin avant d’envoyer.' }));
+        return;
+      }
+      if (!email.includes('@') && phone.length < 6) {
+        res.statusCode = 400;
+        res.end(JSON.stringify({ ok: false, error: 'validation', field: 'phone', message: 'Indiquez votre numéro de téléphone/WhatsApp ou votre e-mail pour que notre équipe puisse vous répondre.' }));
+        return;
+      }
+      const refId = `DEV-LOCAL-${Math.random().toString(16).slice(2, 6).toUpperCase()}`;
+      console.log(`[dev /api/quote] ${refId} | ${data.name || 'Anonyme'} | ${email || data.phone} | ${items.length} produit(s)`);
+      res.statusCode = 200;
+      res.end(JSON.stringify({ ok: true, reference: refId, mode: 'dev-preview', message: `Votre demande (${refId}) a bien été enregistrée (aperçu local — sur OVH elle sera envoyée à commercial@bismart.tn).` }));
+    } catch {
+      res.statusCode = 400;
+      res.end(JSON.stringify({ ok: false, error: 'invalid_json', message: 'Format JSON invalide.' }));
+    }
+    return;
+  }
+
   let pathname = decodeURIComponent(url.pathname);
   if (pathname.endsWith('/')) pathname += 'index.html';
   let filePath = path.resolve(DIST, '.' + pathname);

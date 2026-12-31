@@ -41,7 +41,7 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
     return picked.slice(0, 4);
   };
   const showcaseTabs = [
-    { id: 'regulation', label: 'Équilibrage thermique', href: '/catalogue/?categorie=regulation', ctaLabel: `Voir toute la régulation (${products.filter(p => p.category === 'regulation').length})`, items: pickList(['cocon-qtz', 'pettinaroli-91', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation') },
+    { id: 'regulation', label: 'Équilibrage hydraulique', href: '/catalogue/?categorie=regulation', ctaLabel: `Voir toute la régulation (${products.filter(p => p.category === 'regulation').length})`, items: pickList(['cocon-qtz', 'pettinaroli-91', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation') },
     { id: 'phares', label: 'Phares', href: '/catalogue/', ctaLabel: `Catalogue complet (${products.length})`, items: pickList(['cocon-qtz', 'robinet-dequilibrage-hydrocontrol-vtr', 'regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'regufloor-stations-de-regulation-pour-surfaces-chauffantes']) },
     { id: 'surface', label: 'Surface chauffante', href: '/catalogue/?categorie=surface', ctaLabel: `Voir toute la surface chauffante (${products.filter(p => p.category === 'surface').length})`, items: pickList(['copert-et-copex-tubes-plastiques', 'cofloor-systeme-de-dalle-a-plots', 'regufloor-stations-de-regulation-pour-surfaces-chauffantes', 'unibox-e-rtl-regulation-de-la-temperature-de-retour'], 'surface') },
     { id: 'chaufferie', label: 'Local chaufferie', href: '/catalogue/?categorie=chaufferie', ctaLabel: `Voir tout le local chaufferie (${products.filter(p => p.category === 'chaufferie').length})`, items: pickList(['regumat-s-130-stations-pour-circuits-de-chauffage-direct', 'regumat-m-130-stations-pour-circuits-de-chauffage-melange', 'hydrofixx-combinaisons-echangeur-hydraulique-bloc-de-repartition', 'regumat-blocs-de-repartition'], 'chaufferie') },
@@ -76,10 +76,10 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
       <div class="wrap bis-stage">
         <div class="bis-copy">
           <p class="bis-kicker">Génie thermique &nbsp;/&nbsp; Tunisie</p>
-          <h1>Équilibrage thermique.<br><em>Notre spécialité.</em></h1>
+          <h1>Équilibrage hydraulique.<br><em>Notre spécialité.</em></h1>
           <p>Robinetterie d’équilibrage, régulation et chauffage en Tunisie.</p>
           <div class="bis-actions">
-            <a href="/solutions/regulation/">Équilibrage thermique <span aria-hidden="true">→</span></a>
+            <a href="/solutions/regulation/">Équilibrage hydraulique <span aria-hidden="true">→</span></a>
             <a href="/contact/#quote-form">Étudier mon projet</a>
           </div>
         </div>
@@ -110,7 +110,7 @@ export function tradeHome({ cats, products, card, icon, partners, cta }) {
     </ul>
     <section class="application-section wrap" id="specialite">
       <div class="trade-heading">
-        <div><span class="st-eyebrow">Notre spécialité</span><h2>Équilibrage thermique</h2><p>La bonne température, au bon endroit : robinets et solutions d’équilibrage choisis pour votre installation.</p></div>
+        <div><span class="st-eyebrow">Notre spécialité</span><h2>Équilibrage hydraulique</h2><p>La bonne température, au bon endroit : robinets et solutions d’équilibrage choisis pour votre installation.</p></div>
         <a class="text-link" href="/catalogue/?categorie=regulation">Toute la gamme (${products.filter(p => p.category === 'regulation').length}) ↗</a>
       </div>
       <div class="featured-products featured-four">${pickList(['robinet-de-bouclage-thermique-aquastrom-tv', 'cocon-qtz', 'robinet-dequilibrage-hydrocontrol-vtr', 'hydromat-dtr'], 'regulation').map(p => card(p)).join('')}</div>
@@ -323,7 +323,11 @@ export function contactPage({ icon, breadcrumb, faq }) {
         <form class="quote-form ct-quote-card" id="quote-form">
           <div class="ct-form-head">
             <h2>Demander un devis</h2>
-            <p class="form-intro">Ajoutez un produit ou décrivez votre projet, puis choisissez comment nous contacter.</p>
+            <p class="form-intro">Ajoutez vos produits ou décrivez votre projet, puis envoyez votre demande directement à notre équipe ou sur WhatsApp.</p>
+          </div>
+          <div class="ct-hp" aria-hidden="true">
+            <label for="website">Site web</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
           </div>
           <div class="selection-box ct-selection-box">
             <div class="selection-box-head">
@@ -345,8 +349,8 @@ export function contactPage({ icon, breadcrumb, faq }) {
             <textarea id="message" name="message" rows="2" maxlength="5000" aria-describedby="message-error" placeholder="Ex. Je souhaite équiper une villa de 120 m² à Ariana en plancher chauffant."></textarea>
             <p class="ct-field-error" id="message-error" role="alert" hidden>Ajoutez un produit ou indiquez ce dont vous avez besoin.</p>
           </div>
-          <details class="quote-extras">
-            <summary>Coordonnées et précisions <span>(facultatif)</span></summary>
+          <details class="quote-extras" open>
+            <summary>Vos coordonnées et précisions</summary>
             <div class="ct-chip-group">
             <span class="ct-chip-label">Vous êtes</span>
             <input type="hidden" id="profile" name="profile" value="">
@@ -360,11 +364,11 @@ export function contactPage({ icon, breadcrumb, faq }) {
 
           <div class="ct-chip-group" id="need-group">
             <span class="ct-chip-label">Solution recherchée</span>
-            <select id="need" name="need" class="sr-only" tabindex="-1" aria-hidden="true"><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Équilibrage thermique</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select>
+            <select id="need" name="need" class="sr-only" tabindex="-1" aria-hidden="true"><option value="">Choisir une solution</option><option value="surface">Surface chauffante</option><option value="chaufferie">Local chaufferie</option><option value="regulation">Équilibrage hydraulique</option><option value="solaire">Solaire thermique</option><option value="autre">Projet global / autre demande</option></select>
             <div class="ct-pills" role="group" aria-label="Choisir une solution">
               <button type="button" data-need-chip="surface" aria-pressed="false">Surface chauffante</button>
               <button type="button" data-need-chip="chaufferie" aria-pressed="false">Local chaufferie</button>
-              <button type="button" data-need-chip="regulation" aria-pressed="false">Équilibrage thermique</button>
+              <button type="button" data-need-chip="regulation" aria-pressed="false">Équilibrage hydraulique</button>
               <button type="button" data-need-chip="solaire" aria-pressed="false">Solaire thermique</button>
               <button type="button" data-need-chip="autre" aria-pressed="false">Projet global / autre</button>
             </div>
@@ -382,13 +386,27 @@ export function contactPage({ icon, breadcrumb, faq }) {
             <div class="field full"><label for="location">Ville / Gouvernorat <span>(facultatif)</span></label><input id="location" name="location" autocomplete="address-level2" maxlength="120" placeholder="Ex. Tunis, Ariana, Sousse, Sfax…"></div>
             
             </div>
+            <p class="ct-field-error" id="contact-error" role="alert" hidden></p>
           </details>
           <div class="quote-send">
-            <button type="submit" value="whatsapp" class="st-pill-btn whatsapp">${waIcon}<span>Continuer sur WhatsApp</span></button>
-            <button type="submit" value="email" class="st-pill-btn solid">${icon('mail')}<span>Continuer par e-mail</span></button>
+            <button type="submit" value="direct" class="st-pill-btn solid">${icon('mail')}<span>Envoyer la demande</span></button>
+            <button type="submit" value="whatsapp" class="st-pill-btn whatsapp">${waIcon}<span>Envoyer sur WhatsApp</span></button>
           </div>
-          <p class="quote-confirm">Vous pourrez vérifier votre message avant de confirmer l’envoi. <a href="/confidentialite/">Confidentialité</a></p>
-          <button class="quote-review" type="submit" value="preview">Aperçu, copie et export PDF ou CSV</button>
+          <p class="quote-confirm">Envoi direct vers <strong>commercial@bismart.tn</strong> avec accusé immédiat. <a href="/confidentialite/">Confidentialité</a></p>
+          <button class="quote-review" type="submit" value="preview">Ou préparer un brouillon e-mail, PDF ou CSV</button>
+          <section class="quote-success" id="quote-success" hidden tabindex="-1" aria-labelledby="quote-success-heading">
+            <div class="quote-success-head">
+              <span class="quote-success-badge">✓ Envoyé</span>
+              <code id="quote-success-ref"></code>
+            </div>
+            <h3 id="quote-success-heading">Votre demande de devis est envoyée</h3>
+            <p id="quote-success-msg" role="status"></p>
+            <div class="actions">
+              <a class="st-pill-btn whatsapp" id="quote-success-wa" href="${waHref('Bonjour Bismart')}" target="_blank" rel="noopener">${waIcon}<span>Doubler sur WhatsApp</span></a>
+              <button class="btn secondary small" type="button" data-quote-print>Imprimer / PDF</button>
+              <button class="btn secondary small" type="button" data-quote-csv>Export CSV</button>
+            </div>
+          </section>
           <div class="ct-estimator-hint">
             <span>Projet de plancher chauffant ?</span>
             <a class="text-link" href="/solutions/surface/#estimateur-plancher">Estimer rapidement vos longueurs de tube et boucles →</a>
@@ -513,7 +531,7 @@ export function bismartTvPage({ icon, breadcrumb, cta }) {
 
 export function solutionHero({ id, category, products, breadcrumb, icon, extraCta = '' }) {
   const titles = {
-    regulation:'Équilibrage<br><span>thermique.</span>',
+    regulation:'Équilibrage<br><span>hydraulique.</span>',
     surface:'Plancher<br><span>chauffant.</span>',
     chaufferie:'Local de<br><span>chaufferie.</span>',
     solaire:'Solaire<br><span>thermique.</span>'
@@ -577,7 +595,7 @@ export function solutionsHubPage({ cats, products, breadcrumb, icon, approach, c
   return `
     ${pageHero('solutions', breadcrumb([['Nos solutions']]),
       'Nos solutions<br><span>thermiques.</span>',
-      'Équilibrage thermique, plancher chauffant, chaufferie et solaire thermique pour vos installations.',
+      'Équilibrage hydraulique, plancher chauffant, chaufferie et solaire thermique pour vos installations.',
       `<div class="trade-quick-chips" aria-label="Accès rapide aux univers">
             
             ${Object.entries(cats).map(([id, c]) => `<a href="/solutions/${id}/">${c.short}</a>`).join('')}
@@ -781,7 +799,7 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
   const marqueeCards = [
     { href: '/solutions/surface/', img: 'plancher-chantier.webp', ic: 'grid', tag: 'Diffusion douce', title: 'Surface chauffante', desc: 'Planchers chauffants basse température et confort thermique invisible.' },
     { href: '/solutions/chaufferie/', img: 'chaufferie-pompes.webp', ic: 'pump', tag: 'Production collective', title: 'Local chaufferie', desc: 'Groupes de pompage, collecteurs acier inox et bouteilles de découplage.' },
-    { href: '/solutions/regulation/', img: 'vanne-equilibrage-mesure.webp', ic: 'tune', tag: 'Notre spécialité', title: 'Équilibrage thermique', desc: 'Vannes thermostatiques motorisées et équilibrage dynamique Oventrop.' },
+    { href: '/solutions/regulation/', img: 'vanne-equilibrage-mesure.webp', ic: 'tune', tag: 'Notre spécialité', title: 'Équilibrage hydraulique', desc: 'Vannes thermostatiques motorisées et équilibrage dynamique Oventrop.' },
     { href: '/solutions/solaire/', img: 'solaire-cosmosolar.webp', ic: 'solar', tag: 'Énergie renouvelable', title: 'Solaire thermique', desc: 'Capteurs sélectifs haute efficacité et ballons tampons Cordivari.' },
     { href: '/produits/copert-et-copex-tubes-plastiques/', img: '1402152_2_frei-1024x973.jpg', ic: 'pipe', tag: 'Distribution réseau', title: 'Tubes PE-RT & PEX', desc: 'Tuyauteries avec barrière anti-oxygène EVOH certifiée DIN 4726.' },
     { href: '/produits/regumat-s-130-stations-pour-circuits-de-chauffage-direct/', img: 'Local-chaufferie2.jpg', ic: 'gear', tag: 'Génie climatique', title: 'Stations Regumat', desc: 'Groupes hydrauliques Oventrop pré-montés et isolés pour chaufferies.' },
@@ -812,11 +830,16 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
     { num: 'Étape 01', sub: 'Départ thermique', title: 'Écoute', ic: 'ear', cls: 'step-hot', text: 'Analyse approfondie du cahier des charges, de l’enveloppe du bâtiment et des contraintes architecturales.' },
     { num: 'Étape 02', sub: 'Calcul des débits ΔT', title: 'Étude', ic: 'calc', cls: 'step-white-hot', text: 'Dimensionnement précis des débits, puissances thermiques et sélection optimale des gammes hydrauliques.' },
     { num: 'Étape 03', sub: 'Spécifications & fiches', title: 'Références', ic: 'doc', cls: 'step-slate', text: 'Remise des fiches techniques détaillées, schémas hydrauliques et documentations normatives.' },
-    { num: 'Étape 04', sub: 'Partenaires Européens', title: 'Partenaires', ic: 'partner', cls: 'step-white-cold', text: 'Équipements reconnus d’Oventrop, Cordivari, Cosmosolar et Viessmann sélectionnés pour votre projet.' },
+    { num: 'Étape 04', sub: 'Partenaires Européens', title: 'Partenaires', ic: 'partner', cls: 'step-white-cold', text: 'Équipements reconnus d’Oventrop, Pettinaroli, Cordivari, Cosmosolar et Viessmann sélectionnés pour votre projet.' },
     { num: 'Étape 05', sub: 'Contrôle & Épreuve', title: 'Chantier', ic: 'wrench', cls: 'step-dark-cold', text: 'Suivi technique sur site, assistance à la mise en œuvre et réactivité directe depuis Nouvelle Ariana.' }
   ];
 
   const partnerCards = homePartnerData;
+  const familyCount = products.length;
+  const uniqueRefCount = new Set(
+    products.flatMap(p => (p.variants || []).filter(v => v.status !== 'needs-review').map(v => v.reference).filter(Boolean))
+  ).size;
+  const partnerCount = partnerCards.length;
 
   const renderPartner = (partner, duplicate) => {
     const { name, country, flag, meta, logo } = partner;
@@ -838,7 +861,7 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
       
       ${pageHero('equipe', breadcrumb([['À propos']]),
       'À propos de<br><span>Bismart.</span>',
-      'Depuis Nouvelle Ariana, notre équipe accompagne les professionnels du chauffage et de l’équilibrage thermique en Tunisie.',
+      'Depuis Nouvelle Ariana, notre équipe accompagne les professionnels du chauffage et de l’équilibrage hydraulique en Tunisie.',
       `<div class="sol-hero-actions"><a class="st-pill-btn ghost" href="#qui-sommes-nous">En savoir plus ↓</a></div>`)}
 
       <!-- 2. QUI SOMMES-NOUS -->
@@ -904,9 +927,9 @@ export function aboutPage({ cats, icon, products, breadcrumb }) {
                   </div>
                 </div>
                 <div class="st-blueprint-stats">
-                  <div><strong class="accent">36</strong><span>Gammes thermiques</span></div>
-                  <div><strong>244</strong><span>Références catalogue</span></div>
-                  <div><strong class="accent">4</strong><span>Partenaires Européens</span></div>
+                  <div><strong class="accent">${familyCount}</strong><span>Gammes thermiques</span></div>
+                  <div><strong>${uniqueRefCount}</strong><span>Références catalogue</span></div>
+                  <div><strong class="accent">${partnerCount}</strong><span>Partenaires Européens</span></div>
                 </div>
               </div>
             </div>

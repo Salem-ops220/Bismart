@@ -23,8 +23,8 @@
 ul.bis-brands{padding:40px 0 20px;gap:0}
 
 .bis-brands .st-partner-box{height:56px;padding:0 10%;border-radius:6px}
-.bis-brands .st-partner-box img{height:42px;max-width:100%;width:auto;filter:saturate(.83);transition:filter .2s,transform .2s}
-.bis-brands .st-partner-box img[alt="Viessmann"]{height:88px;max-width:94%;filter:saturate(.83) contrast(1.08)}
+.bis-brands .st-partner-box img{height:38px;max-width:100%;width:auto;filter:saturate(.83);transition:filter .2s,transform .2s}
+.bis-brands .st-partner-box img[alt="Viessmann"]{height:58px;max-width:92%;filter:saturate(.83) contrast(1.06)}
 .bis-brands .st-partner-box:is(:hover,:focus-visible) img{filter:none}
 .bis-brands .st-partner-box:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 @media(prefers-reduced-motion:no-preference) and (hover:hover){
@@ -84,10 +84,10 @@ ul.bis-brands{padding:40px 0 20px;gap:0}
  .bis-search div{padding:6px 7px 6px 12px;gap:8px}
  .bis-search button{padding:0;min-height:44px}
  .bis-search button b{display:block}
- ul.bis-brands{padding:26px 0 0;row-gap:10px}
- .bis-brands .st-partner-box{height:44px}
- .bis-brands .st-partner-box img[alt="Viessmann"]{height:52px}
- .bis-brands .st-partner-box img{height:30px}
+ ul.bis-brands{padding:18px 0 8px;row-gap:12px}
+ .bis-brands .st-partner-box{height:40px}
+ .bis-brands .st-partner-box img[alt="Viessmann"]{height:42px}
+ .bis-brands .st-partner-box img{height:28px}
  .bis-brands .hm-partner-wordmark{font-size:clamp(12px,3.45vw,17px)}
  #expertises{padding-block:38px 32px}
  .domains{grid-template-columns:1fr 1fr;grid-template-rows:clamp(210px,65vw,370px) clamp(170px,42vw,250px) clamp(144px,38vw,210px);gap:10px}
@@ -109,7 +109,7 @@ ul.bis-brands{padding:40px 0 20px;gap:0}
 .bis-photos{overflow:hidden}
 .bis-photos img,.bis-film{width:100%;height:100%;object-fit:cover}
 .bis-film{position:absolute;inset:0;opacity:0;transition:opacity .35s}
-.intro-bis .bis-photos:after{background:linear-gradient(90deg,#060e17f5,#060e17cc 32%,#060e1759 67%,#060e1712),linear-gradient(0deg,#050d16bf,transparent 34%)}
+.intro-bis .bis-photos:after{background:linear-gradient(90deg,#060e17fa 14%,#060e17eb 38%,#060e17a8 56%,#060e1726 78%),linear-gradient(0deg,#050d16cc,transparent 34%)}
 .intro-bis .bis-stage{min-height:clamp(545px,74svh,865px);padding-block:76px 120px}
 .bis-gallery button{background:#0811198c;border:1px solid #ffffff80;backdrop-filter:blur(10px)}
 .bis-gallery .bis-watch{display:flex;align-items:center;justify-content:center;gap:10px;width:auto;padding:0 18px;border-radius:30px;font:800 14px/1 var(--font-body)}

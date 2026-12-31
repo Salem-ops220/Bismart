@@ -69,10 +69,12 @@ const search=$('#product-search');const chips=$$('[data-filter]');let currentFil
 function filter(){if(!search)return;const words=normalize(search.value.trim()).split(/\s+/).filter(Boolean);let count=0;$$('#product-grid .product-card').forEach(card=>{const hay=normalize(card.dataset.search);const shown=(currentFilter==='all'||card.dataset.category===currentFilter)&&words.every(word=>hay.includes(word));card.hidden=!shown;if(shown)count++;});$('.result-count').textContent=`${count} famille${count!==1?'s':''} de produits`;$('[data-filter="'+currentFilter+'"]').setAttribute('aria-pressed','true');chips.filter(c=>c.dataset.filter!==currentFilter).forEach(c=>c.setAttribute('aria-pressed','false'));$('.empty-state').hidden=count!==0;const url=new URL(location.href);if(currentFilter==='all')url.searchParams.delete('categorie');else url.searchParams.set('categorie',currentFilter);if(search.value.trim())url.searchParams.set('recherche',search.value.trim());else url.searchParams.delete('recherche');history.replaceState(null,'',url);}
 if(search){const params=new URLSearchParams(location.search);if(chips.some(c=>c.dataset.filter===params.get('categorie')))currentFilter=params.get('categorie');search.value=params.get('recherche')||'';search.addEventListener('input',filter);chips.forEach(c=>c.addEventListener('click',()=>{currentFilter=c.dataset.filter;filter();}));$('#reset-filters')?.addEventListener('click',()=>{currentFilter='all';search.value='';filter();search.focus();});window.addEventListener('popstate',()=>{const p=new URLSearchParams(location.search);currentFilter=chips.some(c=>c.dataset.filter===p.get('categorie'))?p.get('categorie'):'all';search.value=p.get('recherche')||'';filter();});filter();}
 const lightbox=$('.lightbox');$$('.gallery-trigger').forEach(b=>b.addEventListener('click',()=>{$('#lightbox-image').src=b.dataset.image;$('#lightbox-image').alt=b.dataset.title;$('#lightbox-title').textContent=b.dataset.title;lightbox.showModal();}));$('.close-lightbox')?.addEventListener('click',()=>lightbox.close());lightbox?.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close();});
-function invalidateEmail(){const preview=$('#email-preview');if(preview)preview.hidden=true;}
+function invalidateEmail(){const preview=$('#email-preview');if(preview)preview.hidden=true;const ok=$('#quote-success');if(ok)ok.hidden=true;const ce=$('#contact-error');if(ce)ce.hidden=true;}
 function renderSelection(){const list=$('#selected-products');if(!list||!catalogue.length)return;list.replaceChildren();const items=selected.map(id=>catalogue.find(p=>p.id===id)).filter(Boolean);$('.empty-selection').hidden=items.length>0;const msgHint=$('#message-hint'),msgErr=$('#message-error');if(msgHint)msgHint.textContent=items.length?'(facultatif)':'(si aucun produit sélectionné)';if(msgErr&&items.length)msgErr.hidden=true;for(const p of items){const li=document.createElement('li'),name=document.createElement('span'),controls=document.createElement('div'),dec=document.createElement('button'),qval=document.createElement('span'),inc=document.createElement('button'),b=document.createElement('button');name.className='ct-sel-name';name.textContent=p.name;controls.className='ct-sel-controls';dec.type='button';dec.className='ct-qty-btn';dec.textContent='−';dec.setAttribute('aria-label',`Diminuer la quantité pour ${p.name}`);qval.className='ct-qty-val';qval.textContent=String(qtyOf(p.id));inc.type='button';inc.className='ct-qty-btn';inc.textContent='+';inc.setAttribute('aria-label',`Augmenter la quantité pour ${p.name}`);dec.addEventListener('click',()=>{quantities[p.id]=Math.max(1,qtyOf(p.id)-1);saveQty();renderSelection();invalidateEmail();});inc.addEventListener('click',()=>{quantities[p.id]=Math.min(999,qtyOf(p.id)+1);saveQty();renderSelection();invalidateEmail();});b.type='button';b.className='remove-product';b.textContent='Retirer';b.setAttribute('aria-label',`Retirer ${p.name}`);b.addEventListener('click',()=>{selected=selected.filter(id=>id!==p.id);delete quantities[p.id];saveQty();save();invalidateEmail();});controls.append(dec,qval,inc,b);li.append(name,controls);list.append(li);}}
 const form=$('#quote-form');let emailBody='';
 if(form){
+ const formLoadedAt=Date.now();
+ let isSubmittingQuote=false;
  const needSelect=$('#need'),needChips=$$('[data-need-chip]'),needError=$('#need-error'),profileInput=$('#profile'),profileChips=$$('[data-profile-chip]');
  const syncNeedChips=()=>{needChips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.needChip===needSelect?.value)));if(needError&&needSelect?.value)needError.hidden=true;};
  needChips.forEach(c=>c.addEventListener('click',()=>{if(!needSelect)return;needSelect.value=c.dataset.needChip;syncNeedChips();invalidateEmail();}));
@@ -129,7 +131,7 @@ if(form){
  form.addEventListener('change',invalidateEmail);
  form.addEventListener('invalid',()=>{form.querySelector('details').open=true;},true);
  quickInput.addEventListener('keydown',e=>{if(e.key==='Enter')e.preventDefault();});
- form.addEventListener('submit',e=>{
+ form.addEventListener('submit',async e=>{
   e.preventDefault();
   const products=selected.map(id=>catalogue.find(p=>p.id===id)).filter(Boolean);
   if(quickInput.value.trim()&&!quickInput.disabled){
@@ -169,8 +171,89 @@ if(form){
   help.textContent=long?'Message long. Copiez le texte puis collez-le dans votre messagerie avant l’envoi.':'Choisissez votre messagerie pour ouvrir un brouillon. Si rien ne s’ouvre, copiez le message.';
   email.onclick=()=>{if(!long)help.textContent='Si aucune application ne s’ouvre, choisissez Gmail ou Outlook.com, ou copiez le message.';};
   const preview=$('#email-preview');
+  const successBox=$('#quote-success');
+  const contactErr=$('#contact-error');
+  const channel=e.submitter?.value||'direct';
+  if(channel==='direct'){
+   if(isSubmittingQuote)return;
+   const phoneVal=String(values.get('phone')||'').trim();
+   const emailVal=String(values.get('email')||'').trim();
+   const phoneDigits=phoneVal.replace(/\D+/g,'');
+   const hasEmail=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
+   if(emailVal&&!hasEmail){
+    form.querySelector('details').open=true;
+    if(contactErr){contactErr.textContent='L’adresse e-mail saisie semble invalide.';contactErr.hidden=false;}
+    $('#email').focus();
+    return;
+   }
+   if(!hasEmail&&phoneDigits.length<6){
+    form.querySelector('details').open=true;
+    if(contactErr){contactErr.textContent='Indiquez votre téléphone/WhatsApp ou votre e-mail pour recevoir notre réponse.';contactErr.hidden=false;}
+    $('#phone').focus();
+    return;
+   }
+   if(contactErr)contactErr.hidden=true;
+   const directBtn=form.querySelector('button[value="direct"]');
+   const directSpan=directBtn?.querySelector('span');
+   const prevLabel=directSpan?.textContent||'Envoyer la demande';
+   isSubmittingQuote=true;
+   actions.forEach(b=>b.disabled=true);
+   if(directSpan)directSpan.textContent='Envoi en cours…';
+   try{
+    const payload={
+     name:String(values.get('name')||'').trim(),
+     company:String(values.get('company')||'').trim(),
+     phone:phoneVal,
+     email:emailVal,
+     location:String(values.get('location')||'').trim(),
+     profile:String(values.get('profile')||'').trim(),
+     need:needSelect.value||'',
+     needLabel:label,
+     message,
+     website:String(values.get('website')||'').trim(),
+     startedAt:formLoadedAt,
+     items:products.map(p=>({id:p.id,reference:p.reference||'',name:p.name,brand:p.brand||'',qty:qtyOf(p.id)}))
+    };
+    const res=await fetch('/api/quote',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    const out=await res.json().catch(()=>({}));
+    if(res.ok&&out?.ok){
+     if(preview)preview.hidden=true;
+     if(successBox){
+      $('#quote-success-ref').textContent=out.reference||'';
+      $('#quote-success-msg').textContent=out.message||'Votre demande a bien été envoyée à commercial@bismart.tn.';
+      const swa=$('#quote-success-wa');
+      if(swa)swa.href='https://wa.me/21692444736?text='+(long?encodeURIComponent(`Bonjour Bismart, je viens d’envoyer la demande ${out.reference||''} depuis votre site.`):body);
+      successBox.hidden=false;
+      successBox.focus({preventScroll:true});
+      successBox.scrollIntoView({block:'nearest'});
+     }
+     notify('Demande de devis envoyée à commercial@bismart.tn.');
+     return;
+    }
+    if((res.status===400||res.status===429)&&out?.message){
+     form.querySelector('details').open=true;
+     if(contactErr){contactErr.textContent=out.message;contactErr.hidden=false;}
+     if(out.field&&$('#'+out.field))$('#'+out.field).focus();
+     return;
+    }
+    throw new Error(out?.message||'Envoi indisponible');
+   }catch(err){
+    notify('Envoi direct indisponible — utilisez WhatsApp ou le brouillon e-mail ci-dessous.');
+    if(help)help.textContent=(err?.message?err.message+' ':'')+'Envoyez votre demande via WhatsApp, Gmail, Outlook ou copiez le texte ci-dessous.';
+    if(successBox)successBox.hidden=true;
+    preview.hidden=false;
+    $('#email-preview-heading').textContent='Envoyer votre demande';
+    preview.focus({preventScroll:true});
+    preview.scrollIntoView({block:'start'});
+   }finally{
+    isSubmittingQuote=false;
+    actions.forEach(b=>b.disabled=false);
+    if(directSpan)directSpan.textContent=prevLabel;
+   }
+   return;
+  }
+  if(successBox)successBox.hidden=true;
   preview.hidden=false;
-  const channel=e.submitter?.value;
   if(!long&&channel==='whatsapp')wa.click();
   $('#email-preview-heading').textContent=channel==='email'?'Envoyer par e-mail':'Aperçu de votre demande';
   preview.focus({preventScroll:true});
@@ -178,7 +261,7 @@ if(form){
  });
  $('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(emailBody);notify('Demande copiée. Collez-la dans un e-mail à commercial@bismart.tn.');}catch{const selection=window.getSelection(),range=document.createRange();range.selectNodeContents($('#email-body'));selection.removeAllRanges();selection.addRange(range);notify('Texte sélectionné. Utilisez la commande Copier de votre appareil.');}});
  $('#download-email').addEventListener('click',()=>{const blob=new Blob(['Destinataire : commercial@bismart.tn\n\n'+emailBody],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='demande-devis-bismart.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});}
-const catNames={surface:'Surface chauffante',chaufferie:'Local chaufferie',regulation:'Équilibrage thermique',solaire:'Solaire thermique'};
+const catNames={surface:'Surface chauffante',chaufferie:'Local chaufferie',regulation:'Équilibrage hydraulique',solaire:'Solaire thermique'};
 async function ensureCatalogue(){
  if(catalogue.length)return catalogue;
  try{const r=await fetch(verUrl('/assets/catalogue.json'),{cache:'force-cache'});if(r.ok)catalogue=await r.json();}catch{}
@@ -242,19 +325,32 @@ const basket=$('.product-basket');
 if(basket){
  const open=$('.open-basket'),items=$('.basket-items');
  function syncBasket(){
-  $('[data-basket-count]').textContent=selected.length;
+  const countEl=$('[data-basket-count]');
+  if(countEl)countEl.textContent=selected.length;
   const family=$('.family-quote');
-  family.textContent=selected.includes(family.dataset.add)?'Voir mon devis':'Ajouter la gamme';
+  if(family)family.textContent=selected.includes(family.dataset.add)?'Voir mon devis':'Ajouter la gamme';
   if(basket.open)renderBasket();
  }
  function total(){
   const n=selected.reduce((sum,id)=>sum+qtyOf(id),0);
   $('[data-basket-total]').textContent=n?n+' unité'+(n>1?'s':'')+' · Prix sur demande':'Votre devis est vide.';
-  basket.querySelector('[data-quote-csv]').disabled=!n;
+  const csvBtn=basket.querySelector('[data-quote-csv]');
+  const printBtn=basket.querySelector('[data-quote-print]');
+  if(csvBtn)csvBtn.disabled=!n;
+  if(printBtn)printBtn.disabled=!n;
  }
  function renderBasket(){
   items.replaceChildren();
-  for(const row of resolveQuoteItems()){
+  const rows=resolveQuoteItems();
+  if(!rows.length){
+   const empty=document.createElement('p');
+   empty.className='basket-empty';
+   empty.textContent='Aucun produit sélectionné pour le moment. Ajoutez des gammes ou références depuis le catalogue.';
+   items.append(empty);
+   total();
+   return;
+  }
+  for(const row of rows){
    const line=document.createElement('article');
    line.innerHTML='<small></small><a></a><div><button type="button">−</button><input type="number" min="1" max="999" inputmode="numeric"><button type="button">+</button><button type="button">Retirer</button></div>';
    const link=line.querySelector('a'),qty=line.querySelector('input');
@@ -281,14 +377,23 @@ if(basket){
   }
   total();
  }
- open.onclick=async()=>{
+ async function openBasketDrawer(){
   basket.showModal();
   items.textContent='Chargement…';
   await ensureCatalogue();
   renderBasket();
- };
+ }
+ if(open)open.onclick=openBasketDrawer;
+ const headerQuote=$('.site-header .nav-actions a.btn');
+ if(headerQuote){
+  headerQuote.addEventListener('click',e=>{
+   if(!selected.length||location.pathname==='/contact/')return;
+   e.preventDefault();
+   openBasketDrawer();
+  });
+ }
  basket.querySelector('[data-close-basket]').onclick=()=>basket.close();
- basket.onclick=e=>{if(e.target===basket&&e.clientX<basket.getBoundingClientRect().left)basket.close()};
+ basket.onclick=e=>{const r=basket.getBoundingClientRect();if(e.target===basket&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))basket.close();};
  window.addEventListener('bismart:quote-changed',syncBasket);
  window.addEventListener('storage',e=>{
   if(e.key===qtyKey){try{quantities=JSON.parse(e.newValue)||{}}catch{quantities={}}}
@@ -296,6 +401,9 @@ if(basket){
  });
  syncBasket();
 }
+const syncScrollState=()=>document.body.classList.toggle('is-scrolled',window.scrollY>180);
+window.addEventListener('scroll',syncScrollState,{passive:true});
+syncScrollState();
 $$('[data-map-embed]').forEach(box=>{
  box.querySelector('[data-map-load]')?.addEventListener('click',()=>{
   const src=box.dataset.mapEmbed;
@@ -481,7 +589,10 @@ if(reveals.length&&'IntersectionObserver'in window&&!matchMedia('(prefers-reduce
  const screen=document.querySelector('#bis-screen');
  const feature=screen.querySelector('video');
  const watch=gallery.querySelector('.bis-watch');
- let enabled=!navigator.connection?.saveData, inView=false;
+ const conn=navigator.connection;
+ const slowConn=Boolean(conn?.saveData)||['slow-2g','2g','3g'].includes(conn?.effectiveType);
+ const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let enabled=!slowConn&&!reducedMotion, inView=false, filmReady=false;
  function showState(){
    toggle.setAttribute('aria-label',film.paused?'Lire la vidéo d’arrière-plan':'Mettre la vidéo en pause');
    toggle.classList.toggle('playing',!film.paused);
@@ -489,15 +600,22 @@ if(reveals.length&&'IntersectionObserver'in window&&!matchMedia('(prefers-reduce
  function syncFilm(){
    toggle.hidden=index!==0||!!film.error;
    film.hidden=index!==0;
-   if(!enabled||screen.open||toggle.hidden||document.hidden||!inView){film.pause();return}
+   if(!enabled||!filmReady||screen.open||toggle.hidden||document.hidden||!inView){film.pause();showState();return}
    film.play().catch(()=>showState());
  }
  film.addEventListener('playing',()=>{film.classList.add('ready');showState()});
  film.addEventListener('pause',showState);
  film.addEventListener('error',()=>{film.classList.remove('ready');toggle.hidden=true});
- toggle.onclick=()=>{enabled=film.paused;syncFilm()};
+ toggle.onclick=()=>{filmReady=true;enabled=film.paused;syncFilm()};
  document.addEventListener('visibilitychange',syncFilm);
  new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;syncFilm()}).observe(film.parentElement);
+ const startBackgroundFilm=()=>{
+   const trigger=()=>{filmReady=true;syncFilm();};
+   if('requestIdleCallback' in window)requestIdleCallback(trigger,{timeout:1500});
+   else setTimeout(trigger,800);
+ };
+ if(document.readyState==='complete')startBackgroundFilm();
+ else window.addEventListener('load',startBackgroundFilm,{once:true});
  watch.onclick=()=>{
    screen.showModal();
    syncFilm();

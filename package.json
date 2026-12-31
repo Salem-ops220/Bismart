@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "package:ovh": "node scripts/package-ovh.mjs",
     "check": "node check.mjs",
     "dev": "node scripts/dev-server.mjs",
     "test": "node --test --experimental-test-isolation=none tests/*.test.mjs"

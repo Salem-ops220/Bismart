@@ -1,6 +1,11 @@
 {
-  "/assets/imported/b3a34955426532.jpg": {"480": "/assets/fast/a0905859ce9814-480.webp"},
-  "/assets/plancher-chantier.webp": {"480": "/assets/fast/3e42cb07d0b02a-480.webp", "900": "/assets/fast/cd6935c632201f-900.webp"},
+  "/assets/imported/b3a34955426532.jpg": {
+    "480": "/assets/fast/a0905859ce9814-480.webp"
+  },
+  "/assets/plancher-chantier.webp": {
+    "480": "/assets/fast/1a8867cb47027c-480.webp",
+    "900": "/assets/fast/1a8867cb47027c-900.webp"
+  },
   "/assets/bismart-salon-1080p50.webp": {
     "480": "/assets/fast/c272fe6b0603b3-480.webp",
     "900": "/assets/fast/c272fe6b0603b3-900.webp"
@@ -84,10 +89,12 @@
     "480": "/assets/fast/c4e77a466d9caf-480.webp"
   },
   "/assets/showroom-bismart.webp": {
-    "480": "/assets/fast/3ea5f0660dba6a-480.webp"
+    "480": "/assets/fast/3ea5f0660dba6a-480.webp",
+    "900": "/assets/fast/3ea5f0660dba6a-900.webp"
   },
   "/assets/hero-documentation.webp": {
-    "480": "/assets/fast/bde5c2b05f7273-480.webp"
+    "480": "/assets/fast/bde5c2b05f7273-480.webp",
+    "900": "/assets/fast/bde5c2b05f7273-900.webp"
   },
   "/assets/imported/6d680d8b23578a.jpg": {
     "480": "/assets/fast/2cb16afe3c1a79-480.webp"
@@ -392,6 +399,26 @@
     "900": "/assets/fast/1696509d93fc12-900.webp"
   },
   "/assets/hero-confidentialite.webp": {
-    "480": "/assets/fast/0398c590258e1b-480.webp"
+    "480": "/assets/fast/0398c590258e1b-480.webp",
+    "900": "/assets/fast/0398c590258e1b-900.webp"
+  },
+  "/assets/imported/av9-manufacturer.webp": {
+    "480": "/assets/fast/83cd3289b8f2fe-480.webp",
+    "900": "/assets/fast/83cd3289b8f2fe-900.webp"
+  },
+  "/assets/vanne-equilibrage-mesure.webp": {
+    "480": "/assets/fast/5f0d1429f9b782-480.webp"
+  },
+  "/assets/equipe-stand-conseil.webp": {
+    "480": "/assets/fast/7fe3866da1f48a-480.webp",
+    "900": "/assets/fast/7fe3866da1f48a-900.webp"
+  },
+  "/assets/chaufferie-pompes.webp": {
+    "480": "/assets/fast/d74b8ccf7e8db6-480.webp",
+    "900": "/assets/fast/d74b8ccf7e8db6-900.webp"
+  },
+  "/assets/solaire-cosmosolar.webp": {
+    "480": "/assets/fast/cd7d96bd8ffa4b-480.webp",
+    "900": "/assets/fast/cd7d96bd8ffa4b-900.webp"
   }
 }

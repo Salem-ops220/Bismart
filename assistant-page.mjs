@@ -3,7 +3,7 @@ export function assistantPage({ data, icon }) {
   const totalVariants = data.products.reduce((n, p) => n + p.variants.filter(v => v.status !== 'needs-review').length, 0);
   const starters = [
     {
-      tag: 'Équilibrage thermique',
+      tag: 'Équilibrage hydraulique',
       title: 'Quelle vanne d’équilibrage en DN 25 ?',
       prompt: 'Quelle vanne d’équilibrage en DN 25 me conseillez-vous chez Bismart (statique vs PICV) ?'
     },
@@ -92,7 +92,7 @@ export function assistantPage({ data, icon }) {
       <div class="ai-composer-wrap">
         <form class="ai-composer" id="ai-composer">
           <label for="ai-textarea" class="sr-only">Posez votre question technique à l’assistant Bismart</label>
-          <textarea id="ai-textarea" rows="1" maxlength="1200" placeholder="Posez une question technique, une référence (ex. 1060208) ou un DN/PN…"></textarea>
+          <textarea id="ai-textarea" rows="1" maxlength="1200" placeholder="Question, réf. ou DN…"></textarea>
           <button type="submit" class="ai-send-btn" id="ai-send-btn" aria-label="Envoyer le message">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg>
           </button>
